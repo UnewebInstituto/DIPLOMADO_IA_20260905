@@ -1,0 +1,86 @@
+# Capítulo 3: Cómo aprende una máquina: datos, modelos y entrenamiento
+
+*IA sin misterio: conceptos clave para profesionales no técnicos*
+
+## Pregunta de apertura
+
+¿Alguna vez le has enseñado a alguien nuevo en tu equipo a hacer una tarea sin darle un manual, solo mostrándole ejemplos hasta que "le agarró el truco"?
+
+Algo parecido ocurre con las máquinas que aprenden. Nadie les escribe todas las instrucciones. Les muestran ejemplos y ellas ajustan su forma de responder. En este capítulo verás cómo funciona ese proceso, sin matemáticas y con tres piezas: datos, modelo y entrenamiento.
+
+## Los tres ingredientes
+
+En el capítulo anterior viste que el aprendizaje automático cambió la forma de construir sistemas: en lugar de escribir reglas, se deja que el sistema las encuentre a partir de ejemplos. Veamos qué hay detrás.
+
+**Los datos** son los ejemplos de los que aprende el sistema. Pueden ser tablas con cifras, textos, imágenes, audios o registros de operaciones. Si quieres que una máquina aprenda a clasificar solicitudes de clientes, los datos serán miles de solicitudes ya clasificadas por personas.
+
+**El modelo** es el "cerebro" que aprende. Es un programa con muchísimas perillas internas, llamadas **parámetros**, que determinan cómo convierte una entrada (por ejemplo, un texto) en una salida (por ejemplo, una categoría). Al principio las perillas están en posiciones casi aleatorias, así que el modelo se equivoca mucho.
+
+**El entrenamiento** es el proceso de ajustar esas perillas. El modelo recibe un ejemplo, da una respuesta, se compara con la respuesta correcta y se corrigen las perillas para equivocarse un poco menos la próxima vez. Esto se repite una enorme cantidad de veces, y poco a poco el modelo mejora.
+
+Fíjate en que el modelo no "entiende" tu negocio. Detecta patrones en los ejemplos que recibió y los usa para responder ante casos nuevos.
+
+## Tres formas de aprender
+
+Según qué tipo de ejemplos se le den, el aprendizaje se organiza en tres grandes familias:
+
+- **Aprendizaje supervisado.** Cada ejemplo viene con su respuesta correcta, que se llama **etiqueta**. Es como estudiar con un cuaderno de ejercicios resueltos. Sirve para clasificar (¿es una queja o una consulta?) y para estimar valores (¿cuántas unidades se venderán?).
+- **Aprendizaje no supervisado.** Los ejemplos no traen respuesta. El modelo busca por sí solo grupos o regularidades. Es como pedirle a alguien que ordene una caja de fotos sin decirle cómo: las agrupará por parecido y tú decidirás qué significa cada grupo.
+- **Aprendizaje por refuerzo.** El sistema prueba acciones y recibe una recompensa o un castigo según el resultado. Aprende por ensayo y error, como quien mejora en un videojuego jugando muchas partidas.
+
+Hoy muchos sistemas combinan varias de estas formas, y más adelante verás cómo se aplican a los modelos de lenguaje. Por ahora, quédate con la idea central: **el tipo de ejemplos determina el tipo de aprendizaje**.
+
+## Analogía: prepararse para un examen
+
+Piensa en un estudiante que se prepara para un examen con una colección de exámenes de años anteriores.
+
+Resuelve un ejercicio, mira la solución, detecta en qué falló y corrige su método. Repite con cientos de ejercicios. Eso es el entrenamiento: los ejercicios son los datos, el método del estudiante es el modelo y cada corrección es un ajuste de parámetros.
+
+Ahora viene lo importante. El día del examen real, el profesor pone preguntas que el estudiante **nunca vio**. Si estudió comprendiendo los patrones, le irá bien. Si solo memorizó las respuestas de los exámenes anteriores, se quedará paralizado ante cualquier variación.
+
+Esto último tiene nombre en el mundo de la IA: **sobreajuste**. Ocurre cuando un modelo se aprende tan al detalle sus ejemplos de entrenamiento que falla con casos nuevos. Para detectarlo, quienes entrenan modelos reservan una parte de los datos que el modelo nunca ve durante el entrenamiento y la usan después como "examen final". Si el modelo aprueba el examen de práctica pero suspende el examen reservado, algo anda mal.
+
+## Ejemplo aplicado al trabajo
+
+Imagina que coordinas un área administrativa que recibe cada día cientos de solicitudes internas por correo: permisos, reembolsos, cambios de datos, consultas de nómina. Hoy una persona las lee y las envía al responsable correcto.
+
+Tu equipo decide probar un modelo que las clasifique automáticamente. El camino sería este:
+
+1. **Reunir datos.** Tomas varios meses de solicitudes ya atendidas, cada una con la categoría que le asignó una persona. Esas categorías son las etiquetas.
+2. **Revisar la calidad.** Descubres que algunas categorías se usaron de forma inconsistente: según quién atendía, el mismo tipo de solicitud acababa en lugares distintos. Antes de entrenar, hay que depurar y unificar criterios.
+3. **Separar los datos.** Usas la mayor parte para entrenar y guardas una parte aparte para evaluar.
+4. **Entrenar.** El modelo ve las solicitudes y ajusta sus parámetros hasta clasificar bien la mayoría.
+5. **Evaluar.** Pruebas el modelo con las solicitudes reservadas y miras en qué categorías se equivoca más. Quizá confunde "reembolso" con "consulta de nómina" porque en los datos esas solicitudes se parecían.
+6. **Usarlo.** Cuando entra una solicitud nueva, el modelo la clasifica. A esta fase se la llama **inferencia**: aplicar lo aprendido a datos nuevos, sin seguir aprendiendo en ese momento.
+
+Observa dónde estuvo buena parte del trabajo: en los datos, no en la tecnología. Por eso se dice en el mundo de la analítica que un modelo es tan bueno como los datos con los que se entrena.
+
+## Qué puede salir mal (y qué preguntar)
+
+Entender este proceso te da criterio para hacer buenas preguntas cuando alguien te proponga una solución de IA:
+
+- **¿Con qué datos se entrenó?** Si los datos no representan tu realidad (otro país, otro sector, otra época), el modelo rendirá peor en tu contexto.
+- **¿Los datos tienen errores o sesgos?** El modelo aprende lo que hay, incluidos los errores y las costumbres injustas. Este tema lo desarrollaremos a fondo en el capítulo 6.
+- **¿Cómo se midió su desempeño?** Un modelo evaluado con los mismos ejemplos con los que se entrenó da una impresión falsamente optimista.
+- **¿Qué pasa cuando el mundo cambia?** Un modelo entrenado con datos del pasado puede quedar desfasado si cambian los procesos, los productos o el lenguaje de tus clientes.
+- **¿Qué tipo de error es aceptable?** No todos los errores cuestan lo mismo. Clasificar mal una consulta trivial no es igual que clasificar mal una reclamación con plazo legal.
+
+## Idea clave
+
+> **Una máquina aprende ajustando, no comprendiendo.** Con datos como ejemplos, un modelo como estructura ajustable y un entrenamiento que corrige errores una y otra vez, el sistema descubre patrones que luego aplica a casos nuevos. La calidad y la representatividad de los datos pesan tanto como la tecnología, y un modelo solo merece confianza si se evaluó con ejemplos que no vio al entrenar.
+
+## Puente al siguiente capítulo
+
+Hasta aquí hablamos de datos como tablas, categorías y números. Pero ¿qué pasa cuando los datos son palabras? Un computador no lee como tú: para él, una frase es una secuencia de símbolos sin significado. En el capítulo 4 verás cómo se descompone el lenguaje en piezas que una máquina puede manejar (los *tokens*) y cómo se representa el significado con números (los *embeddings*).
+
+---
+
+## Datos concretos usados (para tu verificación)
+
+Este capítulo no incluye cifras, fechas, estudios ni citas. Estos son los puntos factuales y de clasificación que conviene revisar:
+
+1. La división del aprendizaje en tres familias (supervisado, no supervisado y por refuerzo) es la clasificación general más usada. Confirma que coincide con el enfoque que quieres en el ebook.
+2. Las definiciones de **parámetros**, **etiqueta**, **sobreajuste** e **inferencia** están simplificadas a propósito para público no técnico. Revisa que su nivel de simplificación te parezca adecuado.
+3. La práctica de reservar datos "no vistos" para evaluar el modelo es estándar. El capítulo no da porcentajes concretos de reparto de datos a propósito, para no afirmar nada que varíe según el caso.
+4. El ejemplo de las solicitudes administrativas es ilustrativo y no se basa en ningún caso real.
+5. Nota de coherencia: no tengo a la vista el texto final de los capítulos 1 y 2. Revisa que "aprendizaje automático" se haya definido en el capítulo 2 y que las analogías de esos capítulos no se repitan con el examen ni con las solicitudes administrativas de este capítulo.

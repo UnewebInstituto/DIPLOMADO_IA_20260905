@@ -1,0 +1,17 @@
+Producir un ebook, acerca de conceptos de IA, según el siguiente procedimiento:
+1.  Fase de planificación: definir tema, audiencia, objetivo del eBook y tono de marca; generar con Claude entre 3 y 5 propuestas de índice y seleccionar/ajustar una, siguiendo el flujo del punto 4.2.4. 
+2.  Fase de redacción : crear un Claude Project con el índice y el tono de marca como 
+instrucciones fijas; redactar cada capítulo por separado dentro del proyecto, revisando coherencia entre secciones a medida que se avanza. 
+3.  Fase de revisión de texto: pedir a Claude una revisión final de coherencia global 
+(repeticiones, saltos de tono, contradicciones) sobre el documento completo ya redactado. 
+
+1. ¿Qué es (y qué no es) la inteligencia artificial? (3 pág.)
+2. Breve historia: de las reglas al aprendizaje automático (3 pág.)
+3. Cómo aprende una máquina: datos, modelos y entrenamiento (3 pág.)
+4. Lenguaje y máquinas: tokens y embeddings (4 pág.)
+5. La arquitectura Transformer y los modelos de lenguaje (3 pág.)
+6. Alucinaciones, sesgos y límites (4 pág.)
+7. RAG y ventana de contexto (4 pág.)
+8. Agentes y automatización (3 pág.)
+9. IA responsable: ética, privacidad y verificación (4 pág.)
+10. Cómo empezar: hoja de ruta personal (3 pág.

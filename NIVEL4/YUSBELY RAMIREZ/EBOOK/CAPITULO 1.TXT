@@ -1,0 +1,78 @@
+# 1. Qué es la IA de lenguaje y por qué importa
+
+*Usas una herramienta cada día sin saber qué hay detrás. Este capítulo abre la caja lo justo para que puedas confiar en ella donde toca y dudar donde conviene.*
+
+## Idea central
+
+Un modelo de lenguaje es un sistema que ha aprendido patrones del lenguaje a partir de enormes cantidades de texto, y que genera respuestas calculando qué texto encaja mejor a continuación. No consulta una enciclopedia ni "sabe" en el sentido humano: predice. Entender esto es lo que separa a quien usa la IA con criterio de quien solo la usa con fe.
+
+## Qué es (y qué no es) la IA de lenguaje
+
+**Inteligencia artificial (IA)** es el nombre general para los programas que realizan tareas que normalmente asociamos a la inteligencia humana: reconocer imágenes, recomendar productos, traducir. Dentro de esa familia, la **IA de lenguaje** se ocupa de entender y producir texto. Su pieza central es el **modelo de lenguaje**: un programa entrenado con una gran cantidad de textos para reconocer cómo se combinan las palabras y las ideas.
+
+Cuando le escribes una instrucción, a la que llamaremos **prompt** (el texto que le das al modelo para pedirle algo), el modelo no busca la respuesta guardada en algún lugar. La construye pieza a pieza, eligiendo en cada paso el fragmento de texto más probable según todo lo que ha aprendido y todo lo que tú le has dado.
+
+Eso explica dos cosas que parecen contradictorias:
+
+- **Por qué es tan útil:** el lenguaje es el material de casi todo el trabajo profesional. Contratos, correos, informes, reseñas, publicaciones. Un sistema que maneja bien el lenguaje sirve para casi todo eso.
+- **Por qué es tan engañoso:** una respuesta fluida y bien escrita *suena* a verdad, aunque no lo sea. La fluidez no es una prueba de exactitud.
+
+## La analogía: el colega que ha leído muchísimo
+
+Imagina a un colega que ha leído una cantidad enorme de libros, artículos, contratos y conversaciones, pero que no tiene acceso a internet ni a tus archivos, y que nunca te dice "no sé". Si le preguntas algo, responde con soltura, con buen estilo y con seguridad. Casi siempre acierta en lo general. Pero cuando le pides un dato exacto (una cláusula concreta, una fecha, el nombre de una norma), puede darte algo que *suena* correcto sin serlo, porque su talento es completar bien las frases, no verificar hechos.
+
+Es el mismo mecanismo del autocompletado de tu celular, pero llevado a una escala y una sofisticación enormes. El autocompletado sugiere la siguiente palabra; un modelo de lenguaje sugiere párrafos enteros que mantienen el tono, la lógica y el formato que le pides.
+
+Esa imagen resume la actitud que buscamos en este libro: tratar al modelo como un colega rápido, versátil y a veces demasiado seguro de sí mismo. Le delegas el primer borrador; no le delegas la última palabra.
+
+## Por qué importa para tu trabajo
+
+La IA de lenguaje no es relevante porque esté de moda, sino porque ataca un cuello de botella que todos conocemos: el tiempo que se va leyendo, resumiendo, redactando y reformulando. Si trabajas con textos, probablemente ya notas el efecto. Pero usarla bien exige distinguir tres cosas:
+
+- **Lo que hace bien:** reformular, resumir, clasificar, extraer información de un texto que le entregas, proponer estructuras y producir borradores.
+- **Lo que hace con riesgo:** responder con datos precisos *de memoria*, citar fuentes, afirmar hechos recientes o específicos de tu empresa.
+- **Lo que no puede hacer por ti:** asumir la responsabilidad del resultado.
+
+De ahí sale la regla que atraviesa todo el libro y que verás repetida en cada capítulo:
+
+> **La IA localiza y acelera; la validación final es humana.**
+
+## Ejemplo aplicado: una asistente legal y un correo urgente
+
+Marta es asistente legal en una pequeña consultora. Un cliente le envía un contrato de servicios de varias páginas y le pide, para esa tarde, saber qué obligaciones tiene su empresa.
+
+**Uso ingenuo.** Marta le pregunta al modelo: "¿Qué obligaciones tiene mi cliente según un contrato de servicios típico?". Obtiene una lista ordenada, convincente y genérica. El problema es que describe un contrato *típico*, no *ese* contrato. Si Marta la reenvía tal cual, el cliente recibiría información que parece suya pero no lo es.
+
+**Uso con criterio.** Marta pega el texto del contrato en el prompt y pide: "Lista las obligaciones del cliente indicando en qué cláusula aparece cada una". El modelo trabaja ahora sobre material real, y Marta puede comprobar cada cláusula citada en segundos. Aquí la IA hizo lo que mejor sabe hacer, localizar y acelerar. Marta hizo lo que solo puede hacer ella: validar que cada punto coincide con el documento y decidir qué se comunica al cliente.
+
+La diferencia entre ambos usos no está en la herramienta, sino en el **criterio**: qué se le entrega, qué se le pide y qué se comprueba después. Ese criterio es lo que construiremos capítulo a capítulo.
+
+## Qué viene a continuación
+
+Para usar bien un modelo de lenguaje no necesitas programar ni saber matemáticas, pero sí conviene entender cuatro ideas básicas de cómo "piensa": cómo divide el texto en piezas, cómo convierte el significado en números y cómo decide a qué prestar atención. De eso trata la Parte 1. Después veremos cómo hacerlo más preciso con tus propios documentos y por qué, aun así, a veces se equivoca con seguridad.
+
+## Lo esencial en 3 líneas
+
+1. Un modelo de lenguaje no consulta respuestas: las genera prediciendo qué texto encaja mejor a continuación.
+2. Por eso es muy útil para trabajar con texto y, a la vez, capaz de sonar convincente cuando se equivoca.
+3. La IA localiza y acelera; la validación final es humana.
+
+---
+
+### Nota para el autor
+
+**Aviso previo:** no encontré el manual "Nivel 4 — NLP y Gestión Documental" (UNEWEB) adjunto en esta conversación. Redacté el capítulo con conceptos generales y sin cifras, citas ni datos. Si lo subes, lo contrasto y ajusto definiciones y vocabulario a su enfoque antes de que apruebes.
+
+**(a) Conceptos nuevos definidos:** inteligencia artificial (IA), IA de lenguaje, modelo de lenguaje, prompt. Anticipé de forma ligera la idea de respuesta convincente pero errónea, sin usar aún el término "alucinación".
+
+**(b) Puntos a verificar:**
+- [verificar] Que las definiciones de IA, IA de lenguaje y modelo de lenguaje coincidan con las del manual.
+- [verificar] Si el manual usa "prompt" u otro término (instrucción, consulta), para fijar uno solo en todo el libro.
+- [verificar] El caso de Marta es un ejemplo ilustrativo inventado; confirma que te sirve o dime si prefieres uno del manual.
+
+**(c) Posibles solapamientos:**
+- Los límites y las respuestas erróneas se desarrollan en el capítulo 6; aquí solo se insinúan.
+- Cómo el modelo "construye pieza a pieza" tendrá su explicación formal en el capítulo 2 (tokens); aquí hablé de "fragmentos de texto" a propósito para no adelantarme.
+- El ejemplo de la asistente legal prepara el terreno para el capítulo 8 (contratos); allí no se repetirá la explicación, solo se retomará.
+
+Cuando lo apruebes o me indiques cambios, paso al capítulo 2.

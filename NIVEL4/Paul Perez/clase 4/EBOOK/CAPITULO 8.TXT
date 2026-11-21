@@ -1,0 +1,107 @@
+# Capítulo 8. Taller de prompts
+
+Lunes por la mañana. Marta abre un asistente de IA y escribe: "Hazme un correo para un cliente". Recibe un texto largo, genérico y con un tono que no se parece al suyo. Lo borra y piensa que la herramienta no sirve. Por la tarde, un compañero usa la misma herramienta con otra petición y obtiene un correo casi listo para enviar. La diferencia no estaba en la herramienta. Estaba en la petición.
+
+## Qué es un prompt y por qué importa
+
+Un *prompt* (palabra inglesa que significa "indicación") es el texto que le das a un modelo de lenguaje para que responda. Incluye tu pregunta, tus instrucciones y cualquier material que adjuntes.
+
+Como vimos en el capítulo 7, el modelo solo trabaja con lo que cabe en su ventana de contexto. Eso tiene una consecuencia práctica: no conoce tu empresa, tu cliente ni tu intención, salvo lo que tú le escribas. El prompt es tu única vía para decírselo.
+
+Piensa en un taxi. Si subes y dices "llévame al centro", el conductor llegará a algún punto del centro. Si dices "a la esquina de la calle Mayor con la plaza, y evita la obra de la avenida", llegarás justo donde querías. El conductor es igual de competente en ambos casos. Cambia la información que recibe.
+
+## Los cinco ingredientes de un buen prompt
+
+No hay una fórmula mágica, pero casi todos los prompts eficaces combinan estos cinco elementos:
+
+- **Rol:** quién quieres que sea el modelo. Por ejemplo, "actúa como redactor de atención al cliente". Orienta el vocabulario y el enfoque.
+- **Contexto:** la situación, el público y los datos relevantes.
+- **Tarea:** lo que debe hacer, expresado con un verbo claro: resume, compara, redacta, clasifica.
+- **Formato:** cómo quieres la respuesta. Por ejemplo, tres párrafos, una lista de cinco puntos o un texto de cien palabras.
+- **Criterios y límites:** el tono, lo que debe evitar y la instrucción de no inventar datos.
+
+No siempre necesitas los cinco. Pero cada ingrediente que omites lo rellena el modelo con una suposición, y esa suposición puede no coincidir con lo que tú querías.
+
+## Técnicas que mejoran el resultado
+
+Cuando la tarea es más delicada, estas cinco técnicas ayudan mucho.
+
+**Dar ejemplos.** Muestra uno o dos ejemplos del resultado que esperas. El modelo imita el estilo, la longitud y la estructura. Se suele llamar *prompt con ejemplos*.
+
+**Pedir paso a paso.** Si la tarea es compleja, divídela. Primero pide un esquema, luego el borrador, después la revisión. Cada paso es más fácil de controlar.
+
+**Dejar que pregunte.** Puedes escribir: "Antes de responder, hazme las preguntas que necesites". Así el modelo detecta lo que le falta en lugar de suponerlo.
+
+**Aportar el material de referencia.** Pega el texto que debe usar y pide que se base solo en él. Es la versión manual de la idea que vimos con RAG en el capítulo 7: darle al modelo la información correcta en el momento de responder.
+
+**Iterar.** Trata la primera respuesta como un borrador. Pide cambios concretos: "más corto", "menos formal", "quita el segundo párrafo". Una conversación de cuatro mensajes suele superar a un único mensaje larguísimo.
+
+## Errores frecuentes
+
+- **Pedir demasiado a la vez.** Una petición con siete tareas mezcladas produce un resultado mediocre en todas.
+- **Dar instrucciones contradictorias.** "Sé muy breve, pero explícalo todo con detalle" obliga al modelo a elegir por ti.
+- **Olvidar al público.** No es lo mismo explicar algo a un directivo que a un estudiante.
+- **Compartir datos sensibles.** Antes de pegar información personal o confidencial, piensa dónde va. Lo trataremos en el capítulo 10.
+- **Aceptar sin revisar.** Un buen prompt mejora la respuesta, pero no garantiza que sea correcta. De eso trata el capítulo 9.
+
+CONCEPTO CLAVE: Un prompt eficaz es una instrucción que le da al modelo el contexto, la tarea y el formato que necesita, porque el modelo solo puede trabajar con lo que tú le escribes.
+
+## Caso práctico: el aviso de retraso
+
+Carlos gestiona una tienda en línea de material deportivo. Un problema con el transportista retrasa unos pedidos y debe avisar a los clientes afectados.
+
+**Primer intento:**
+
+> Escribe un aviso de retraso de pedido.
+
+El resultado es correcto, pero genérico. Pide disculpas tres veces, no menciona la causa y no ofrece ninguna solución. Carlos tendría que reescribirlo casi entero.
+
+**Segundo intento**, con los cinco ingredientes:
+
+> Actúa como responsable de atención al cliente de una tienda en línea de material deportivo. Debes avisar a clientes cuyo pedido llegará con retraso por un problema del transportista. El tono es cercano y profesional, sin excusas exageradas. Redacta un correo de unos 120 palabras con asunto, explicación breve de la causa, la nueva fecha estimada (déjala como [FECHA]) y una compensación de [COMPENSACIÓN]. No inventes ningún dato que no te haya dado.
+
+Ahora el correo tiene la estructura correcta, el tono adecuado y huecos claros para completar. Fíjate en que Carlos no dejó que el modelo inventara la fecha ni la compensación: las marcó como pendientes.
+
+**Tercer intento**, iterando:
+
+> Mejórelo: quita la segunda disculpa y añade al final una línea para que el cliente nos escriba si tiene dudas.
+
+Con tres mensajes, Carlos tiene un texto listo para revisar, ajustar y enviar. La revisión final sigue siendo suya.
+
+## Ponlo a prueba
+
+1. Explica con tus palabras por qué el mismo modelo puede dar una respuesta pobre o excelente según el prompt que reciba.
+2. Imagina que quieres que un modelo resuma un informe para tu jefa. ¿Cuáles de los cinco ingredientes incluirías y qué escribirías en cada uno?
+3. ¿Qué ventaja tiene pedirle al modelo que te haga preguntas antes de responder?
+
+---
+
+**FICHA DE CONTROL (no forma parte del eBook)**
+
+**a) Conceptos definidos en este capítulo**
+- Prompt (definición propia en este capítulo; el recuadro define "prompt eficaz").
+- Los cinco ingredientes: rol, contexto, tarea, formato, criterios y límites.
+- Técnicas: prompt con ejemplos, paso a paso, dejar que pregunte, aportar material de referencia, iterar.
+
+**b) Analogías y ejemplos utilizados**
+- Analogía: el taxi ("llévame al centro" frente a una dirección precisa).
+- Gancho: Marta y el correo genérico.
+- Caso práctico: Carlos y el aviso de retraso de una tienda en línea de material deportivo, en tres intentos.
+
+**c) Términos fijados (glosario)**
+- *prompt* (en inglés, explicado en la primera aparición), prompt con ejemplos, iterar, material de referencia, modelo, ventana de contexto.
+
+**d) Remisiones a otros capítulos**
+- Cap. 7: ventana de contexto y RAG (mención, sin redefinir).
+- Cap. 9: verificación de las respuestas (mención breve).
+- Cap. 10: datos sensibles y privacidad (mención breve).
+
+**e) Datos marcados [VERIFICAR]**
+- Ninguno. El caso de Carlos es ficticio y no usa cifras reales.
+
+**f) Posibles puntos de conflicto con otros capítulos**
+- No he podido consultar las fffichas de control de los capítulos 1 a 7, porque no constan en este chat ni en la memoria del proyecto. Por eso conviene comprobar tres cosas:
+  1. Si el capítulo 7 ya definió "prompt". Si es así, hay que reducir aquí la definición a una remisión.
+  2. Si algún capítulo anterior usó la analogía del taxi, el gancho de un correo o el ejemplo de un aviso al cliente.
+  3. Si el capítulo 7 llama "RAG" a la técnica de aportar documentos de forma automática. Aquí la presento como su "versión manual" y no la redefino.
+- Si me pegas las fichas de los capítulos 6 y 7 (o del resto), ajusto el texto en una sola pasada.

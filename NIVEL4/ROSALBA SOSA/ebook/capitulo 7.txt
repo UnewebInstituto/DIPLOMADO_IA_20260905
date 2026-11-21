@@ -1,0 +1,13 @@
+Antes de redactar, necesito señalarte una discrepancia: en el índice vigente aprobado, el **Capítulo 7** es *"La ventana de contexto: cuánto puede 'tener presente' un modelo"*. El título que me pides ("IA generativa: texto, imagen y más") no aparece en ningún capítulo del índice.
+
+Prefiero no adivinar, porque cada opción tiene consecuencias distintas:
+
+**Opción A. Redactar el Capítulo 7 según el índice aprobado (ventana de contexto).** Es lo más coherente con la estructura actual. Remitiría a los capítulos 4 (tokens), 5 (embeddings) y 6 (transformers y atención), que aún no hemos escrito, así que usaría esas referencias como base conceptual.
+
+**Opción B. Redactar "IA generativa: texto, imagen y más" como Capítulo 7 y actualizar el índice.** Habría que decidir qué pasa con la ventana de contexto: ¿se fusiona con otro capítulo, se desplaza al 8 y todo lo siguiente se recorre una posición (el libro pasaría a 11 capítulos), o se elimina? También convendría decidir si este tema va en la Parte 2 (cómo entiende el lenguaje) o merece una parte propia, porque imagen y otros formatos se salen del enfoque "lenguaje".
+
+**Opción C. Incorporar IA generativa en otro lugar**, por ejemplo como capítulo 4 o como cierre de la Parte 1, donde funcionaría como puente entre los fundamentos y la Parte 2.
+
+Mi recomendación: la opción A para el 7, y reservar "IA generativa" como capítulo nuevo (por ejemplo, entre el 3 y el 4, o como introducción a la Parte 2), porque el lector necesita saber qué es la IA generativa antes de entrar en tokens y embeddings. Pero la decisión es tuya.
+
+¿Cuál eliges? En cuanto me lo indiques, redacto el capítulo completo con la estructura acordada (gancho, explicación con subtítulos y ejemplo cotidiano, recuadro "Idea clave" y tres preguntas "Para reflexionar"), y al final te señalaré posibles repeticiones o inconsistencias con los demás capítulos.

@@ -1,0 +1,124 @@
+# Cap. 4. Aprendizaje automático
+
+Lucía dirige una tienda online de zapatillas. Cada semana recibe cientos de reseñas de clientes. Quiere saber cuáles son quejas urgentes y cuáles son elogios, pero no puede leerlas todas. Un día se pregunta si un programa podría hacerlo por ella. La respuesta es sí, y para lograrlo no hace falta escribirle reglas. Basta con enseñarle con ejemplos.
+
+## De las reglas a los ejemplos
+
+Durante décadas, programar significaba escribir instrucciones exactas: "si el texto contiene la palabra *horrible*, márcalo como queja". Funciona hasta que un cliente escribe "no está nada mal" o "me encantó, qué ironía, se rompió el primer día". Las reglas no alcanzan para cubrir la variedad del lenguaje real.
+
+El aprendizaje automático (*machine learning*, en inglés) cambia el enfoque. En lugar de dar reglas, damos ejemplos y dejamos que el sistema encuentre por sí mismo los patrones que los conectan. Como vimos en el capítulo 3, un modelo se construye a partir de datos y algoritmos. Aquí vemos cómo ocurre esa construcción.
+
+Piensa en cómo aprende un niño a reconocer perros. Nadie le entrega una definición con las características de un perro. Le señalan perros distintos, grandes, pequeños, peludos, y él va formando su propia idea. Con el tiempo reconoce perros que nunca había visto.
+
+## El entrenamiento
+
+El proceso de aprender a partir de ejemplos se llama **entrenamiento**. El sistema recibe muchos ejemplos, hace una predicción sobre cada uno, comprueba cuánto se ha equivocado y se ajusta para equivocarse menos. Repite el ciclo muchas veces hasta que sus predicciones son razonablemente buenas.
+
+El resultado es un modelo entrenado. A partir de ese momento ya no necesita los ejemplos para funcionar: aplica lo aprendido a datos nuevos. Esa fase de uso se llama **inferencia**.
+
+Hay tres grandes maneras de entrenar, según el tipo de ejemplos que se tengan.
+
+## Aprendizaje supervisado
+
+En el aprendizaje supervisado, cada ejemplo viene con su respuesta correcta, que se llama **etiqueta**. Es como estudiar con un libro de ejercicios que trae las soluciones al final: practicas, comparas y corriges.
+
+Se usa en dos tipos de tareas:
+
+- **Clasificación**: elegir una categoría. Por ejemplo, decidir si una reseña es positiva, negativa o neutra, o si un correo es spam.
+- **Regresión**: predecir una cantidad. Por ejemplo, estimar el precio de una vivienda o cuántos pedidos habrá la semana próxima.
+
+Es el tipo de aprendizaje más común en las empresas, porque muchas decisiones del día a día son, en el fondo, clasificar o estimar.
+
+## Aprendizaje no supervisado
+
+Aquí los ejemplos llegan sin etiquetas. Nadie le dice al sistema qué es cada cosa; su trabajo es descubrir estructura por su cuenta. Es como entrar a una biblioteca donde los libros están mezclados y agruparlos por parecido, sin conocer las categorías de antemano.
+
+Su uso más habitual es el **agrupamiento** (*clustering*): encontrar grupos naturales dentro de los datos. Una tienda puede descubrir así que sus clientes se dividen en perfiles de compra distintos, sin haberlos definido antes. También sirve para detectar casos raros que no encajan con el resto, como un pago sospechoso.
+
+## Aprendizaje por refuerzo
+
+En el aprendizaje por refuerzo no hay ejemplos previos. El sistema actúa, recibe una recompensa o un castigo según el resultado, y aprende qué acciones le conviene repetir. Es parecido a adiestrar a un cachorro con premios: poco a poco asocia qué conductas dan buen resultado.
+
+Se aplica sobre todo donde hay que tomar secuencias de decisiones, como en juegos, robots o sistemas que ajustan recomendaciones. Lo retomaremos de pasada al hablar de los modelos de lenguaje.
+
+CONCEPTO CLAVE: El aprendizaje automático es la técnica por la cual un sistema mejora en una tarea a partir de ejemplos o experiencia, en lugar de seguir reglas escritas una por una por una persona.
+
+## El gran riesgo: aprender de memoria
+
+Un modelo puede fallar de una forma muy humana: estudiar de memoria. Si un estudiante se aprende las respuestas exactas del libro de ejercicios, saca buena nota en esos ejercicios, pero se bloquea ante una pregunta nueva.
+
+Con los modelos ocurre lo mismo. Cuando se ajustan tanto a los ejemplos de entrenamiento que capturan hasta sus rarezas y casualidades, se produce el **sobreajuste** (*overfitting*). El modelo parece excelente con lo que ya vio y falla con lo nuevo.
+
+Por eso se separan los datos en dos partes. Con una se entrena. La otra se guarda como "examen" y el modelo no la ve hasta el final. Si acierta también en ese examen, hay motivos para confiar en que ha aprendido patrones y no respuestas memorizadas.
+
+Para medir los resultados se suele usar la **precisión**: de todas las predicciones, qué proporción fue correcta. Conviene mirarla con cuidado. Si solo el 2 % de las reseñas fueran quejas graves, un modelo que dijera siempre "no hay queja grave" acertaría casi siempre y no serviría para nada. Una buena evaluación mira también qué tipo de errores se cometen y cuáles cuestan más.
+
+## Caso práctico: las reseñas de Lucía
+
+Volvamos a la tienda de zapatillas. Lucía quiere clasificar sus reseñas en positivas, negativas y neutras. Es un problema de aprendizaje supervisado, de clasificación. Estos son los pasos que seguiría:
+
+1. **Reunir ejemplos.** Toma unos cientos de reseñas antiguas de la tienda.
+2. **Etiquetarlas.** Ella y su equipo leen cada reseña y anotan si es positiva, negativa o neutra. Es un trabajo lento, y las etiquetas son la base de todo: si están mal, el modelo aprenderá mal.
+3. **Separar un examen.** Aparta una parte de las reseñas etiquetadas y no las usa para entrenar.
+4. **Entrenar.** El sistema revisa las reseñas restantes y ajusta su criterio hasta clasificarlas con buen acierto.
+5. **Evaluar.** Prueba el modelo con las reseñas apartadas. Descubre que acierta casi siempre con las reseñas claras, pero se confunde con el sarcasmo y con las reseñas que mezclan elogios y quejas.
+6. **Usar y vigilar.** Aplica el modelo a las reseñas nuevas, revisa a mano una muestra y lo reentrena cuando cambian los productos o la forma en que escriben los clientes.
+
+Observa lo que ha ocurrido. Lucía no escribió ninguna regla sobre palabras buenas o malas. El modelo extrajo sus propios patrones de los ejemplos. También observa que su calidad depende de la calidad y variedad de los ejemplos, y que sigue necesitando supervisión humana. Esta misma colección de reseñas volverá más adelante en el libro, cuando hablemos de los límites de estos sistemas.
+
+## Ponlo a prueba
+
+1. Una aseguradora tiene miles de siniestros pasados, cada uno marcado como "fraude" o "no fraude". ¿Qué tipo de aprendizaje usaría y qué tarea resuelve?
+2. Una librería quiere descubrir qué grupos de lectores existen entre sus clientes, sin definir los grupos de antemano. ¿Qué tipo de aprendizaje le conviene y por qué?
+3. Un modelo acierta casi siempre con los datos con que se entrenó, pero falla con casos nuevos. ¿Qué problema es probable y cómo podrías detectarlo antes de usarlo?
+
+---
+
+## FICHA DE CONTROL (no forma parte del eBook)
+
+**a) Conceptos definidos en este capítulo**
+- Aprendizaje automático (concepto principal)
+- Entrenamiento e inferencia
+- Aprendizaje supervisado (etiqueta, clasificación, regresión)
+- Aprendizaje no supervisado (agrupamiento)
+- Aprendizaje por refuerzo
+- Sobreajuste
+- Precisión
+
+**b) Analogías y ejemplos utilizados**
+- Gancho: Lucía y su tienda de zapatillas (caso de las reseñas)
+- Analogía general: el niño que aprende a reconocer perros
+- Supervisado: libro de ejercicios con soluciones
+- No supervisado: biblioteca con libros mezclados
+- Refuerzo: adiestrar a un cachorro con premios
+- Sobreajuste: estudiante que memoriza el libro de ejercicios
+- Ejemplos de tareas: spam, precio de vivienda, pedidos semanales, perfiles de clientes, pago sospechoso
+- Caso práctico: clasificación de reseñas en 6 pasos
+
+**c) Términos fijados (glosario)**
+- aprendizaje automático (*machine learning* solo en la primera mención)
+- entrenamiento / inferencia
+- etiqueta
+- clasificación / regresión
+- agrupamiento (*clustering*)
+- sobreajuste (*overfitting*)
+- precisión
+- modelo entrenado
+
+**d) Remisiones a otros capítulos**
+- Cap. 3: modelo, datos y algoritmos (remisión sin redefinir)
+- Menciones breves hacia adelante: modelos de lenguaje (bloque 6-9) y límites de estos sistemas (cap. 9)
+- Caso de las reseñas: se retoma en los caps. 9 y 10 sin volver a explicarlo
+
+**e) Datos marcados [VERIFICAR]**
+- Ninguno. El 2 % de quejas graves es un ejemplo hipotético, explícitamente condicional, no un dato real.
+
+**f) Posibles puntos de conflicto con otros capítulos**
+- No tengo acceso a las fichas de control de los caps. 1 a 3 (en la memoria del proyecto solo constan las peticiones de los caps. 1 y 2, y no hay ficha del 3). Por eso no he podido contrastar este capítulo con ellos. Revisa especialmente:
+  - Si el cap. 3 ya define "modelo", "entrenamiento" o "inferencia". Aquí defino entrenamiento e inferencia; si el cap. 3 los definió, hay que sustituir mi definición por una remisión.
+  - Si los caps. 1 o 2 usan las analogías del niño, el cachorro o el estudiante que memoriza.
+  - Si el cap. 1 ya introdujo la distinción entre IA y aprendizaje automático, para no duplicarla.
+  - Que la mención al refuerzo y a los modelos de lenguaje sea coherente con lo que diga el cap. 7.
+- Si me pegas las fichas de los caps. 1 a 3, ajusto el capítulo en lo necesario.
+
+Extensión aproximada: 1.100 palabras.

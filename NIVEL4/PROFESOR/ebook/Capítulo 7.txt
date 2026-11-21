@@ -1,0 +1,120 @@
+CAPÍTULO 7
+RAG y ventana de contexto
+
+Nota previa para ti, editor: en esta conversación no tengo a la vista el texto de los capítulos 1 a 6, solo el índice y las reglas. Por eso retomo los conceptos anteriores con referencias breves y elegí analogías poco habituales (examen a libro abierto, mesa de trabajo). Si ya usaste alguna, dímelo y la cambio.
+
+---
+
+¿Por qué el asistente de IA no conoce las normas internas de tu empresa?
+
+Imagina que le preguntas a un asistente de IA: "¿Cuántos días de permiso me corresponden por mudanza según la política de mi organización?". La respuesta suena segura, ordenada y convincente. Pero es genérica, o peor, inventada.
+
+No es que el modelo sea "tonto". Es que nunca leyó el reglamento interno de tu organización. Su conocimiento viene de su entrenamiento (capítulo 3) y no incluye tus documentos privados, tus procedimientos ni lo que pasó ayer en tu empresa. Y, como viste en el capítulo anterior, cuando no sabe, a veces rellena el hueco con algo verosímil.
+
+En este capítulo conocerás dos ideas que cambian esa situación: la ventana de contexto, que es lo que el modelo puede "tener delante" en cada momento, y RAG, una técnica para entregarle justo los documentos correctos antes de que responda.
+
+LA VENTANA DE CONTEXTO: LO QUE EL MODELO TIENE DELANTE
+
+Un modelo de lenguaje no guarda tus conversaciones como lo haría una persona. En cada respuesta, el modelo trabaja solo con el texto que recibe en ese momento: tus instrucciones, la conversación hasta ahí, los documentos que hayas adjuntado y la respuesta que va construyendo.
+
+A ese espacio de trabajo se le llama ventana de contexto: la cantidad máxima de texto que el modelo puede considerar a la vez. Se mide en tokens, esas piezas en que el modelo divide el texto (capítulo 4). Mientras más tokens admite la ventana, más texto cabe: un correo, un informe largo o incluso varios documentos.
+
+Analogía: la mesa de trabajo
+
+Piensa en la ventana de contexto como la superficie de tu escritorio. Puedes saber muchísimas cosas (eso sería el entrenamiento), pero solo puedes consultar con comodidad lo que tienes extendido sobre la mesa. Si la mesa es pequeña, tienes que elegir qué papeles dejar encima. Si es grande, caben más, pero también es más fácil que algo importante quede enterrado bajo otros papeles.
+
+Tres consecuencias prácticas
+
+Primera: lo que no está en la ventana, el modelo no lo "ve". Si una conversación es muy larga y se supera el límite, las partes más antiguas pueden quedar fuera. Por eso a veces el asistente "olvida" algo que dijiste al principio.
+
+Segunda: más espacio no siempre significa mejor atención. Las ventanas de contexto han crecido mucho con el tiempo, pero cada modelo y cada herramienta tiene un límite distinto, así que conviene revisar las especificaciones del que uses. Además, se ha observado que algunos modelos aprovechan peor la información situada en medio de textos muy largos que la del principio o el final [VERIFICAR].
+
+Tercera: a más texto, más costo y más tiempo. En muchas herramientas profesionales se paga según los tokens procesados, y respuestas con mucho contexto pueden tardar más.
+
+Por eso, la pregunta útil no es "¿cuánto cabe?", sino "¿qué le pongo delante para que responda bien?".
+
+EL PROBLEMA: TUS DOCUMENTOS SON MUCHOS
+
+Volvamos al reglamento interno. Supón que tu organización tiene cientos de documentos: políticas, manuales, contratos modelo, preguntas frecuentes. No caben en la ventana de contexto, y aunque cupieran, pegarlos todos sería lento, caro y poco eficaz: el modelo tendría que buscar una aguja en un pajar.
+
+La solución es de sentido común: no le des todo, dale solo lo relevante para la pregunta. Ahí entra RAG.
+
+RAG: RESPONDER CON LOS DOCUMENTOS CORRECTOS
+
+RAG significa Retrieval-Augmented Generation, o "generación aumentada por recuperación". Suena complejo, pero la idea cabe en una frase: antes de responder, el sistema busca información relevante en tus documentos y se la entrega al modelo junto con tu pregunta.
+
+El término se popularizó a partir de un trabajo de investigación publicado hacia 2020 [VERIFICAR autoría y año], aunque hoy se usa de forma general para describir este enfoque.
+
+Analogía: el examen a libro abierto
+
+Un examen a libro abierto no premia a quien memoriza más, sino a quien sabe encontrar rápido la página correcta y explicarla bien. RAG funciona igual: el modelo no necesita haberse aprendido tus documentos; necesita que alguien le abra el libro en la página adecuada justo antes de contestar.
+
+Cómo funciona, paso a paso
+
+1. Preparación. Tus documentos se dividen en fragmentos manejables (por ejemplo, párrafos o secciones). Cada fragmento se convierte en un embedding, esa representación numérica del significado que conociste en el capítulo 4, y se guarda en un almacén especial para búsquedas por significado.
+
+2. Pregunta. Cuando haces una consulta, esta también se convierte en un embedding.
+
+3. Recuperación. El sistema compara tu pregunta con los fragmentos guardados y selecciona los más cercanos en significado. Aquí se nota la ventaja de los embeddings: puede encontrar un fragmento que habla de "licencia por traslado de domicilio" aunque tú hayas escrito "permiso por mudanza".
+
+4. Generación. El sistema arma un mensaje que incluye tu pregunta y los fragmentos recuperados, y se lo entrega al modelo con una instrucción como "responde usando solo esta información". El modelo redacta la respuesta apoyándose en ese material.
+
+Observa cómo se conectan las dos ideas: RAG es, en esencia, una manera ordenada de decidir qué papeles poner sobre la mesa de trabajo.
+
+EJEMPLO APLICADO AL TRABAJO
+
+Una persona de administración de personal recibe todo el día las mismas consultas: vacaciones, permisos, reembolsos, trámites. Las respuestas están en el manual de políticas de la empresa, pero nadie tiene tiempo de buscarlas cada vez.
+
+Sin RAG: usa un asistente de IA general. Pregunta por el permiso por mudanza y recibe una respuesta plausible, basada en prácticas habituales, no en la norma de su organización. Si la copia en un correo, puede comunicar algo incorrecto.
+
+Con RAG: un asistente conectado al manual recupera el apartado de permisos, lo incorpora a su respuesta y puede indicar de qué sección salió la información. La persona verifica en segundos que coincide con el documento y responde con confianza.
+
+Mismos modelos, mismo tema; la diferencia es que en el segundo caso el modelo contestó con el texto correcto delante.
+
+Qué mejora RAG y qué no
+
+RAG ayuda a:
+- Responder con información propia y actualizada, sin reentrenar el modelo.
+- Reducir las alucinaciones en preguntas sobre tus documentos, porque el modelo tiene una fuente concreta.
+- Mostrar de dónde salió la respuesta, lo que facilita verificar.
+
+RAG no garantiza:
+- Que la respuesta sea correcta. Si la búsqueda recupera fragmentos equivocados, el modelo puede construir una respuesta convincente sobre un material irrelevante.
+- Que el modelo se limite a las fuentes. Puede mezclar lo recuperado con lo que "sabe" de forma general.
+- Que tus documentos estén bien. Si el manual está desactualizado, contradictorio o mal escaneado, el asistente heredará esos problemas.
+
+Un principio útil: RAG reduce el riesgo de error, pero no lo elimina. La verificación sigue siendo tuya.
+
+CÓMO USAR ESTO CON CRITERIO, SIN SER TÉCNICO
+
+Aunque no vayas a construir un sistema RAG, sí puedes aplicar estas ideas a diario:
+
+- Pega o adjunta el material relevante. Cuando pides algo sobre un documento concreto, entrégalo en la conversación en lugar de esperar que el modelo "ya lo sepa". Eso es hacer RAG a mano.
+- Sé selectivo. Adjuntar un fragmento pertinente suele funcionar mejor que un archivo enorme con todo mezclado.
+- Pide que cite el pasaje. Instrucciones como "indica qué parte del documento respalda tu respuesta" te permiten comprobarla rápido.
+- Permite el "no sé". Añade: "si la información no está en el documento, dilo en lugar de suponer".
+- Vigila las conversaciones largas. Si el hilo se alarga mucho, resume lo esencial y empieza una conversación nueva con ese resumen.
+- Cuida la confidencialidad. Antes de adjuntar documentos internos, confirma qué herramienta está autorizada en tu organización. Este punto lo retomaremos en el capítulo 9.
+
+RESUMEN VISUAL
+
+Ventana de contexto = lo que cabe en tu mesa de trabajo (límite de texto por consulta).
+RAG = el sistema que elige qué papeles poner sobre la mesa antes de responder.
+
+IDEA CLAVE
+
+Un modelo de lenguaje solo puede apoyarse en lo que tiene dentro de su ventana de contexto. RAG busca en tus documentos los fragmentos pertinentes y los coloca ahí antes de responder, de modo que la respuesta se base en tu información y no en suposiciones. Mejora mucho la fiabilidad, pero no la garantiza: revisa siempre contra la fuente.
+
+PUENTE HACIA EL CAPÍTULO 8
+
+Hasta ahora, el modelo ha respondido una pregunta a la vez: tú preguntas, él contesta. Pero ¿y si, además de buscar y redactar, pudiera decidir qué buscar, abrir un archivo, enviar un correo o actualizar una hoja de cálculo por su cuenta? Eso es lo que veremos en el capítulo 8, dedicado a los agentes y la automatización.
+
+---
+
+DATOS CONCRETOS A VERIFICAR
+
+1. [VERIFICAR] Origen del término RAG en un trabajo de investigación hacia 2020 (confirma autoría, año y publicación antes de citarlo con nombre).
+2. [VERIFICAR] Observación de que algunos modelos aprovechan peor la información ubicada en medio de textos muy largos (confirma que sigue vigente para los modelos actuales y, si quieres citarlo, busca el estudio concreto).
+3. Afirmación general: que las ventanas de contexto han crecido con el tiempo y varían según el modelo y la herramienta (no cité cifras; si quieres ejemplos numéricos, añade datos actuales de los modelos que menciones).
+4. Afirmación general: que en muchas herramientas profesionales se cobra según tokens procesados (depende del proveedor y del plan).
+5. El ejemplo del manual de políticas, el permiso por mudanza y los pasos del proceso RAG son ilustrativos, no casos reales.

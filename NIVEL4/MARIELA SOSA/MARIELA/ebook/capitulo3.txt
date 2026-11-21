@@ -1,0 +1,91 @@
+## Capítulo 3. Modelos de lenguaje: tokens, embeddings y Transformer
+
+**Mito:** «Un modelo de lenguaje es como un buscador muy listo: tiene guardados millones de textos y, cuando le preguntas algo, encuentra la respuesta y te la copia».
+
+### Realidad: un modelo de lenguaje predice, no consulta
+
+Un **modelo de lenguaje** es un sistema de IA entrenado con grandes cantidades de texto para hacer una tarea muy concreta: calcular qué fragmento de texto es más probable que venga a continuación.
+
+No tiene un archivo con respuestas. Tampoco "busca" en una base de datos mientras te responde. Genera la respuesta pieza por pieza, y cada pieza depende de todo lo que va antes.
+
+Piensa en el autocompletado de tu teléfono cuando escribes "Quedo atento a tus…". Sugiere "comentarios" porque esa secuencia es muy frecuente. Un modelo de lenguaje hace algo parecido, pero con una capacidad enormemente mayor para tener en cuenta el contexto.
+
+En el capítulo 2 vimos que una red neuronal aprende ajustando sus parámetros (los valores internos que va corrigiendo durante el entrenamiento). Un modelo de lenguaje es una red de ese tipo, entrenada con texto. Veamos cómo lo "lee".
+
+### Paso 1: el texto se corta en tokens
+
+El modelo no ve palabras como tú las ves. Antes de procesar nada, el texto se divide en **tokens**: fragmentos que pueden ser una palabra completa, una parte de palabra, un signo de puntuación o un espacio.
+
+Una palabra corta y común suele ser un solo token. Una palabra larga o poco habitual se parte en varios. Por ejemplo, "contabilidad" podría dividirse en dos o tres tokens, según el modelo. La división exacta depende de cada sistema, así que no hay una regla universal.
+
+Esto tiene consecuencias prácticas:
+
+- Los límites de uso de muchas herramientas se miden en tokens, no en palabras.
+- Un mismo texto puede ocupar más tokens en un idioma que en otro.
+- Los modelos pueden fallar en tareas que exigen mirar letra por letra, como contar cuántas "e" tiene una frase. Trabajan con fragmentos, no con letras sueltas.
+
+### Paso 2: cada token se convierte en números
+
+Las redes neuronales solo operan con números. Por eso cada token se transforma en una lista de valores numéricos llamada **embedding** (en español, "incrustación" o "representación numérica").
+
+La idea importante es esta: esos números no son un código arbitrario. Están organizados para que los significados parecidos queden "cerca" entre sí.
+
+Imagina un mapa de tu oficina donde cada concepto tiene su sitio. "Factura" y "recibo" estarían en la misma mesa. "Contrato" estaría en el escritorio de al lado. "Vacaciones" estaría en otro piso.
+
+El modelo no aprendió ese mapa porque alguien se lo dibujara. Lo construyó durante el entrenamiento, al ver qué palabras aparecen juntas y en qué situaciones.
+
+Gracias a eso, el modelo puede entender que "ponme al día con el cobro pendiente" y "resume el estado de la cuenta por cobrar" van por el mismo camino, aunque casi no compartan palabras.
+
+### Paso 3: el Transformer decide qué importa
+
+El **Transformer** es la arquitectura (el diseño interno) que usan casi todos los modelos de lenguaje actuales. Fue presentada en 2017 y es la base de las herramientas de IA generativa que conoces hoy.
+
+Su ingrediente clave se llama **atención**. Es un mecanismo que permite al modelo, para cada token, decidir a cuáles de los demás tokens del texto debe prestar más importancia.
+
+Un ejemplo de oficina lo aclara. Lee esta frase:
+
+> "Le envié el informe a Marta, pero ella no lo recibió."
+
+Para entender "ella", tienes que conectarlo con "Marta". Para entender "lo", tienes que conectarlo con "informe". La atención hace justo eso: establece relaciones entre partes del texto, aunque estén separadas.
+
+Antes del Transformer, los sistemas leían el texto en orden y tendían a "olvidar" lo del principio en textos largos. La atención permite mirar todo el fragmento a la vez y ponderar qué pesa más en cada momento.
+
+### Paso 4: el modelo escribe un token a la vez
+
+Con el prompt (la instrucción o texto que tú escribes) ya convertido en tokens y embeddings, el modelo calcula qué token tiene más probabilidades de seguir. Lo escribe, lo añade al texto y repite el proceso.
+
+Así construye toda la respuesta. Normalmente no elige siempre la opción más probable. Introduce algo de variación, y por eso la misma pregunta puede darte respuestas distintas en dos intentos.
+
+Esto explica algo que veremos con detalle en el capítulo 5: el modelo busca el texto más plausible, no el más verdadero. Una respuesta puede sonar perfecta y estar equivocada.
+
+### La ventana de contexto: la memoria de trabajo
+
+El modelo solo puede tener en cuenta una cantidad limitada de texto cada vez. Ese límite se llama **ventana de contexto** y se mide en tokens. Incluye tu prompt, los mensajes anteriores de la conversación y la respuesta que está generando.
+
+Piensa en un escritorio de tamaño fijo. Mientras todo quepa, el modelo trabaja con todo a la vista. Si la conversación o el documento es demasiado largo, parte del material deja de estar disponible y el modelo puede ignorar o confundir detalles.
+
+El tamaño de la ventana cambia según el modelo y la herramienta, y se actualiza con frecuencia. Consulta siempre la información vigente del servicio que uses.
+
+Un modelo tampoco "recuerda" conversaciones pasadas por sí solo. Solo trabaja con lo que está dentro de su ventana de contexto en ese momento, salvo que la herramienta tenga una función de memoria que lo indique.
+
+### Ejemplo práctico: resumir un contrato
+
+Supones que eres asistente legal y pegas un contrato de 30 páginas en una herramienta de IA para que lo resuma.
+
+Si el contrato cabe en la ventana de contexto, el modelo puede relacionar una cláusula del inicio con otra del final. Si no cabe, la herramienta puede cortar el texto o resumir solo una parte, y quizá no te lo avise de forma clara.
+
+Qué hacer: divide el documento por secciones, pide el resumen de cada una y pregunta explícitamente qué partes no pudo considerar. Después, revisa tú las cláusulas críticas en el original. La IA acelera la lectura, pero la verificación final la hace una persona.
+
+### Mito / Realidad
+
+| Mito | Realidad |
+|---|---|
+| El modelo busca la respuesta en una base de datos de textos. | Genera la respuesta token a token, calculando qué fragmento es más probable. |
+| El modelo lee palabras igual que una persona. | Lee tokens: fragmentos de texto que pueden ser menores que una palabra. |
+| Los números internos son un código sin significado. | Los embeddings colocan los significados parecidos cerca unos de otros. |
+| Recuerda todo lo que le has dicho alguna vez. | Solo trabaja con lo que cabe en su ventana de contexto. |
+| Si suena segura, la respuesta es correcta. | Busca lo plausible, no lo verdadero; por eso hay que verificar. |
+
+### Para recordar
+
+Un modelo de lenguaje divide tu texto en tokens, los convierte en números llamados embeddings y usa el Transformer para decidir qué partes importan antes de predecir el siguiente token. Su memoria de trabajo es la ventana de contexto, y tiene un límite. Entender esto te ayuda a escribir mejores prompts y a recordar por qué siempre debes verificar el resultado.

@@ -1,0 +1,77 @@
+# Capítulo 11. El futuro de la IA y tu hoja de ruta personal
+
+Es lunes y tu bandeja de entrada trae tres novedades. Tu empresa estrena una herramienta nueva. Un titular anuncia "el próximo gran salto". Y un compañero dice que ya la usa para todo.
+
+Te preguntas si vas tarde. No sabes por dónde empezar.
+
+## Lo que sí podemos decir del futuro
+
+Nadie sabe con exactitud qué vendrá. Si alguien te promete fechas o cifras precisas, desconfía. Aun así, hay tendencias razonables. Trátalas como hipótesis, no como certezas.
+
+- **Más integración.** La IA aparecerá dentro de las herramientas que ya usas (correo, hojas de cálculo, buscadores) en lugar de vivir en una ventana aparte. [VERIFICAR]
+- **Más autonomía.** Crecen los agentes: programas que, a partir de un objetivo, encadenan varias acciones por su cuenta. Cuanta más autonomía, más importa que una persona supervise. [VERIFICAR]
+- **Más normas.** Gobiernos y organizaciones preparan reglas sobre transparencia y uso responsable. Los detalles cambian según el país y con el tiempo. [VERIFICAR]
+
+Lo que no cambia es lo que ya sabes. Los modelos pueden equivocarse (capítulo 9) y su uso exige criterio sobre sesgos y privacidad (capítulo 10). Una herramienta nueva no elimina esos límites.
+
+## Tu hoja de ruta: un huerto, no un bosque
+
+Un huerto no se planta entero en un día. Eliges qué sembrar, lo riegas con constancia y revisas qué prospera. Tu aprendizaje de IA funciona igual.
+
+1. **Siembra poco.** Elige dos o tres tareas repetitivas y de bajo riesgo: resumir un texto, ordenar ideas, preparar un borrador.
+2. **Riega con práctica.** Aplica las técnicas del capítulo 8 y anota qué instrucciones te dan buenos resultados.
+3. **Revisa la cosecha.** Antes de usar o compartir lo generado, verifica como vimos en el capítulo 9. Antes de pegar datos de otras personas, repasa el capítulo 10.
+
+Cada cierto tiempo, poda: deja lo que te ayuda y abandona lo que no.
+
+CONCEPTO CLAVE: Una hoja de ruta personal de IA es un plan breve y revisable que define qué tareas pruebas con ayuda de la IA, cómo practicas y cómo verificas el resultado.
+
+## Caso práctico: los 90 días de Marta
+
+Marta coordina un equipo administrativo. No quiere "dominar la IA"; quiere ahorrar tiempo sin cometer errores.
+
+- **Mes 1.** Usa la IA para redactar borradores de actas de reunión. Siempre los lee y corrige antes de enviarlos.
+- **Mes 2.** Guarda los tres prompts que mejor funcionan y los comparte con su equipo.
+- **Mes 3.** Acuerda con el equipo qué información nunca se pega en ninguna herramienta y quién revisa cada tipo de documento.
+
+Al terminar, Marta no sabe todo sobre IA. Tiene algo más útil: un método propio, límites claros y hábitos de verificación.
+
+## Ponlo a prueba
+
+1. ¿Por qué conviene tratar las predicciones sobre el futuro de la IA como hipótesis y no como certezas?
+2. ¿Qué tres pasos componen la hoja de ruta y qué capítulo del eBook respalda cada uno?
+3. Piensa en tu trabajo o estudios: ¿qué dos tareas de bajo riesgo elegirías para empezar y cómo verificarías el resultado?
+
+---
+
+## FICHA DE CONTROL (no forma parte del eBook)
+
+**a) Conceptos definidos en este capítulo**
+- Hoja de ruta personal de IA (recuadro "Concepto clave").
+- Agentes (definición breve, solo como tendencia).
+
+**b) Analogías y ejemplos utilizados**
+- Gancho: lunes con tres novedades en la bandeja de entrada.
+- Analogía: el huerto (sembrar poco, regar, revisar la cosecha, podar).
+- Caso práctico: Marta, coordinadora administrativa, plan de 90 días con actas de reunión.
+
+**c) Términos fijados (glosario)**
+- Hoja de ruta personal de IA.
+- Agente.
+
+**d) Remisiones a otros capítulos**
+- Capítulo 8 (técnicas de prompts).
+- Capítulo 9 (límites, errores y verificación).
+- Capítulo 10 (sesgos, privacidad y ética).
+
+**e) Datos marcados [VERIFICAR]**
+- Tendencia de integración de la IA en herramientas cotidianas.
+- Crecimiento de los agentes y su autonomía.
+- Evolución de las normas sobre IA según país y fecha.
+
+**f) Posibles puntos de conflicto con otros capítulos**
+- No he podido consultar las fichas de control de los capítulos 1 a 10 porque no están disponibles en esta conversación ni en la memoria del proyecto. Por eso conviene que compruebes, antes de publicar, tres cosas:
+  - Que la analogía del huerto no se haya usado antes.
+  - Que "agente" no se haya definido ya en otro capítulo (si es así, hay que sustituir la definición por una remisión).
+  - Que los prompts, la verificación y la privacidad se llamen igual que en los capítulos 8, 9 y 10.
+- Si me pegas las fichas de los capítulos anteriores, ajusto el capítulo en consecuencia.

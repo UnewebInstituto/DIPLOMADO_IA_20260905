@@ -1,0 +1,96 @@
+# Capítulo 1. ¿Qué es (y qué no es) la inteligencia artificial?
+
+Son las 7:30. Desbloqueas el móvil con tu cara y le pides a tu asistente de voz que te lea el tiempo de hoy. Mientras desayunas, una aplicación te sugiere una serie que parece elegida por alguien que te conoce. Todavía no has terminado el café y ya has usado varios sistemas que suelen presentarse como "inteligencia artificial". Pero ¿qué tienen en común? ¿Y qué tienen que ver con los robots de las películas?
+
+## Una palabra, muchas cosas
+
+La expresión "inteligencia artificial" (IA) se usa para describir cosas muy distintas. De ahí nace buena parte de la confusión. En este libro la usaremos con un sentido preciso: sistemas informáticos que realizan tareas que, cuando las hace una persona, asociamos a la inteligencia. Reconocer una cara, entender una frase, traducir un texto, recomendar una película o escribir un resumen son tareas de ese tipo.
+
+Fíjate en un detalle: la definición habla de tareas, no de mentes. La IA se mide por lo que hace, no por lo que "es por dentro". Esa diferencia te ayudará a lo largo de todo el libro.
+
+## La IA es un paraguas
+
+Piensa en la palabra "transporte". Una bicicleta, un tren y un avión no se parecen en casi nada, pero todos entran en esa categoría. Con la IA ocurre lo mismo: es un paraguas bajo el que conviven técnicas y aplicaciones muy diferentes. Reconocer imágenes, traducir idiomas, jugar al ajedrez o conversar con un asistente son cosas distintas, y cada una funciona a su manera.
+
+Por eso conviene desconfiar de la frase "esto usa IA" como si lo explicara todo. Es como decir "esto va en transporte": sirve de punto de partida, pero no dice si hablamos de una bicicleta o de un avión. En los capítulos siguientes iremos abriendo ese paraguas pieza a pieza.
+
+## Software tradicional frente a IA
+
+Una calculadora que suma el IVA a un precio sigue reglas que una persona escribió de antemano. Haga lo que haga el usuario, el resultado es siempre el mismo. Es software tradicional: un programa que ejecuta instrucciones exactas.
+
+Ahora imagina que quieres que un programa reconozca tu letra a mano. Escribir una regla para cada forma en que puedes dibujar un "7" sería casi imposible. Muchos sistemas de IA resuelven esto de otra manera: en lugar de recibir reglas escritas una a una, aprenden patrones a partir de ejemplos. Cómo lo hacen lo veremos en el capítulo 4.
+
+Una precisión importante: no todo sistema de IA aprende de ejemplos. Los primeros funcionaban con reglas escritas por expertos, y también se consideraban IA. Esa historia la contamos en el capítulo 2.
+
+## Lo que la IA no es
+
+Estas ideas erróneas son muy comunes. Conviene despejarlas desde el principio.
+
+**No es una mente.** Los sistemas actuales no tienen conciencia, deseos ni intenciones propias. Pueden producir respuestas que suenan humanas, pero sonar humano no es lo mismo que comprender como una persona.
+
+**No es una sola cosa.** No existe "la IA", como si fuera un único cerebro. Existen muchos sistemas distintos, cada uno hecho para fines concretos.
+
+**No es un robot.** La mayoría de la IA que usas es software invisible: el filtro que ordena tu correo, el corrector de tu teclado, el sistema que te recomienda canciones.
+
+**No es infalible.** Un sistema de IA puede equivocarse, y a veces con mucha seguridad aparente. Dedicaremos el capítulo 9 a este asunto.
+
+**No es automáticamente objetiva.** Lo que un sistema produce depende de cómo se construyó y de la información con la que se entrenó. De ahí nacen los sesgos, que veremos en el capítulo 10.
+
+## IA estrecha e IA general
+
+Hay dos etiquetas que oirás con frecuencia. La **IA estrecha** es la que está diseñada para una tarea o un conjunto limitado de tareas: un sistema que traduce no sabe conducir, y uno que recomienda series no sabe diagnosticar. Todos los sistemas que usas hoy encajan, de un modo u otro, en esta categoría.
+
+La **IA general** sería un sistema capaz de abordar cualquier tarea intelectual que haga una persona. Es un objetivo de investigación, y los especialistas discrepan sobre si está cerca o lejos. Si alguien te la presenta como un hecho cotidiano, pide pruebas.
+
+CONCEPTO CLAVE: La inteligencia artificial es el conjunto de técnicas informáticas que permiten a una máquina realizar tareas que normalmente requieren inteligencia humana, como reconocer, predecir, recomendar o generar contenido, sin que eso signifique que la máquina piense o comprenda como una persona.
+
+## Caso práctico: la propuesta del proveedor
+
+Marta dirige una tienda online pequeña. Un proveedor le ofrece una "plataforma con IA" para atender a sus clientes y le promete resultados espectaculares. En lugar de decidir por el entusiasmo, Marta se hace tres preguntas, que sirven para cualquier propuesta similar:
+
+1. **¿Qué tarea concreta hace?** Si la respuesta es vaga ("mejora la experiencia"), desconfía. Una buena respuesta es concreta: "responde preguntas sobre envíos y devoluciones".
+2. **¿Con qué información trabaja?** Un sistema solo puede ser tan útil como la información que recibe. Marta pregunta qué datos necesita y de dónde salen.
+3. **¿Quién revisa sus resultados?** Como la IA puede equivocarse, necesita una persona que supervise lo importante.
+
+Con estas tres preguntas, Marta convierte una promesa abstracta en una conversación comprobable. No necesita saber programar. Le basta con tener claro qué es la IA y qué no es.
+
+## Ponlo a prueba
+
+1. Explica con tus palabras por qué decir que algo "usa IA" no basta para saber cómo funciona.
+2. Una calculadora de impuestos siempre da el mismo resultado ante los mismos datos. ¿Qué la distingue de un sistema que aprende de ejemplos?
+3. Un amigo te dice: "La IA ya piensa como nosotros". ¿Qué le responderías, usando lo que has leído en este capítulo?
+
+---
+
+**FICHA DE CONTROL (no forma parte del eBook)**
+
+**a) Conceptos definidos en este capítulo**
+- Inteligencia artificial (IA), definida por tareas, no por "mente".
+- Software tradicional (programa que ejecuta reglas exactas).
+- IA estrecha e IA general.
+
+**b) Analogías y ejemplos utilizados**
+- Gancho: mañana cotidiana (desbloqueo facial, asistente de voz, recomendación de series).
+- Analogía: la IA como paraguas, igual que "transporte" (bicicleta, tren, avión).
+- Ejemplos: calculadora de IVA frente al reconocimiento de letra a mano (el "7").
+- Caso práctico: Marta, la tienda online y las tres preguntas al proveedor.
+
+**c) Términos fijados (glosario)**
+- "inteligencia artificial (IA)", "sistema de IA", "software tradicional", "IA estrecha", "IA general".
+- Se evitan a propósito "algoritmo" y "modelo", que se definen en el capítulo 3.
+
+**d) Remisiones a otros capítulos**
+- Cap. 2: sistemas basados en reglas e historia de la IA.
+- Cap. 4: aprender patrones a partir de ejemplos.
+- Cap. 9: errores de la IA.
+- Cap. 10: sesgos.
+- Cap. 3 (mención implícita): datos, algoritmos y modelos.
+
+**e) Datos marcados [VERIFICAR]**
+- Ninguno. No se usan cifras, fechas ni productos concretos.
+
+**f) Posibles puntos de conflicto con otros capítulos**
+- Cap. 2: he afirmado que los primeros sistemas funcionaban con reglas escritas por expertos; el cap. 2 debe ser coherente con esto.
+- Cap. 3: "datos" aparece como idea intuitiva ("información con la que trabaja"); el cap. 3 debe definirlos formalmente sin contradecirla.
+- Cap. 4: se ha usado la idea de "aprender de ejemplos" solo como adelanto; el cap. 4 debe desarrollarla sin reutilizar el ejemplo del "7" manuscrito.
+- Cap. 11: la IA general se presenta aquí como objetivo debatido; el cap. 11 debe mantener ese enfoque sin prometer plazos.

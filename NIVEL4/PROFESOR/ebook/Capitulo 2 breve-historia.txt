@@ -1,0 +1,83 @@
+# Capítulo 2
+## Breve historia: de las reglas al aprendizaje automático
+
+### ¿Por qué tu correo sabe qué es spam y antes no?
+
+Hace unos años, el spam llenaba la bandeja de entrada y tú lo borrabas a mano. Hoy, casi todo se filtra solo. Ese cambio resume bastante bien la historia de la IA: pasamos de decirle a la máquina exactamente qué hacer a dejar que la máquina descubra por sí misma qué patrones importan.
+
+En este capítulo recorremos esa historia en pocos pasos. No necesitas memorizar fechas. Lo que importa es entender por qué cambió el enfoque, porque esa lógica explica cómo funcionan las herramientas que usas hoy.
+
+### Los inicios: una idea ambiciosa (décadas de 1950 y 1960)
+
+Las primeras computadoras se pensaron para calcular. Pronto, algunos investigadores se preguntaron si también podrían razonar o aprender. En 1956, un grupo de científicos se reunió en un taller en el Dartmouth College (Estados Unidos). Se suele señalar esa reunión como el momento en que se acuñó el término "inteligencia artificial" y nació como campo de estudio.
+
+Aquellos pioneros eran muy optimistas. Creían que, con suficiente ingenio, las máquinas dominarían el lenguaje y el razonamiento en pocos años. No fue así. El optimismo chocó con una realidad incómoda: los computadores de la época eran lentos, tenían poca memoria y casi no había datos digitales con los que trabajar.
+
+### La era de las reglas: "si pasa esto, haz aquello"
+
+Durante mucho tiempo, la forma dominante de construir IA fue escribir reglas. Una regla es una instrucción del tipo "si ocurre A, entonces haz B". El programador (con ayuda de expertos en el tema) traducía el conocimiento humano a una lista de reglas, y la máquina las aplicaba al pie de la letra.
+
+Este enfoque dio lugar a los sistemas expertos: programas que intentaban imitar el criterio de un especialista en un área concreta, como el diagnóstico de averías o la evaluación de solicitudes. Fueron populares sobre todo en las décadas de 1970 y 1980, y algunos resultaron útiles en tareas muy acotadas.
+
+También hubo hitos que impresionaron al público. Uno de los más conocidos es el de Deep Blue, un sistema de IBM que en 1997 venció al campeón mundial de ajedrez Garry Kasparov en una partida de torneo. Dominar un juego con reglas claras y un tablero finito era un terreno ideal para una máquina.
+
+### El problema: el mundo real no cabe en una lista de reglas
+
+El método de las reglas funciona bien cuando el problema es ordenado y las excepciones son pocas. Falla cuando el mundo se vuelve desordenado.
+
+Piensa en el empleado nuevo de una empresa que recibe un manual de procedimientos. Al principio, el manual le sirve. Pero un día llega un caso que el manual no contempla. Alguien tiene que añadir otra regla. Luego otra. Y otra. Con el tiempo, el manual crece tanto que nadie lo domina, y las reglas empiezan a contradecirse.
+
+Eso les ocurrió a los sistemas basados en reglas. Reconocer un rostro, entender una frase ambigua o distinguir un correo legítimo de uno fraudulento exige tantas excepciones que escribirlas todas a mano resulta inviable. Además, estos sistemas no mejoraban con la experiencia: si querías que supieran algo nuevo, una persona tenía que programarlo.
+
+### Los "inviernos" de la IA
+
+Cuando las promesas no se cumplieron, llegó la desilusión. Se suele llamar "inviernos de la IA" a los periodos en que bajaron el interés, la confianza y la financiación para este campo. Hubo más de uno a lo largo de las décadas.
+
+Este vaivén deja una lección útil para tu trabajo: cada ola de entusiasmo trae promesas exageradas. Conviene mirar las herramientas por lo que hacen hoy, no por lo que prometen que harán algún día.
+
+### El giro: en lugar de dar reglas, dar ejemplos
+
+La idea que cambió el rumbo fue casi opuesta a la anterior. En lugar de escribir las reglas, ¿y si le mostramos a la máquina muchos ejemplos y dejamos que ella deduzca las reglas?
+
+Eso es el aprendizaje automático (en inglés, *machine learning*): un conjunto de técnicas en las que un sistema mejora su desempeño en una tarea a partir de datos, sin que nadie programe cada regla a mano. La expresión se asocia con Arthur Samuel, pionero que trabajó con programas que aprendían a jugar a las damas.
+
+Volvamos al empleado nuevo. En vez del manual, imagina que aprende viendo miles de casos reales ya resueltos, con su resultado correcto. Poco a poco detecta qué señales importan y cuáles no. Nadie le dictó esas pautas; las extrajo de la experiencia. Así "aprende" una máquina, con una diferencia importante: no entiende como una persona, solo detecta patrones estadísticos en los datos que vio. En el capítulo 3 veremos cómo ocurre eso por dentro.
+
+### Qué hizo posible el cambio
+
+El aprendizaje automático existía desde hace décadas, pero despegó cuando coincidieron tres ingredientes:
+
+- **Datos:** internet, los teléfonos y las empresas empezaron a generar cantidades enormes de información digital.
+- **Capacidad de cómputo:** los procesadores, en especial los usados para gráficos, permitieron hacer cálculos masivos en tiempos razonables.
+- **Mejores métodos:** surgieron técnicas más eficaces, entre ellas las redes neuronales profundas, una familia de modelos inspirada de forma muy libre en el cerebro (las retomaremos en capítulos posteriores).
+
+Un punto de inflexión muy citado llegó hacia 2012, cuando un sistema de redes neuronales llamado AlexNet destacó con claridad en una competición de reconocimiento de imágenes. Desde entonces, el aprendizaje automático dominó la investigación en el área.
+
+### Ejemplo aplicado al trabajo: clasificar facturas
+
+Imagina que trabajas en administración y recibes cientos de facturas al mes que debes clasificar por tipo de gasto.
+
+Con el enfoque de reglas, tendrías que escribir condiciones como "si el proveedor se llama X, es transporte". Funciona hasta que aparece un proveedor nuevo, un nombre mal escrito o una factura con un formato distinto. Entonces toca añadir reglas, una y otra vez.
+
+Con aprendizaje automático, el sistema recibe miles de facturas ya clasificadas por ti o por tus colegas. Con ellas detecta qué patrones suelen acompañar a cada categoría. Ante una factura nueva, propone una clasificación. A veces se equivocará, así que alguien con criterio debe revisarla. Pero el sistema puede mejorar al recibir más ejemplos corregidos.
+
+Esa diferencia, programar reglas frente a aprender de ejemplos, es el corazón de este capítulo.
+
+> **IDEA CLAVE**
+> Antes, las personas escribían las reglas y la máquina las seguía. Con el aprendizaje automático, las personas aportan ejemplos y la máquina deduce los patrones. Esto la hace más flexible, pero también depende por completo de la calidad y la variedad de los ejemplos que recibe.
+
+### Puente al capítulo 3
+
+Si una máquina aprende a partir de ejemplos, surgen preguntas prácticas: ¿qué son exactamente esos datos?, ¿qué es un "modelo"?, ¿qué significa "entrenar"? En el siguiente capítulo abrimos esa caja y lo explicamos paso a paso, con un ejemplo cotidiano.
+
+---
+
+### Datos concretos para verificar
+
+1. Taller de Dartmouth en 1956 como origen del término "inteligencia artificial" y del campo. Dato muy difundido; confirma la atribución del término.
+2. Auge de los sistemas expertos sobre todo en las décadas de 1970 y 1980 (formulación general).
+3. Deep Blue (IBM) venció a Garry Kasparov en 1997 en una partida de torneo.
+4. Existencia de más de un "invierno de la IA" (sin fechas concretas a propósito).
+5. Atribución de la expresión "machine learning" a Arthur Samuel y su trabajo con programas de damas.
+6. AlexNet y su resultado destacado en una competición de reconocimiento de imágenes hacia 2012.
+7. Afirmación de que los procesadores gráficos fueron clave para el cómputo masivo (formulación general).

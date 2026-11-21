@@ -1,0 +1,79 @@
+# Capítulo 1. ¿Qué es (y qué no es) la inteligencia artificial?
+
+*IA sin misterio: conceptos clave para profesionales no técnicos*
+
+**¿Alguna vez le has hablado a tu teléfono o a un asistente de chat como si te entendiera?**
+
+Quizá le pediste "recuérdame llamar al proveedor mañana" y lo hizo. O escribiste una pregunta a una herramienta de IA y recibiste una respuesta tan bien redactada que, por un momento, pensaste que había alguien al otro lado.
+
+Esa sensación es el punto de partida de este libro. La inteligencia artificial ya forma parte del trabajo diario de muchas personas, pero a su alrededor circulan dos relatos opuestos: el que dice que "lo sabe todo y nos reemplazará" y el que dice que "es solo una moda". Ninguno ayuda a trabajar mejor. En este capítulo vamos a ponerle nombre a lo que tienes delante, sin misterio y sin exageraciones.
+
+## Una definición sencilla
+
+**Inteligencia artificial (IA)** es el conjunto de técnicas que permiten a un sistema informático realizar tareas que normalmente asociamos con la inteligencia humana: reconocer patrones, entender o producir lenguaje, hacer predicciones, clasificar información o tomar decisiones dentro de unas reglas.
+
+Fíjate en el verbo: **realizar tareas**. La IA no "es inteligente" en el sentido amplio en que lo eres tú. Es un sistema capaz de hacer bien ciertas tareas concretas.
+
+Un programa tradicional sigue instrucciones escritas por una persona: "si el importe supera tal cifra, marca la factura para revisión". Un sistema de IA, en cambio, suele **aprender patrones a partir de ejemplos** en lugar de recibir todas las reglas escritas a mano. Cómo ocurre ese aprendizaje lo veremos en el Capítulo 3. Por ahora, quédate con esta diferencia: en el software clásico alguien escribe las reglas; en la IA, buena parte de las "reglas" se descubren a partir de los datos.
+
+## Dos palabras que verás por todas partes
+
+Para no perderte en las noticias y en las conversaciones de oficina, conviene distinguir dos expresiones:
+
+**IA específica (o "estrecha").** Es la que existe y usas hoy: sistemas diseñados o entrenados para tareas concretas, como traducir, resumir textos, detectar fraudes, recomendar contenido o transcribir una reunión. Puede ser muy buena en lo suyo y, aun así, no saber hacer nada fuera de ese terreno.
+
+**IA general.** Es la idea de un sistema con una inteligencia flexible, comparable a la humana en cualquier tipo de tarea. Hoy es un objetivo de investigación y un tema de debate, no algo que tengas disponible en tu herramienta de trabajo. Cuando alguien te hable de ella como si ya estuviera instalada en tu ordenador, tómalo con cautela.
+
+Hay además una tercera expresión que escucharás mucho: **IA generativa**. Es la IA que *crea* contenido nuevo (texto, imágenes, audio, código) a partir de lo que le pides. Los asistentes de chat con los que probablemente ya conversas pertenecen a esta familia. Dedicaremos varios capítulos a entender cómo funcionan.
+
+## Una analogía: el asistente que lo ha leído casi todo
+
+Imagina que incorporas a tu equipo a un asistente con una capacidad de lectura enorme. Ha leído una cantidad inmensa de textos sobre casi cualquier tema, trabaja a toda velocidad, nunca se cansa y siempre tiene una respuesta lista.
+
+Ahora piensa en lo que *no* tiene: no ha estado en tus reuniones, no conoce a tus clientes, no sabe cómo funciona tu organización por dentro y nunca ha vivido las consecuencias de un error. Además, tiene un hábito curioso: cuando no está seguro, tiende a responder con tanta naturalidad que cuesta notar la duda.
+
+Ese asistente es útil, a veces brillante, y necesita supervisión. No es un oráculo ni un enemigo: es una herramienta potente que rinde mejor cuando sabes qué pedirle y cómo revisar lo que te entrega. Esa es la relación que este libro quiere ayudarte a construir.
+
+## Lo que la IA es
+
+- **Una herramienta que detecta patrones** en grandes cantidades de datos y los usa para clasificar, predecir o generar contenido.
+- **Rápida y constante** en tareas repetitivas con información abundante.
+- **Flexible dentro de su terreno**: un mismo asistente de texto puede resumir, redactar, traducir o reformular.
+- **Mejorable con buenas instrucciones**: la calidad de lo que pides influye mucho en la calidad de lo que recibes.
+
+## Lo que la IA no es
+
+- **No es una mente con conciencia ni intenciones.** No "quiere", "opina" ni "se alegra" como lo haría una persona, aunque su lenguaje lo parezca.
+- **No es una base de datos infalible.** Puede generar respuestas que suenan correctas y no lo son (el Capítulo 6 está dedicado a esto).
+- **No es neutral por naturaleza.** Aprende de datos creados por personas, y eso puede arrastrar sesgos.
+- **No es magia ni una caja negra imposible de entender.** Tiene piezas, y las iremos abriendo una a una.
+- **No reemplaza tu criterio.** Puede asumir parte de las tareas, pero la responsabilidad de lo que firmas, envías o decides sigue siendo tuya.
+
+## Un ejemplo en el trabajo
+
+Imagina que eres analista en una empresa de servicios y acabas de recibir varios cientos de comentarios de clientes sobre una encuesta de satisfacción. Leerlos uno a uno te llevaría buena parte de la semana.
+
+Le pides a un asistente de IA que agrupe los comentarios por temas recurrentes (atención, plazos, precios) y te proponga un resumen. En pocos minutos tienes un primer mapa. Es una ayuda real.
+
+Pero ahora entra tu criterio. Revisas una muestra de comentarios para comprobar que la agrupación tiene sentido. Compruebas que el resumen no atribuye a los clientes algo que nunca dijeron. Y decides qué hallazgos son importantes para tu organización, algo que la herramienta no puede saber porque desconoce tus prioridades.
+
+Resultado: la IA aceleró el trabajo mecánico y tú aportaste verificación y contexto. Ese reparto de papeles es, en esencia, lo que significa usar IA con criterio.
+
+> **IDEA CLAVE**
+>
+> La inteligencia artificial es un conjunto de técnicas que realizan tareas concretas a partir de patrones aprendidos de datos. Es muy útil, pero no piensa, no comprende como una persona y no sustituye tu criterio. Tu mejor posición como profesional es la de quien dirige la herramienta y revisa sus resultados.
+
+## Puente hacia el siguiente capítulo
+
+Si la IA aprende patrones en lugar de seguir reglas escritas a mano, surge una pregunta natural: ¿cuándo empezó este cambio de enfoque y por qué ahora parece estar en todas partes? En el Capítulo 2 haremos un breve recorrido por la historia: de los sistemas basados en reglas al aprendizaje automático. Verás que muchas ideas actuales tienen raíces más antiguas de lo que parece.
+
+## Datos para verificar (nota editorial; eliminar antes de publicar)
+
+Este capítulo no incluye cifras, fechas, estudios ni citas. Los únicos puntos que conviene revisar son de formulación:
+
+1. **Definición de IA**: formulación general y simplificada, no la cita de una fuente concreta.
+2. **Distinción IA específica / IA general**: clasificación habitual en divulgación; si quieres respaldarla con una fuente, \[VERIFICAR\] qué manual o autor prefieres citar.
+3. **"La IA general hoy es un objetivo de investigación, no una herramienta disponible"**: refleja el consenso general de divulgación hasta donde sé, pero el campo cambia rápido; \[VERIFICAR\] antes de publicar.
+4. **IA generativa** como la que "crea contenido nuevo (texto, imágenes, audio, código)": definición general.
+
+Términos que se retoman después y no se redefinen aquí: aprendizaje a partir de datos (Cap. 3), alucinaciones (Cap. 6).

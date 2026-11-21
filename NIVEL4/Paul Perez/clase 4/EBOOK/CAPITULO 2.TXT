@@ -1,0 +1,70 @@
+# Capítulo 2. Breve historia de la IA
+
+Abres la galería del móvil y descubres que ya ha agrupado en un álbum todas las fotos de tu perro. Nadie se lo pidió. Parece cosa de ayer, pero las ideas que lo hacen posible se discuten desde hace más de setenta años. Para entender dónde estamos, conviene saber cómo hemos llegado hasta aquí.
+
+## Una pregunta antigua
+
+En 1950, el matemático británico Alan Turing planteó una pregunta sencilla: ¿pueden pensar las máquinas? Propuso una prueba práctica. Si en una conversación escrita no logras distinguir a una máquina de una persona, ¿con qué argumento dirías que no es inteligente?
+
+En el verano de 1956, un grupo de investigadores se reunió en la Universidad de Dartmouth (EE. UU.) para estudiar cómo lograr que las máquinas simularan la inteligencia. Esa reunión se considera el acta de nacimiento de la IA como disciplina. Los participantes eran muy optimistas y esperaban resultados en pocos años.
+
+## Primera primavera: reglas escritas a mano
+
+Los primeros programas demostraban teoremas, jugaban a las damas y mantenían conversaciones muy simples. ELIZA, en los años sesenta, imitaba a un terapeuta devolviendo al usuario sus propias frases en forma de pregunta. Impresionaba, aunque no entendía nada.
+
+El enfoque dominante era escribir reglas: una persona experta explicaba paso a paso cómo resolver un problema y el programa las seguía. También apareció el perceptrón, un antecedente muy temprano de las redes neuronales que verás en el capítulo 5.
+
+## Los inviernos de la IA
+
+Las promesas no se cumplieron. Los ordenadores eran lentos, tenían poca memoria y los problemas reales resultaron mucho más complejos que los juegos. La financiación se recortó y llegó lo que se conoce como el primer "invierno de la IA": un periodo de desencanto en el que se invierte y se investiga mucho menos.
+
+En los años ochenta volvió el entusiasmo con los sistemas expertos, programas que recogían las reglas de especialistas, por ejemplo médicos o ingenieros. Funcionaban en tareas acotadas, pero eran caros de mantener y fallaban ante lo imprevisto. Siguió un segundo invierno, entre finales de los ochenta y principios de los noventa.
+
+## La primavera actual: aprender de los ejemplos
+
+El cambio decisivo fue dejar de dictar las reglas y permitir que el sistema las descubriera a partir de ejemplos. Esa idea, el aprendizaje automático, es el tema del capítulo 4.
+
+A partir de ahí se encadenaron hitos. Hacia 2012, las redes neuronales profundas mejoraron de forma drástica el reconocimiento de imágenes. En 2017 surgió una nueva arquitectura, el Transformer, que veremos en el capítulo 6. Y a finales de 2022 los asistentes conversacionales llegaron al gran público, algo que desarrollaremos en el capítulo 7.
+
+## Una analogía: el jardín
+
+Piensa en la historia de la IA como en un jardín. Las semillas, es decir, las ideas, se plantaron en los años cincuenta. Pero faltaban la tierra fértil, que son los datos digitales, y el sol, que es la potencia de cálculo. Los inviernos no demostraron que las semillas fueran malas. Faltaban las condiciones para que crecieran.
+
+CONCEPTO CLAVE: La historia de la IA avanza en ciclos de entusiasmo y desencanto, y su despegue actual se explica por la combinación de más datos, más potencia de cálculo y mejores algoritmos.
+
+## Caso práctico: Deep Blue y AlphaGo
+
+En 1997, el ordenador Deep Blue venció al campeón mundial de ajedrez Garri Kaspárov. Lo hizo con criterios de valoración escritos por personas y una enorme capacidad para revisar posiciones. Era el enfoque clásico: reglas y fuerza de cálculo.
+
+En 2016, el sistema AlphaGo derrotó a Lee Sedol, uno de los mejores jugadores de go. Este juego tiene tantas posibilidades que no basta con calcular más rápido. AlphaGo aprendió a partir de muchísimas partidas, incluidas las que jugó contra sí mismo.
+
+La diferencia resume la historia: pasamos de decirle a la máquina cómo hacerlo a dejar que aprenda por su cuenta.
+
+## Ponlo a prueba
+
+1. ¿Por qué se habla de "inviernos" de la IA y qué los provocó?
+2. ¿Qué diferencia hay entre programar reglas a mano y aprender de ejemplos? Pon un ejemplo propio.
+3. Según la analogía del jardín, ¿qué papel juegan los datos y la potencia de cálculo?
+
+---
+
+**FICHA DE CONTROL (no forma parte del eBook)**
+
+**a) Conceptos definidos en este capítulo:** invierno de la IA; sistema experto; prueba de Turing (descrita, no formalizada). Concepto clave: ciclos de la IA y sus tres motores (datos, potencia de cálculo, algoritmos).
+
+**b) Analogías y ejemplos utilizados:** analogía del jardín (semillas, tierra, sol, inviernos); gancho de la galería de fotos del móvil; ELIZA; contraste Deep Blue (1997) frente a AlphaGo (2016).
+
+**c) Términos fijados (glosario):** "invierno de la IA", "sistema experto", "aprendizaje automático" (solo mencionado), "redes neuronales" (solo mencionado), "Transformer" (solo mencionado), "asistentes conversacionales" (mención general; el término técnico se fijará en el cap. 7).
+
+**d) Remisiones a otros capítulos:** cap. 4 (aprendizaje automático), cap. 5 (redes neuronales y perceptrón), cap. 6 (Transformer), cap. 7 (asistentes conversacionales y modelos de lenguaje).
+
+**e) Datos marcados [VERIFICAR]:** ninguno en el texto. Conviene que una persona compruebe las fechas históricas citadas: 1950 (Turing), 1956 (Dartmouth), 1997 (Deep Blue), 2012 (redes profundas en imagen), 2016 (AlphaGo), 2017 (Transformer) y finales de 2022 (llegada al gran público de los asistentes conversacionales).
+
+**f) Posibles puntos de conflicto con otros capítulos:**
+- Los datos, algoritmos y modelos se mencionan solo como "ingredientes"; el cap. 3 debe definirlos sin repetir la analogía del jardín.
+- El cap. 1 no estaba disponible para mí, así que no pude comprobar que su definición de IA y su gancho no se solapen con este.
+- El cap. 6 debe evitar repetir la fecha y el contexto del Transformer más allá de la remisión.
+
+---
+
+Nota para ti: la ficha de control del capítulo 1 no figura en la memoria del proyecto ni en esta conversación. Redacté el capítulo 2 sin repetir la definición general de IA, que corresponde al cap. 1, pero no pude contrastar su gancho, su analogía ni sus términos fijados. Si me pegas esa ficha, verifico que no haya solapes o contradicciones y te propongo ajustes.

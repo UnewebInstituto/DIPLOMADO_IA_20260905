@@ -1,0 +1,75 @@
+# 11. Tu primer flujo de trabajo con IA
+
+*Entender la IA es útil; tener un método para usarla cada lunes es lo que cambia tu trabajo.*
+
+## Idea central
+
+Un flujo de trabajo con IA es una secuencia fija de pasos que repites cada vez que le encargas una tarea con documentos o textos. Su valor está en que convierte todo lo aprendido en este libro (tokens, RAG, alucinaciones, ventana de contexto) en hábitos concretos. Y mantiene siempre la misma regla: **la IA localiza y acelera; la validación final es humana.**
+
+## De la comprensión al hábito
+
+Piensa en un piloto antes de despegar. Sabe de aerodinámica, pero aun así recorre una lista de verificación idéntica en cada vuelo. No la sigue porque dude de su experiencia, sino porque las listas protegen contra los errores que cometemos cuando damos algo por sabido.
+
+Con la IA pasa igual. Ya sabes que un modelo de lenguaje predice texto plausible, que puede alucinar (afirmar con seguridad algo falso) y que solo "ve" lo que cabe en su ventana de contexto. Si cada vez que lo usas improvisas, esos conocimientos se quedan en teoría. Un flujo de trabajo los convierte en pasos que ejecutas casi sin pensar.
+
+Los capítulos 8, 9 y 10 te mostraron tres casos distintos. Si los miras con atención, comparten el mismo esqueleto. Este capítulo lo hace explícito en cinco pasos.
+
+## Los cinco pasos del flujo
+
+**1. Define la tarea y el resultado esperado.** Antes de abrir la herramienta, escribe en una frase qué necesitas y en qué formato. "Resume este informe" es vago. "Dame cinco puntos con las decisiones que debe tomar la dirección, cada uno con la página de origen" es una tarea que se puede evaluar.
+
+**2. Prepara el material.** Decide qué documentos entran y cuáles no. Menos ruido significa mejores respuestas. Si el material es largo, recuerda lo visto sobre la ventana de contexto (capítulo 7): lo que no cabe, el modelo no lo lee. Si trabajas con tus propios documentos, valora si necesitas un sistema con RAG (capítulo 5) para que la respuesta se base en ellos y no en la memoria general del modelo.
+
+**3. Redacta la instrucción.** Una buena instrucción dice quién eres, qué quieres, con qué material, en qué formato y qué debe hacer el modelo cuando no sepa algo. Esta última parte importa mucho: pedirle explícitamente que indique cuándo la información no aparece en el texto reduce el empuje a rellenar huecos con invenciones.
+
+**4. Pide evidencia.** Exige que cada afirmación importante venga con su fuente: documento, página o fragmento. Así transformas la respuesta en una pista verificable y no en un dictamen. Es la forma más práctica de aplicar lo aprendido sobre alucinaciones (capítulo 6).
+
+**5. Valida tú.** Revisa las fuentes citadas contra el original, sobre todo cifras, nombres, fechas y cláusulas. Decide qué se acepta, qué se corrige y qué se descarta. Nada sale con tu nombre sin pasar por este paso.
+
+Un detalle práctico: cuanto más alto es el riesgo de un error (un contrato, una cifra que irá a un cliente), más tiempo debe ocupar el paso 5. Cuando el riesgo es bajo, como un borrador interno, basta una revisión rápida.
+
+## Ejemplo aplicado: el informe mensual de una pyme
+
+Lucía es analista en una empresa de distribución con quince empleados. Cada mes su jefa le pide un resumen de los comentarios de clientes, las incidencias de entrega y los contratos con proveedores que vencen. Hasta ahora le tomaba un día y medio.
+
+Esta vez aplica el flujo:
+
+- **Tarea:** un resumen de una página para dirección con tres secciones (quejas recurrentes, incidencias de entrega, contratos próximos a vencer), cada punto con su fuente.
+- **Material:** exporta los comentarios del mes y los contratos relevantes, y deja fuera correos y archivos que no aportan. Como los contratos son extensos, los procesa por separado.
+- **Instrucción:** pide al modelo que actúe como asistente de análisis, que use solo los textos adjuntos, que cite el documento de origen y que escriba "no consta" cuando algo no aparezca.
+- **Evidencia:** cada punto del resumen llega con su cita.
+- **Validación:** Lucía comprueba las citas contra los originales. Encuentra que el modelo atribuyó una fecha de vencimiento al contrato equivocado. Lo corrige antes de que el informe salga.
+
+La tarea ahora le lleva unas pocas horas. [verificar: si se quiere cuantificar el ahorro, usar datos propios o del manual; no inventar porcentajes]. Pero lo importante es otra cosa: el error de la fecha lo encontró ella, porque el flujo le dejó el rastro para hacerlo. Sin las citas, habría tenido que releer todo o confiar a ciegas.
+
+## Cómo empezar esta semana
+
+No intentes rediseñar todo tu trabajo. Elige una tarea que repitas con frecuencia, de riesgo moderado y con documentos que ya manejas: un resumen semanal, una revisión de comentarios, un borrador de comunicado. Aplica los cinco pasos y anota qué funcionó y qué no. Tras dos o tres repeticiones, tendrás tu propia versión del flujo, ajustada a tu oficio, y podrás ampliarla a otras tareas.
+
+Y recuerda lo que has aprendido a lo largo del libro: no necesitas desconfiar de la IA ni rendirte ante ella. Necesitas un método que reparta bien el trabajo. Ella lee rápido y localiza; tú decides y respondes por el resultado.
+
+## Lo esencial en 3 líneas
+
+1. Un flujo de trabajo convierte lo que sabes sobre la IA en cinco hábitos: definir, preparar, instruir, pedir evidencia y validar.
+2. Pedir fuentes y verificarlas es lo que hace seguro el uso de un modelo con documentos.
+3. Empieza con una sola tarea repetitiva, mejórala con la práctica y recuerda: la IA localiza y acelera; la validación final es humana.
+
+---
+
+## Nota para el autor
+
+**Importante:** el manual "Nivel 4 — NLP y Gestión Documental" no está accesible en esta conversación (no pude comprobar si hay un archivo adjunto en el proyecto). Redacté el capítulo a partir de los conceptos del índice y de las reglas editoriales, sin cifras ni citas externas. Si quieres que lo alinee con el manual, vuelve a adjuntarlo y lo ajusto.
+
+**(a) Conceptos nuevos definidos:** flujo de trabajo con IA (secuencia fija de pasos repetible). No se introduce otro término técnico. Reutilizo alucinación, ventana de contexto y RAG con remisiones breves a los capítulos 5, 6 y 7.
+
+**(b) Puntos a verificar:**
+- El tiempo ahorrado en el ejemplo de Lucía aparece como "[verificar]"; no hay cifra.
+- El ejemplo de Lucía es ficticio y de ilustración. Si prefieres que sea un caso identificable del manual, indícalo.
+- Si el manual propone una estructura de instrucción (prompt) distinta de la de mi paso 3, conviene unificarla.
+
+**(c) Posibles solapamientos:**
+- Con los capítulos 6 y 7 (alucinaciones y ventana de contexto): los retomo en una línea cada uno sin reexplicarlos.
+- Con los capítulos 8, 9 y 10: el esqueleto de cinco pasos resume lo que ya hicieron esos casos. No debería sonar a repetición si los capítulos anteriores no usaron los mismos nombres de pasos; no tengo su texto en esta conversación, así que conviene que lo confirmes.
+- Extensión aproximada: unas 1.100 palabras, dentro del rango para 3 páginas.
+
+¿Lo apruebas o quieres ajustes? Si todo está listo, el siguiente paso es el glosario y la portada/índice, que redactaré cuando me lo pidas.

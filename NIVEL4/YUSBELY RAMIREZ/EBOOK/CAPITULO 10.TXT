@@ -1,0 +1,95 @@
+# 10. Caso 3: resumir y crear contenido largo
+
+*Resumir es fácil de pedir y difícil de verificar: el resumen suena bien aunque le falte lo más importante.*
+
+## Idea central
+
+Resumir y redactar piezas largas son las tareas donde más se usa la IA y donde más se confía en ella sin revisar. El modelo no "entiende" el documento como tú: trabaja por partes, dentro de su ventana de contexto, y produce texto plausible. Si sabes dividir el trabajo, anclarlo a tus fuentes y revisar con método, ahorras horas. Si no, acumulas errores que suenan convincentes.
+
+## Resumir: la analogía del asistente que lee en voz alta
+
+Imagina que le entregas un informe de 80 páginas a un asistente y le pides "resúmelo en una página". Si es bueno, no se limita a acortar. Te pregunta para quién es, qué decisión se va a tomar y qué no puede quedar fuera.
+
+Con un modelo de lenguaje pasa igual, solo que él no pregunta: rellena el hueco con lo más probable. Un resumen "en general" tiende a ser genérico. Por eso el primer control está en tu instrucción:
+
+- **Audiencia y uso:** "Para la gerencia comercial, que debe decidir si renueva el contrato".
+- **Formato y extensión:** "Cinco viñetas y un párrafo de conclusión".
+- **Qué incluir sí o sí:** cifras, fechas, responsables, riesgos.
+- **Qué hacer ante lo dudoso:** "Si algo no aparece en el texto, escribe 'no consta'".
+
+Esa última línea es tu defensa contra la alucinación, el fenómeno que vimos en el capítulo 6: sin ella, el modelo prefiere completar antes que admitir un vacío.
+
+## El problema del documento largo
+
+Como vimos en el capítulo 7, la ventana de contexto es lo máximo que el modelo puede tener a la vista en una misma conversación. Los documentos largos chocan con ese límite de dos maneras:
+
+1. **No caben.** Hay que dividirlos.
+2. **Caben, pero se diluyen.** Aun con espacio suficiente, la atención del modelo se reparte y los detalles del medio del texto pueden quedar poco representados [verificar con el manual si se documenta este efecto].
+
+La solución práctica es resumir por capas, como se hace con una mudanza: primero empaquetas por habitaciones y luego etiquetas las cajas.
+
+- **Capa 1:** divide el documento en secciones con sentido (capítulos, apartados), no en cortes arbitrarios.
+- **Capa 2:** pide un resumen de cada sección con el mismo formato.
+- **Capa 3:** pide un resumen de los resúmenes, indicando de qué sección sale cada punto.
+
+Cuando el documento es una biblioteca y no un solo archivo (actas, informes, correos), entra la técnica del capítulo 5: con RAG, el modelo busca los fragmentos relevantes en tus documentos y responde apoyándose en ellos, en lugar de leerlo todo.
+
+## Crear contenido largo: la analogía del arquitecto y los planos
+
+Redactar un informe, un boletín o un ebook de una sola petición es como pedirle a un constructor que levante una casa sin planos. Obtendrás paredes, pero no necesariamente la casa que querías. El modelo escribe palabra a palabra, y en textos largos tiende a repetirse, a perder el hilo y a cambiar de tono.
+
+El método que funciona se parece al trabajo de un arquitecto:
+
+1. **Plano:** tú defines objetivo, lector, tono y estructura. Puedes pedirle al modelo una propuesta de índice, pero la decisión es tuya.
+2. **Obra por tramos:** se redacta una sección por petición, recordándole el índice y el tono.
+3. **Material de origen:** si hay datos, citas o cifras, se los entregas tú. Lo que no esté en tu material, se marca como pendiente de verificar.
+4. **Inspección:** revisas cada tramo contra tu material antes de seguir.
+
+## Ejemplo aplicado: el informe trimestral de una consultora
+
+Marta dirige una consultora pequeña y debe entregar a un cliente un informe de 30 páginas sobre el trimestre. Dispone de tres actas de reunión, un documento de resultados y 40 correos relevantes.
+
+**Primer intento, el que no funciona.** Pega todo y escribe: "Hazme el informe". Recibe un texto fluido y bien presentado. Al revisarlo, descubre que menciona un acuerdo que nadie firmó y una fecha de entrega que no está en ninguna fuente.
+
+**Segundo intento, con método.**
+
+- Define el lector: el director del cliente, que no conoce los detalles técnicos.
+- Pide un índice y lo ajusta ella.
+- Resume cada acta por separado con el mismo formato: decisiones, responsables, plazos, pendientes.
+- Redacta el informe sección por sección, entregando en cada petición solo las fuentes de esa sección.
+- Pide al final una lista de "afirmaciones que dependen de una fuente" para comprobarlas una a una.
+
+El resultado no es mágico, pero sí rápido. La IA aceleró la lectura y el primer borrador, y Marta dedicó su tiempo a lo que solo ella puede hacer: comprobar y decidir.
+
+## Revisión: qué mirar siempre
+
+Un resumen o un texto largo pueden fallar de formas muy distintas, y conviene saber dónde buscar:
+
+- **Datos inventados o alterados:** cifras, nombres, fechas, atribuciones. Contrástalos con la fuente.
+- **Omisiones:** lo importante que desapareció. Pregúntate qué esperabas encontrar y no está.
+- **Cambios de matiz:** "podría" convertido en "se hará", o un riesgo suavizado.
+- **Repeticiones y saltos de tono** en las piezas largas escritas por tramos.
+
+Una buena práctica es pedirle al propio modelo que señale, para cada afirmación del resumen, el pasaje del que sale. Si no puede indicarlo, esa afirmación es sospechosa. Aun así, esa comprobación no sustituye la tuya: el modelo puede señalar un pasaje equivocado con la misma seguridad. La regla de todo este libro se mantiene: la IA localiza y acelera; la validación final es humana.
+
+## Lo esencial en 3 líneas
+
+- Un buen resumen empieza en tu instrucción: audiencia, formato, qué debe incluir y qué hacer cuando falte información.
+- Los documentos largos se trabajan por capas y los textos largos, por tramos con plano, no de una sola vez.
+- Cada dato, matiz y omisión se contrasta con la fuente: la IA acelera el borrador, tú firmas el resultado.
+
+---
+
+## Nota para el autor
+
+**(a) Conceptos nuevos definidos:** resumen por capas (resumir secciones y luego resumir los resúmenes); redacción por tramos con "plano" previo; trazabilidad (pedir el pasaje de origen de cada afirmación). No introduje términos técnicos nuevos fuera del glosario previsto.
+
+**(b) Puntos a verificar:**
+- **No encontré el manual "Nivel 4 — NLP y Gestión Documental" (UNEWEB)** en esta conversación ni en el proyecto, así que este capítulo se apoya solo en los conceptos de los capítulos 5, 6 y 7 y en prácticas generales. Si me lo adjuntas, contrasto el contenido y ajusto terminología.
+- El efecto de "dilución" de detalles en el medio de textos largos, marcado con [verificar] en el texto: confirma que el manual lo recoja o elimina la frase.
+- El caso de Marta es un ejemplo ilustrativo inventado, sin cifras; si prefieres un caso del manual, lo sustituyo.
+- La extensión ronda las 1.150 palabras (unas 3 páginas), dentro de lo previsto.
+
+**(c) Posibles solapamientos:** con el capítulo 7 (límite de la ventana de contexto y qué ocurre al excederla), con el capítulo 6 (alucinaciones y la instrucción "no consta") y con el capítulo 5 (RAG para bibliotecas de documentos). Solo los remito brevemente, pero conviene que compruebes que el capítulo 7 no explique ya la estrategia de dividir documentos, para no duplicarla. También puede haber cercanía con el capítulo 11 (flujo de trabajo) en el apartado "Revisión", que ese capítulo debería retomar sin repetir.
+
+Quedo a la espera de tu aprobación o de tus cambios antes de avanzar al capítulo 11.

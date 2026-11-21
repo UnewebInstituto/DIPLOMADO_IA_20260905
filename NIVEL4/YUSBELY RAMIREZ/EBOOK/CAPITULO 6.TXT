@@ -1,0 +1,80 @@
+# 6. Alucinaciones: por qué la IA se equivoca con seguridad
+
+*La respuesta más peligrosa de un modelo no es la que suena dudosa, sino la que suena perfecta y es falsa.*
+
+## Idea central
+
+Una **alucinación** es una respuesta que el modelo presenta con total seguridad, pero que es incorrecta, inventada o no se apoya en ninguna fuente real. No es un fallo ocasional ni un descuido que se corregirá solo: nace de la forma en que funciona un modelo de lenguaje. Entender por qué ocurre te permite detectarla, reducirla y, sobre todo, no depender de ella.
+
+## Por qué ocurre: el modelo completa, no verifica
+
+Como vimos en los capítulos 2 al 4, un modelo de lenguaje trabaja con **tokens** (fragmentos de texto) y, en cada paso, calcula cuál es el siguiente token más probable según el contexto. Eso es todo lo que hace. No consulta una enciclopedia interna ni comprueba hechos: produce el texto que *suena* más plausible.
+
+Piensa en un compañero de trabajo con muchísima labia que nunca dice "no lo sé". Le preguntas por una sentencia, una normativa o un dato de mercado y, en lugar de admitir que no lo tiene claro, improvisa una respuesta con el tono, el vocabulario y la estructura exactos que esperarías de un experto. Si la pregunta se parece a algo que ha visto muchas veces, probablemente acierte. Si toca un tema raro, reciente o muy específico, rellenará los huecos con lo que "encaja". El resultado se lee igual de convincente en ambos casos, y ahí está el problema: **la fluidez no es una señal de exactitud**.
+
+Por eso la seguridad del tono no te dice nada sobre la fiabilidad del contenido. El modelo no tiene un "medidor de duda" que se refleje en cómo redacta.
+
+## Cuándo es más probable que ocurra
+
+No todas las preguntas tienen el mismo riesgo. Estas situaciones disparan la probabilidad de error:
+
+- **Datos precisos y verificables:** cifras, fechas, porcentajes, nombres propios, números de artículo, direcciones.
+- **Referencias y citas:** títulos de estudios, autores, jurisprudencia, enlaces. El modelo puede fabricar una referencia que *tiene la forma* de una real sin que exista.
+- **Información reciente o muy específica de tu empresa:** lo que el modelo no vio durante su entrenamiento, o vio muy poco.
+- **Preguntas con premisa falsa:** si preguntas "¿qué dice el artículo 47 de la ley X sobre Y?" y ese artículo no dice nada de eso, el modelo tiende a seguirte la corriente en lugar de contradecirte.
+- **Documentos largos:** cuanto más material tiene que manejar, más fácil es que mezcle o pierda detalles (lo veremos en el capítulo 7).
+
+## Cómo reducir el riesgo (sin eliminarlo)
+
+Ninguna técnica garantiza cero alucinaciones. Pero cuatro hábitos bajan mucho la probabilidad y, sobre todo, facilitan descubrirlas:
+
+1. **Dale la fuente.** Es lo que hace el RAG, que vimos en el capítulo 5: en lugar de pedirle que recuerde, le entregas el documento y le pides que responda a partir de él. El modelo pasa de improvisar a consultar.
+2. **Pide que cite y localice.** Solicita que indique de qué párrafo, cláusula o página sale cada afirmación. Una respuesta sin ubicación no es comprobable.
+3. **Dale permiso para decir "no hay información".** Una instrucción como "si el documento no lo dice, responde que no consta" evita que rellene huecos por complacerte.
+4. **Pide menos por prompt.** Una tarea acotada ("extrae las fechas de vencimiento de este contrato") alucina menos que una abierta ("cuéntame todo lo importante").
+
+## Ejemplo aplicado de negocio
+
+Laura es asistente legal en una pequeña firma. Un cliente pregunta si puede resolver un contrato de arrendamiento antes de plazo sin penalización. Laura le pide a un asistente de IA que le resuma la jurisprudencia aplicable. La respuesta llega impecable: tres sentencias con número de expediente, fecha, tribunal y un párrafo explicando cada criterio. Todo suena a trabajo de un buen pasante.
+
+Antes de enviar nada, Laura aplica su rutina: busca cada sentencia en la base oficial. Dos existen, pero una de ellas dice algo distinto a lo que el modelo afirmaba. La tercera **no existe**: el modelo combinó elementos de casos reales para construir una referencia verosímil.
+
+Laura no descarta la herramienta. Cambia el método: ahora sube a la IA el contrato y las sentencias que ella misma ha seleccionado, y pide un resumen que cite el fragmento exacto de cada una. El tiempo que ahorra sigue siendo considerable, pero lo que llega al cliente ha pasado por sus ojos.
+
+Es la regla que atraviesa todo este libro: **la IA localiza y acelera; la validación final es humana**.
+
+## Un criterio práctico: cuánto verificar según lo que está en juego
+
+No necesitas comprobar cada coma con la misma intensidad. Ajusta el esfuerzo al riesgo:
+
+- **Bajo:** una lluvia de ideas para un asunto de correo. Si falla, no pasa nada.
+- **Medio:** un resumen interno de una reunión. Lee el original en las partes clave.
+- **Alto:** una cifra para un informe a dirección, una cláusula contractual, un dato que irá a un cliente o que se publicará con tu firma. Se verifica siempre contra la fuente.
+
+Cuanto más difícil o costoso sea corregir un error después, más obligatoria es la comprobación previa.
+
+## Lo esencial en 3 líneas
+
+- Una alucinación es una respuesta falsa dicha con seguridad: el modelo predice texto plausible, no verifica hechos, y por eso la fluidez no prueba exactitud.
+- Es más probable con datos precisos, citas, información reciente o específica y premisas falsas; se reduce dándole la fuente, pidiéndole que cite y permitiéndole decir "no consta".
+- Ninguna técnica la elimina: verifica en proporción al riesgo, porque la IA localiza y acelera, y la validación final es humana.
+
+---
+
+## Nota para el autor
+
+**(a) Conceptos nuevos definidos:** alucinación (definida en la idea central). Retoma *token* y *RAG* sin volver a explicarlos, con remisión a los capítulos 2 a 5.
+
+**(b) Puntos a verificar:**
+- **El manual "Nivel 4 — NLP y Gestión Documental" no está visible en esta sesión** (no hay ningún archivo en la carpeta de adjuntos). Este capítulo se apoya en el marco conceptual general y no incluye cifras, porcentajes, estudios ni citas. Si quieres que lo alinee con el enfoque, ejemplos o terminología exactos del manual, vuelve a adjuntarlo y lo ajusto.
+- El ejemplo de Laura es ilustrativo y ficticio. Si prefieres uno extraído del manual, dímelo.
+- [verificar] La mención a "base oficial" de jurisprudencia es genérica; conviene que el lector pueda sustituirla por la fuente de su país.
+- [verificar] No incluí causas técnicas adicionales (por ejemplo, la influencia de los datos de entrenamiento o de parámetros de generación) por no estar respaldadas en una fuente a la vista.
+
+**(c) Posibles solapamientos:**
+- Con el **capítulo 5 (RAG):** menciono RAG como mitigación en una línea. Si allí ya cubriste "RAG reduce alucinaciones" con detalle, conviene recortar esa viñeta.
+- Con el **capítulo 7 (ventana de contexto):** anticipo en una frase el efecto de los documentos largos; ahí debe desarrollarse.
+- Con los **capítulos 8 a 10:** las técnicas de "pedir cita y localizar" y "permiso para decir que no consta" se aplicarán allí sin reexplicarse. Evita repetirlas en esos capítulos.
+- No pude comparar con el texto exacto de los capítulos 1 a 5, porque no están en esta conversación. Si quieres una comprobación de coherencia terminológica, pégamelos.
+
+¿Apruebas este capítulo o quieres ajustes antes de pasar al 7?

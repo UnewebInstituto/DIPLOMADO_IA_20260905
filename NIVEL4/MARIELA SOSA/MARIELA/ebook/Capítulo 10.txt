@@ -1,0 +1,94 @@
+CAPÍTULO 10
+CÓMO EMPEZAR: HOJA DE RUTA PERSONAL
+
+¿Por dónde empiezo, si todo cambia tan rápido?
+
+Es probable que ya te hayas hecho esta pregunta. Cada semana aparece una herramienta nueva, un curso nuevo o un titular que promete cambiarlo todo. Es fácil sentir que vas tarde, o que necesitas dominar todo antes de dar el primer paso.
+
+Buenas noticias: no necesitas dominarlo todo. Si llegaste hasta aquí, ya tienes lo más difícil, que es un mapa mental. Sabes qué es un modelo, por qué las palabras se convierten en números, por qué una respuesta fluida no siempre es una respuesta correcta y cuándo conviene darle documentos propios al modelo. Este capítulo convierte ese mapa en un plan concreto.
+
+LA IDEA CENTRAL: EMPEZAR PEQUEÑO, CON CRITERIO
+
+Aprender a usar IA se parece menos a estudiar una carrera y más a aprender a cocinar en casa. No empiezas con un menú de degustación. Empiezas con un huevo frito, repites, ajustas la sal y, poco a poco, te atreves con recetas más complejas. Lo que te hace mejor cocinero no es leer sobre cocina, sino cocinar con frecuencia y probar lo que preparas.
+
+Con la IA ocurre lo mismo. El progreso viene de la práctica repetida sobre tareas reales de tu trabajo, no de acumular información sobre herramientas.
+
+Por eso, en lugar de pensar "tengo que aprender IA", conviene pensar "tengo una tarea concreta que quiero hacer mejor". Esa tarea será tu punto de partida.
+
+TU HOJA DE RUTA EN CUATRO ETAPAS
+
+Piensa en ella como una escalera. Cada peldaño se apoya en el anterior, y no hace falta subir todos de golpe.
+
+Etapa 1: Elige una tarea y observa
+
+Empieza por una actividad que cumpla tres condiciones: la haces con frecuencia, te resulta tediosa y un error no tendría consecuencias graves. Son buenos candidatos redactar un primer borrador de correo, resumir un texto largo, ordenar ideas para una reunión o reformular un párrafo.
+
+Evita al inicio las tareas donde un fallo sea costoso: cifras que irán a un informe oficial, decisiones sobre personas o datos confidenciales. Ya sabes por qué: el modelo puede equivocarse con total seguridad, y la confidencialidad de lo que escribes importa.
+
+Etapa 2: Aprende a pedir bien
+
+Un buen resultado depende mucho de una buena instrucción. Cuando le pidas algo a un modelo, intenta incluir cuatro elementos:
+
+- Contexto: quién eres y para qué lo necesitas.
+- Tarea: qué quieres exactamente.
+- Formato: cómo debe venir la respuesta (lista, tabla, tres párrafos).
+- Criterios: tono, extensión o aspectos que debe cuidar.
+
+Compara estas dos peticiones. La primera: "Resume este documento". La segunda: "Soy coordinadora de un equipo administrativo. Resume este documento en cinco puntos para una reunión de diez minutos y destaca las decisiones pendientes". La segunda no es más técnica; simplemente es más clara. Y casi nunca la primera respuesta es la definitiva: conversa, pide ajustes y corrige.
+
+Etapa 3: Verifica y registra
+
+Este es el hábito que separa el uso con criterio del uso ingenuo. Antes de usar un resultado, revísalo con las prácticas del capítulo anterior. Y lleva un registro sencillo, que puede ser una nota en tu computador, con tres columnas: qué pediste, qué funcionó y qué tuviste que corregir.
+
+Al cabo de unas semanas, ese registro te mostrará dónde la IA te ahorra tiempo de verdad y dónde te lo hace perder. Esa es información valiosa y solo tú puedes generarla.
+
+Etapa 4: Amplía con propósito
+
+Cuando una tarea ya funcione de manera estable, pregúntate si el siguiente paso aporta valor real. Quizá te convenga que el modelo trabaje con tus propios documentos, o encadenar varias tareas repetitivas. Es el terreno de los agentes y la automatización: recurre a ellos cuando tengas un proceso claro y comprobado, no antes. Automatizar un proceso confuso solo lo vuelve confuso más rápido.
+
+EJEMPLO APLICADO AL TRABAJO
+
+Imagina a Lucía, docente de secundaria. Cada semana dedica un par de horas a preparar rúbricas y adaptar materiales.
+
+Semana 1: elige una sola tarea, redactar borradores de rúbricas, y le pide al modelo una primera versión con el nivel del curso y los criterios que ella ya tiene claros.
+Semana 2: afina sus instrucciones. Descubre que obtiene mejores resultados cuando incluye un ejemplo de rúbrica que le gusta.
+Semana 3: empieza a anotar lo que corrige. Nota que el modelo a veces es vago con los criterios de evaluación y siempre los revisa.
+Semana 4: decide que para esta tarea el método le sirve y para otra no. Ya tiene una regla personal: "borrador con IA, versión final con mi criterio".
+
+Observa lo que Lucía no hizo: no probó diez herramientas, no automatizó nada y no delegó el juicio profesional. Hizo algo pequeño, repetible y verificable.
+
+TRES TRAMPAS FRECUENTES
+
+- La trampa de la herramienta: cambiar de aplicación cada semana en busca de la "mejor". Casi siempre importa más cómo pides que qué aplicación usas.
+- La trampa de la confianza: darle más autonomía al modelo solo porque las primeras respuestas fueron buenas.
+- La trampa de la prisa: querer resultados espectaculares en un día. Los beneficios suelen llegar con práctica sostenida y con expectativas realistas.
+
+TU PLAN DE 30 DÍAS
+
+Úsalo como punto de partida y adáptalo:
+
+- Días 1 a 7: elige una tarea y pruébala con varias instrucciones distintas.
+- Días 8 a 14: aplica la estructura de contexto, tarea, formato y criterios; empieza tu registro.
+- Días 15 a 21: revisa sistemáticamente cada resultado antes de usarlo y anota los errores.
+- Días 22 a 30: evalúa. ¿Cuánto tiempo ahorras? ¿Qué corriges siempre? Decide si ampliar a una segunda tarea o ajustar la primera.
+
+Al final del mes tendrás algo más útil que cualquier curso: evidencia propia sobre cómo la IA encaja en tu trabajo.
+
+IDEA CLAVE
+
+No necesitas saber todo sobre IA para usarla bien. Elige una tarea real, pide con claridad, verifica siempre y registra lo que aprendes. El criterio se construye con práctica, no con prisa.
+
+CIERRE DEL EBOOK
+
+Empezaste este libro preguntándote qué es la inteligencia artificial y lo terminas con un plan para usarla. En el camino pasaste de una idea difusa a conceptos que puedes explicar con tus propias palabras. Ese es el verdadero objetivo: que la IA deje de ser un misterio y se convierta en una herramienta que entiendes, cuestionas y diriges. La tecnología seguirá cambiando, pero lo que ya tienes, preguntas claras, mirada crítica y hábito de verificar, seguirá sirviéndote.
+
+DATOS Y AFIRMACIONES PARA VERIFICAR
+
+Este capítulo no incluye cifras, fechas, estudios ni citas. Revisa, por criterio editorial:
+
+1. La estructura de instrucción en cuatro elementos (contexto, tarea, formato, criterios) es una simplificación didáctica propia, no un estándar oficial. Si deseas atribuirla a alguna fuente, márcala como [VERIFICAR].
+2. La referencia al "capítulo anterior" supone que el capítulo 9 desarrolla prácticas de verificación; confirma que coincide con su contenido final.
+3. La mención de agentes y automatización remite al capítulo 8; confirma la coherencia de la terminología ("agentes", "automatización").
+4. La afirmación de que los beneficios "suelen llegar con práctica sostenida" es una generalización sin respaldo de un estudio concreto.
+5. El personaje de Lucía y su caso son ficticios, ilustrativos; si los publicas, conviene indicarlo o mantenerlo claramente como ejemplo.
+6. Longitud: aprox. 1.250 palabras (objetivo: 3 páginas, 1.200-1.350). Ajusta si Gamma la maqueta distinto.

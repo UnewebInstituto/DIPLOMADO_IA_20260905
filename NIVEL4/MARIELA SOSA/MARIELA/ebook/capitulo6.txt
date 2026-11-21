@@ -1,0 +1,69 @@
+## 6. Ética, privacidad y uso responsable
+
+**Mito:** "Si la herramienta es gratuita y está en internet, puedo pegarle cualquier documento: total, nadie lo va a leer."
+
+### Realidad
+
+Cuando escribes un prompt (la instrucción o pregunta que le das al modelo de lenguaje), ese texto viaja a los servidores de una empresa. Lo que ocurre después depende de la herramienta, de tu plan y de la configuración de tu cuenta.
+
+Esto cambia la pregunta de fondo. Ya no es solo "¿qué tan bien responde?", sino "¿qué estoy entregando para obtener esa respuesta?". Como vimos en el capítulo 5, la IA se equivoca. En este capítulo vemos el otro lado: qué cuidar tú.
+
+### Qué pasa con lo que escribes
+
+Cada servicio tiene sus propias políticas. Algunas herramientas pueden usar tus conversaciones para mejorar sus modelos, salvo que desactives esa opción. Otras ofrecen planes empresariales con condiciones distintas. Estas políticas cambian con frecuencia, así que no des por hecho lo que leíste hace meses.
+
+Una regla práctica: trata lo que pegas en una herramienta de IA como si lo enviaras por correo a un tercero. Antes de usarla con información sensible, lee su política de privacidad y revisa la configuración de tu cuenta.
+
+### Qué información no debes pegar
+
+Hay datos que conviene dejar fuera salvo que tengas autorización expresa y una herramienta aprobada para ello:
+
+- Datos personales de clientes, pacientes o empleados (nombres completos, cédulas, direcciones, teléfonos).
+- Información financiera: números de cuenta, estados de cuenta, claves.
+- Contratos, expedientes legales o información bajo confidencialidad.
+- Secretos comerciales: listas de precios internas, estrategias, planes no publicados.
+- Contraseñas y credenciales de acceso, siempre.
+
+**Ejemplo práctico.** Eres contador y quieres que la IA te ayude a redactar una carta explicativa para un cliente. En lugar de pegar la declaración completa con razón social, RIF y montos reales, describe la situación en general: "Un cliente presentó una declaración con un error en un período; necesito una carta formal que explique la corrección". Obtienes el borrador. Luego completas tú los datos reales en tu documento.
+
+Esa técnica se llama **anonimizar**: quitar o reemplazar lo que identifica a una persona o empresa. No es infalible, pero reduce mucho el riesgo.
+
+### Sesgos, autoría y transparencia
+
+Ya vimos que un modelo refleja los patrones de los datos con los que se entrenó. Eso tiene una consecuencia ética: si usas IA para filtrar candidatos, evaluar clientes o redactar comunicaciones sobre personas, puedes reproducir prejuicios sin notarlo. Las decisiones que afectan a personas las toma una persona.
+
+También conviene pensar en la autoría y en la honestidad:
+
+- **Derechos de autor.** Las reglas sobre quién es dueño de un texto o imagen generados por IA, y qué material puede usarse para entrenar modelos, varían según el país y siguen en discusión. Si vas a publicar o vender algo, consulta la norma que aplica en tu caso.
+- **Transparencia.** Algunas empresas, medios y clientes exigen que declares si usaste IA. Si no estás seguro, pregunta antes de entregar.
+- **Responsabilidad.** Si firmas un informe, el responsable eres tú, no la herramienta. "Lo hizo la IA" no es una defensa válida ante un cliente ni ante un jefe.
+
+### Un hábito de cuatro preguntas
+
+Antes de usar IA en una tarea de trabajo, hazte estas preguntas:
+
+1. ¿Estoy autorizado a usar esta herramienta con esta información?
+2. ¿Puedo quitar o cambiar los datos que identifican a alguien?
+3. ¿Voy a verificar el resultado antes de entregarlo?
+4. ¿Debo avisar a alguien de que usé IA?
+
+Si alguna respuesta es "no sé", detente y consulta con quien corresponda en tu organización.
+
+### Reglas internas: lo que tu equipo debería tener
+
+Si trabajas en una empresa, pregunta si existe una política de uso de IA. Si no existe, propón una sencilla. Basta con definir qué herramientas están permitidas, qué tipo de información no se puede compartir y quién revisa los resultados importantes. Una página clara vale más que un reglamento que nadie lee.
+
+Y si trabajas por tu cuenta, escribe tus propias reglas. Lo que decidas hoy te protege cuando tengas prisa.
+
+### Mito / Realidad
+
+| Mito | Realidad |
+|---|---|
+| "Si es gratis, puedo pegar cualquier cosa." | Lo que escribes sale de tu equipo. Revisa la política de privacidad y no compartas datos sensibles sin autorización. |
+| "Si la IA lo escribió, la responsabilidad es de la IA." | La responsabilidad es de quien firma, envía o publica el resultado. |
+| "Un modelo no tiene prejuicios, es una máquina." | Aprende de datos creados por personas y puede reproducir sus sesgos. |
+| "Anonimizar es innecesario." | Quitar los datos identificables reduce el riesgo, aunque no lo elimina. |
+
+### Para recordar
+
+Usar IA con criterio empieza antes de escribir el prompt: decide qué información puedes compartir y cuál no. La herramienta acelera el trabajo, pero la verificación final y la responsabilidad siguen siendo tuyas. Ante la duda, anonimiza, consulta y avisa.

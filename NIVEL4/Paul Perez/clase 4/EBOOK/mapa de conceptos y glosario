@@ -1,0 +1,57 @@
+# Cierre: mapa de conceptos y glosario
+
+Llegaste al final del recorrido. Antes de dejarlo, mira todo el camino en una sola página y quédate con un glosario para consultar cuando lo necesites.
+
+## Mapa de conceptos
+
+Piensa en el eBook como un mapa de metro con una sola línea y varias paradas. Cada parada se apoya en la anterior.
+
+1. **El punto de partida.** La inteligencia artificial es el campo general (caps. 1 y 2). Funciona con datos, algoritmos y modelos (cap. 3).
+2. **Cómo aprende.** El aprendizaje automático permite que un sistema mejore con ejemplos (cap. 4). Las redes neuronales y el aprendizaje profundo llevan esa idea más lejos (cap. 5).
+3. **Cómo lee el lenguaje.** Los tokens, los embeddings y la atención convierten el texto en algo que un modelo puede procesar (cap. 6).
+4. **Cómo genera.** La IA generativa y los modelos de lenguaje producen texto nuevo, con la ventana de contexto y RAG como apoyo (cap. 7).
+5. **Cómo la usas tú.** Un buen prompt marca la diferencia entre una respuesta vaga y una útil (cap. 8).
+6. **Dónde tiene límites.** Las alucinaciones exigen verificar (cap. 9). Los sesgos, la privacidad y la ética exigen criterio (cap. 10).
+7. **Hacia dónde sigues.** Tu hoja de ruta personal convierte lo aprendido en hábitos (cap. 11).
+
+## Glosario
+
+- **Algoritmo:** conjunto de pasos ordenados para resolver una tarea (cap. 3).
+- **Alucinación:** respuesta que suena convincente pero es falsa o inventada (cap. 9).
+- **Aprendizaje automático:** forma de lograr que un sistema aprenda patrones a partir de ejemplos, sin darle reglas escritas una a una (cap. 4).
+- **Aprendizaje profundo:** aprendizaje automático basado en redes neuronales de muchas capas (cap. 5).
+- **Atención:** mecanismo que permite al modelo decidir qué partes del texto pesan más al interpretar cada palabra (cap. 6).
+- **Datos:** información (texto, imágenes, cifras) con la que se entrena y se alimenta un modelo (cap. 3).
+- **Embedding:** representación numérica del significado de un texto, que permite comparar ideas por cercanía (cap. 6).
+- **IA generativa:** IA capaz de crear contenido nuevo, como texto o imágenes (cap. 7).
+- **Inteligencia artificial:** campo que busca que las máquinas realicen tareas que normalmente requieren inteligencia humana (cap. 1).
+- **Modelo:** resultado del entrenamiento; lo que aplica lo aprendido a datos nuevos (cap. 3).
+- **Modelo de lenguaje (LLM):** modelo entrenado con grandes cantidades de texto para predecir y generar lenguaje (cap. 7).
+- **Prompt:** instrucción o texto que le das a un modelo para obtener una respuesta (cap. 8).
+- **RAG:** técnica que permite al modelo consultar documentos externos antes de responder (cap. 7).
+- **Red neuronal:** sistema formado por capas de unidades sencillas conectadas entre sí, inspirado de forma muy libre en el cerebro (cap. 5).
+- **Sesgo:** tendencia sistemática que lleva a resultados injustos o distorsionados, a menudo heredada de los datos (cap. 10).
+- **Token:** fragmento de texto, a veces una palabra y a veces una parte, que el modelo usa como unidad (cap. 6).
+- **Ventana de contexto:** cantidad de texto que el modelo puede tener presente a la vez en una conversación (cap. 7).
+
+Ahora tienes el vocabulario para entender la IA, usarla y hablar de ella con criterio. El siguiente paso es practicar.
+
+---
+
+FICHA DE CONTROL (no forma parte del eBook)
+
+a) Conceptos definidos en este capítulo: ninguno nuevo. El glosario recapitula, en una frase, los conceptos definidos en los capítulos 1 a 10.
+
+b) Analogías y ejemplos utilizados: el mapa de metro de una sola línea. No se retoma el caso de las reseñas de clientes, porque solo debe aparecer en los caps. 4, 9 y 10.
+
+c) Términos fijados (glosario): algoritmo, alucinación, aprendizaje automático, aprendizaje profundo, atención, datos, embedding, IA generativa, inteligencia artificial, modelo, modelo de lenguaje (LLM), prompt, RAG, red neuronal, sesgo, token, ventana de contexto.
+
+d) Remisiones a otros capítulos: caps. 1 a 11, una por entrada del mapa y del glosario.
+
+e) Datos marcados [VERIFICAR]: ninguno.
+
+f) Posibles puntos de conflicto con otros capítulos:
+- En esta conversación no tuve acceso a las fichas de control ni al texto de los capítulos anteriores, solo al índice fijo y a las reglas del proyecto. Por eso las definiciones del glosario están redactadas desde el índice y pueden diferir en matices de las definiciones exactas de los capítulos.
+- Conviene comprobar tres cosas: que cada definición coincida con el recuadro CONCEPTO CLAVE de su capítulo, que el capítulo remitido para cada término sea el que de verdad lo define, y que no falte ningún término fijado en las fichas (por ejemplo, términos de los caps. 3, 4 o 8 que yo no pueda ver).
+- Si me pasas las fichas, ajusto el glosario en una sola vuelta.
+- Extensión: unas 550 palabras, dentro del objetivo del índice.

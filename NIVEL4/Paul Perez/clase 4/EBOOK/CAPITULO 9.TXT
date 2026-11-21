@@ -1,0 +1,110 @@
+# Cap. 9. Cuando la IA se equivoca: alucinaciones y verificación
+
+Imagina que le pides a un asistente de IA un resumen de las reseñas de clientes de tu empresa. Responde en segundos, con buen tono y una frase muy convincente: "Varios clientes destacan la rapidez del servicio de atención telefónica". Lo lees satisfecho. Pero tu empresa no tiene atención telefónica, y ninguna reseña dice eso. La frase suena perfecta y es falsa.
+
+## Por qué una IA puede inventar con seguridad
+
+En el capítulo 7 vimos que un modelo de lenguaje genera texto eligiendo, palabra a palabra, la continuación más probable. Esa es la raíz del problema. El modelo no consulta una base de hechos ni distingue entre "esto es cierto" y "esto suena bien". Produce lo que encaja con el patrón.
+
+Por eso, cuando le falta información, no se queda en silencio. Completa el hueco con algo verosímil. Ese fenómeno se llama **alucinación**: una respuesta que el modelo presenta con aplomo pero que es falsa, inexacta o no está respaldada por ninguna fuente.
+
+Piensa en un actor de teatro que debe improvisar cuando olvida su línea. No se queda callado ni avisa al público: sigue la escena con total naturalidad y, además, con mucho oficio. El resultado suena bien dentro de la obra, pero nadie ha comprobado que sea verdad.
+
+## Cómo se ven las alucinaciones
+
+No todas se parecen. Estas son las más habituales:
+
+- **Datos inventados:** cifras, fechas o nombres que no existen.
+- **Fuentes falsas:** citas, estudios o enlaces con aspecto de reales, pero inexistentes.
+- **Detalles añadidos:** un resumen correcto en general al que se cuela un dato que no estaba en el texto original.
+- **Razonamientos con fallos:** pasos que parecen lógicos y llegan a una conclusión errónea.
+- **Falsa seguridad:** el error viene con el mismo tono firme que un acierto.
+
+Este último punto es el más traicionero. En una persona, la duda suele notarse. En un modelo, la redacción fluida no indica fiabilidad.
+
+## Cuándo es más probable que ocurran
+
+El riesgo sube en algunas situaciones concretas:
+
+- Preguntas sobre temas muy específicos o poco documentados.
+- Peticiones de datos exactos: cifras, fechas, referencias, normativa.
+- Información reciente que el modelo puede no conocer.
+- Instrucciones ambiguas o preguntas que dan por cierta una premisa falsa.
+- Textos largos, donde es más fácil que se pierda un detalle.
+
+Dos ideas ya vistas ayudan a reducir el riesgo: dar al modelo el material de partida, como explicaba el capítulo 7 con RAG, y pedirle con claridad lo que necesitas, como practicamos en el capítulo 8. Reducen el riesgo, pero no lo eliminan. Ninguna técnica garantiza cero errores.
+
+## Verificar: un hábito, no una sospecha
+
+Verificar no significa desconfiar de todo. Significa dedicar más esfuerzo donde más cuesta equivocarse. Un método sencillo son tres preguntas:
+
+1. **¿Qué pasa si esto está mal?** Un error en un borrador de correo es menor. Uno en un contrato, un informe financiero o un dato médico puede salir caro.
+2. **¿Puedo comprobarlo rápido?** Contrasta cifras, nombres y fechas con la fuente original.
+3. **¿Me ha dado una fuente que existe?** Abre el enlace o busca el documento. Si no aparece, trátalo como inventado.
+
+Algunos trucos prácticos:
+
+- Pide al modelo que indique de dónde sale cada afirmación y que diga cuándo no lo sabe.
+- Dale permiso para responder "no tengo información suficiente".
+- Pídele que trabaje solo con el texto que le pasas.
+- Contrasta los datos importantes con una segunda fuente fiable.
+- Sé especialmente cuidadoso con los datos exactos: son los que el modelo más tiende a inventar.
+
+CONCEPTO CLAVE: una alucinación es una respuesta falsa o sin respaldo que un modelo de lenguaje presenta con total seguridad, y la defensa más eficaz es contrastar lo importante con fuentes fiables antes de usarlo.
+
+## Caso práctico: el resumen de reseñas, revisado
+
+Volvamos a las reseñas de clientes del capítulo 4. Una responsable de atención al cliente pide a un asistente que resuma las reseñas del último trimestre y destaque los problemas más frecuentes. El resultado incluye la frase de la atención telefónica y una afirmación más: "la mayoría de las quejas se concentran en los plazos de entrega".
+
+Ella aplica el método:
+
+1. **Valora el riesgo.** El resumen irá a la dirección y puede orientar decisiones. El riesgo es alto.
+2. **Comprueba contra la fuente.** Busca "atención telefónica" en las reseñas originales y no aparece. Revisa las quejas por plazos de entrega: son solo una parte pequeña, no la mayoría.
+3. **Corrige.** Vuelve a pedir el resumen, esta vez con una instrucción distinta: "Usa solo las reseñas que te paso. Cita una frase textual como apoyo de cada punto. Si algo no está en las reseñas, no lo incluyas".
+
+El nuevo resumen es más corto, más pobre en adornos y mucho más útil: cada punto se puede comprobar en segundos.
+
+La lección: la IA te ahorró tiempo de lectura, pero la responsabilidad del contenido final seguía siendo de la persona. Un asistente puede redactar el primer borrador. Quien firma el informe es quien responde por él.
+
+## Ponlo a prueba
+
+1. ¿Por qué un modelo de lenguaje puede inventar un dato en lugar de decir que no lo sabe? Explícalo con tus palabras.
+2. Un asistente te da una cita con título de estudio, autor y enlace. ¿Qué dos comprobaciones harías antes de usarla en un trabajo?
+3. Piensa en una tarea de tu día a día. ¿Qué nivel de verificación necesitaría una respuesta de IA en ese caso y por qué?
+
+---
+
+## FICHA DE CONTROL (no forma parte del eBook)
+
+**a) Conceptos definidos en este capítulo**
+- Alucinación (concepto principal).
+- Verificación como hábito proporcional al riesgo.
+
+**b) Analogías y ejemplos utilizados**
+- Analogía: actor de teatro que improvisa al olvidar su línea.
+- Gancho: resumen de reseñas con una "atención telefónica" inexistente.
+- Caso práctico: la responsable de atención al cliente que verifica y corrige el resumen de reseñas (retomado del cap. 4).
+- Método de tres preguntas (riesgo, comprobación rápida, fuente real).
+
+**c) Términos fijados (glosario)**
+- Alucinación.
+- Modelo de lenguaje (usado de forma consistente; "asistente" se usa solo como término coloquial para el producto con el que conversa el usuario).
+- Verificar / contrastar con fuentes fiables.
+
+**d) Remisiones a otros capítulos**
+- Cap. 4: caso de las reseñas de clientes.
+- Cap. 7: generación palabra a palabra y RAG.
+- Cap. 8: cómo pedir con claridad (prompts).
+- Mención implícita al cap. 10 (responsabilidad): ninguna explícita, para no adelantar contenido.
+
+**e) Datos marcados [VERIFICAR]**
+- Ninguno: el capítulo evita cifras, fechas y nombres de productos.
+
+**f) Posibles puntos de conflicto con otros capítulos**
+- No tengo accesibles en esta conversación las fichas de control de los caps. 1 a 8, así que no he podido contrastarlas. Pásamelas (o pega al menos las de los caps. 4, 7 y 8) y compruebo que no se repiten analogías ni gancho.
+- Del caso de las reseñas (cap. 4) solo conozco el planteamiento general, no su desarrollo. Si allí el análisis de reseñas se hacía con un clasificador y no con un asistente conversacional, habrá que ajustar el caso práctico de este capítulo.
+- Verifica que "alucinación" no esté definida ya en el cap. 7; si lo está, conviene reducir aquí la definición a una remisión.
+- Verifica que la analogía del actor de teatro no se haya usado antes.
+- Verifica que el cap. 7 describa la generación como "la continuación más probable", para mantener la coherencia terminológica.
+
+**Propuesta (pendiente de tu aprobación):** si quieres que el cap. 10 retome el caso de las reseñas desde la privacidad (datos personales en las reseñas), conviene no usar aquí ese ángulo. Así queda libre.

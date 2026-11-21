@@ -1,0 +1,87 @@
+## 5. Alucinaciones, sesgos y límites
+
+**Mito:** "Si una herramienta de IA responde con seguridad y buen estilo, lo que dice debe de ser correcto."
+
+### Realidad: un modelo de lenguaje suena seguro aunque se equivoque
+
+Como vimos en el capítulo 3, un modelo de lenguaje funciona prediciendo cuál es el siguiente token (un fragmento de texto, a veces una palabra entera y a veces solo una sílaba) más probable. No consulta una base de datos de hechos verificados. Construye texto que *resulta plausible*.
+
+Plausible no significa verdadero. Esa es la raíz de casi todos los errores que verás en este capítulo.
+
+### Qué es una alucinación
+
+Una alucinación es una respuesta que suena correcta pero es falsa o inventada, y que el modelo presenta con total naturalidad. No es una mentira, porque el modelo no sabe que se equivoca. Tampoco es un fallo raro: es una consecuencia de cómo funciona.
+
+Suele aparecer en estos casos:
+
+- **Datos concretos:** fechas, cifras, nombres, direcciones.
+- **Fuentes:** citas textuales, artículos, sentencias o libros que no existen, con título y autor creíbles.
+- **Temas poco documentados:** cuanto menos material hubo sobre algo, más rellena el modelo con invenciones verosímiles.
+- **Preguntas con premisa falsa:** si preguntas por una norma que no existe, puede describírtela con detalle.
+
+**Un ejemplo de oficina.** Una asistente legal pide: "Dame tres sentencias que respalden esta postura". El modelo entrega tres, con número de expediente, tribunal y fecha. Se ven impecables. Al buscarlas, ninguna existe. El modelo imitó el *formato* de una sentencia sin tener acceso a una real.
+
+La lección no es "no uses la herramienta". Es que cualquier cita, cifra o referencia debe contrastarse con la fuente original antes de usarla.
+
+### Por qué las alucinaciones no desaparecen del todo
+
+Los desarrolladores han reducido los errores con mejores entrenamientos y con herramientas que consultan fuentes externas. Aun así, no hay modelo de lenguaje que pueda garantizar que nunca inventa algo. Piensa que reducir no equivale a eliminar.
+
+Dos factores los empeoran:
+
+1. **Prompts vagos.** Si no das datos, el modelo completa con lo que parece razonable.
+2. **Presión por responder.** Muchas herramientas tienden a dar una respuesta en lugar de admitir que no saben.
+
+Puedes ayudar con instrucciones como: "Si no estás seguro, dilo" o "Usa solo la información del texto que te pego". No son infalibles, pero ayudan.
+
+### Sesgos: cuando el modelo repite lo que aprendió
+
+Un modelo aprende de grandes cantidades de texto escrito por personas. Ese texto contiene estereotipos, omisiones y desequilibrios. El modelo puede reproducirlos sin que nadie se lo pida. A eso lo llamamos sesgo.
+
+Algunas formas en que puede aparecer:
+
+- **Estereotipos:** asociar ciertas profesiones o rasgos con un género o un origen.
+- **Predominio de un idioma o cultura:** las respuestas pueden reflejar mejor la realidad de unos países que la de otros.
+- **Ausencia de voces:** lo que está poco representado en los textos de entrenamiento queda mal representado en las respuestas.
+
+**Un ejemplo de oficina.** Un equipo de recursos humanos usa una herramienta para redactar descripciones de puestos. Al revisar varias versiones, nota que el lenguaje cambia según el cargo y favorece, sin querer, a cierto perfil de candidato. Nadie lo programó así. El sesgo venía en los datos y pasó inadvertido hasta que una persona lo leyó con atención.
+
+Por eso, cuando la IA interviene en decisiones que afectan a personas (contratar, evaluar, aprobar un crédito), la revisión humana es indispensable. Volveremos a esto en el capítulo 6.
+
+### Los límites que conviene conocer
+
+Más allá de alucinaciones y sesgos, hay límites prácticos que explican muchos errores cotidianos.
+
+**Conocimiento con fecha de corte.** Un modelo se entrena con información hasta cierto momento. Lo posterior no lo conoce, salvo que la herramienta tenga acceso a búsqueda. Para normas, precios o noticias recientes, verifica siempre.
+
+**Ventana de contexto limitada.** La ventana de contexto es la cantidad de texto que el modelo puede tener presente a la vez: tu prompt, lo que le has pegado y su propia respuesta. Si la conversación o el documento es muy largo, puede perder detalles del principio o pasarlos por alto. Si trabajas con un informe extenso, pídele resúmenes por partes y comprueba que no falte nada importante.
+
+**Cálculo y lógica frágiles.** Un modelo de lenguaje no es una calculadora. Puede equivocarse en sumas, porcentajes o conciliaciones, y explicar el error con mucha convicción. Si manejas números, recalcula en tu hoja de cálculo.
+
+**Sin comprensión real del contexto de tu empresa.** No conoce tus acuerdos internos, tus clientes ni tus criterios, salvo lo que le cuentes en el prompt. Y aun así, no puede juzgar cuál es la decisión correcta para ti.
+
+**Respuestas distintas para la misma pregunta.** Si repites un prompt, puede responder de otro modo. Esto no es un fallo, pero obliga a revisar cada resultado en lugar de dar por buena la primera versión.
+
+### Un hábito de verificación en tres pasos
+
+Para usar la IA con criterio, adopta esta rutina breve antes de dar algo por bueno:
+
+1. **Identifica lo verificable:** cifras, nombres, fechas, citas, normas.
+2. **Contrástalo con la fuente original:** el documento, la ley, el sistema contable, la página oficial.
+3. **Decide tú:** si algo no se puede comprobar, no lo uses o márcalo como pendiente.
+
+Esto no quita utilidad a la herramienta. Un borrador que antes te tomaba una hora ahora te toma diez minutos, y dedicas cinco a revisarlo. La IA acelera el trabajo; la verificación final la hace una persona.
+
+### Mito / Realidad
+
+| Mito | Realidad |
+|---|---|
+| Si responde con seguridad, tiene razón. | El tono seguro no indica exactitud. Un modelo de lenguaje puede inventar con total fluidez. |
+| Las alucinaciones son fallos que pronto desaparecerán por completo. | Se reducen, pero siguen siendo posibles. La verificación sigue siendo necesaria. |
+| La IA es neutral porque es una máquina. | Aprende de textos humanos y puede reproducir sus sesgos. |
+| Si le pego un documento largo, lo leerá entero sin problema. | La ventana de contexto es limitada y puede pasar por alto detalles. |
+| Si sabe redactar, también sabe calcular. | Puede equivocarse en operaciones básicas. Recalcula con tus propias herramientas. |
+
+### Para recordar
+
+Un modelo de lenguaje genera texto plausible, no verdad comprobada, y por eso puede alucinar, repetir sesgos y fallar con cifras o documentos largos. Trátalo como un borrador veloz y verifica siempre lo importante antes de usarlo. La decisión final es tuya.

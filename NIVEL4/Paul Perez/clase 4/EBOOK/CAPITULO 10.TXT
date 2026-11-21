@@ -1,0 +1,100 @@
+# Capítulo 10. IA responsable: sesgos, privacidad y ética
+
+Marta trabaja en recursos humanos y prueba una herramienta que ordena candidaturas. Le ahorra horas de trabajo. A la semana nota algo raro: casi todos los perfiles que la herramienta destaca se parecen entre sí. Nadie programó esa preferencia. Entonces, ¿de dónde salió?
+
+## De dónde vienen los sesgos
+
+Un modelo aprende de ejemplos, como vimos al hablar de los datos de entrenamiento en el capítulo 3. Si esos ejemplos reflejan desigualdades, el modelo las aprende y las repite.
+
+Piensa en una balanza de cocina mal calibrada que marca siempre veinte gramos de más. No lo hace con mala intención, pero cada pesada sale torcida. Y si nunca la comparas con otra balanza, no te das cuenta.
+
+Un **sesgo** es justamente eso: una desviación sistemática en los resultados que favorece o perjudica a ciertas personas o grupos. Suele tener tres orígenes:
+
+- **Datos incompletos.** Si un grupo casi no aparece en los ejemplos, el modelo lo entiende peor.
+- **Datos que arrastran el pasado.** Si antes se contrataba sobre todo a un perfil, el modelo concluye que ese es el "correcto".
+- **Objetivos mal elegidos.** Si le pides optimizar algo sin pensar en sus efectos, lo hará a costa de lo que no mediste.
+
+El sesgo no desaparece por usar más datos ni por tener un modelo más potente. Hay que buscarlo a propósito.
+
+## Privacidad: lo que escribes también viaja
+
+Los **datos personales** son cualquier información que identifica a una persona: nombre, correo, número de documento, dirección, una foto o una voz. Cuando los pegas en una herramienta de IA, salen de tu ordenador.
+
+Qué ocurre después depende del servicio, del plan contratado y de sus condiciones de uso [VERIFICAR: varía según proveedor y puede cambiar]. Algunas herramientas conservan lo que escribes. Otras pueden usarlo para mejorar sus modelos.
+
+Una pregunta sencilla te ayuda: ¿diría esto en voz alta en una sala llena de desconocidos? Si la respuesta es no, no lo pegues tal cual.
+
+Tres hábitos útiles:
+
+- **Anonimiza.** Quita o sustituye los datos que identifican (nombres, correos, números) antes de escribir.
+- **Lee las condiciones.** Comprueba qué hace la herramienta con tu información.
+- **Usa las vías aprobadas.** Si tu organización ofrece una herramienta autorizada, prefiérela a una cuenta personal.
+
+## Transparencia y responsabilidad
+
+Cuando un sistema influye en decisiones sobre personas (un crédito, un empleo, un diagnóstico), no basta con que funcione. Hay que poder explicar por qué llegó a ese resultado. Como vimos con las redes neuronales en el capítulo 5, seguir ese camino no siempre es fácil, y por eso conviene exigir explicaciones y documentación a quien ofrece el sistema.
+
+Aquí aparece una regla simple: la herramienta no responde de sus errores, la persona sí. Por eso hace falta **supervisión humana**: alguien con criterio, con información suficiente y con poder real para cambiar la decisión. Una persona que solo pulsa "aceptar" no cuenta como supervisión.
+
+Dos asuntos más, que solo mencionamos. Conviene avisar cuando un contenido se ha hecho con ayuda de IA. Y las reglas sobre derechos de autor y protección de datos varían según el país y siguen cambiando [VERIFICAR: normativa vigente en tu país].
+
+CONCEPTO CLAVE: La IA responsable es el uso de sistemas de IA que busca reducir sesgos, proteger los datos personales, explicar sus resultados y mantener siempre a una persona responsable de las decisiones.
+
+## Caso práctico: las reseñas de clientes, otra vez
+
+Volvemos a las reseñas de clientes del capítulo 4. Imagina que la empresa decide usar los resultados para priorizar a quién atiende primero. Antes de hacerlo, aplica estas tres preguntas.
+
+**¿Quién podría salir perjudicado?** Piensa en clientes que escriben con modismos, con faltas o con frases muy breves. Si el modelo los interpreta peor, sus quejas quedarán más abajo en la lista. Para comprobarlo, revisa una muestra de resultados por tipo de cliente y compara si los errores se reparten por igual.
+
+**¿Qué datos personales contienen?** Las reseñas pueden incluir nombres, correos o números de pedido. Antes de enviarlas a cualquier herramienta externa, anonimízalas.
+
+**¿Quién decide?** Si el resultado afecta a un cliente, una persona revisa los casos dudosos y puede corregir la decisión. El modelo propone; el equipo decide.
+
+Fíjate en que ninguna de las tres medidas exige saber programar. Exigen hacerse las preguntas a tiempo.
+
+## Ponlo a prueba
+
+1. ¿Por qué una herramienta puede mostrar un sesgo aunque nadie lo haya programado? Responde con la analogía de la balanza.
+2. Antes de pegar un texto en una herramienta de IA, ¿qué tres hábitos te ayudan a proteger datos personales?
+3. ¿Qué diferencia hay entre una supervisión humana real y pulsar "aceptar" sin revisar?
+
+---
+
+## FICHA DE CONTROL (no forma parte del eBook)
+
+**a) Conceptos definidos en este capítulo**
+- Sesgo (desviación sistemática que favorece o perjudica a grupos).
+- Datos personales.
+- Supervisión humana.
+- Anonimizar (definido en el propio texto).
+- IA responsable (recuadro CONCEPTO CLAVE).
+
+**b) Analogías y ejemplos utilizados**
+- Analogía: balanza de cocina mal calibrada.
+- Gancho: Marta y la herramienta de preselección de candidaturas.
+- Prueba de privacidad: "¿lo diría en voz alta en una sala llena de desconocidos?".
+- Caso práctico: reseñas de clientes usadas para priorizar la atención.
+
+**c) Términos fijados (glosario)**
+- sesgo
+- datos personales
+- anonimizar
+- supervisión humana
+- IA responsable
+
+**d) Remisiones a otros capítulos**
+- Cap. 3 (datos de entrenamiento).
+- Cap. 4 (caso de las reseñas de clientes).
+- Cap. 5 (dificultad para seguir cómo una red neuronal llega a un resultado).
+
+**e) Datos marcados [VERIFICAR]**
+- Qué hacen las herramientas con lo que el usuario escribe (varía según proveedor y plan).
+- Normativa sobre derechos de autor y protección de datos en el país del lector.
+
+**f) Posibles puntos de conflicto con otros capítulos**
+- No tuve acceso a las fichas de control ni al texto de los capítulos 1 a 9 (solo consta en el proyecto que se pidieron). Por eso no he podido contrastar ni analogías ni terminología. Conviene revisar sobre todo estos puntos:
+  - Que el caso de las reseñas del cap. 4 encaje con lo que aquí se dice, que se limita a "priorizar la atención" y a que las reseñas pueden contener datos personales. Si el cap. 4 fija otra tarea, hay que ajustar el caso práctico.
+  - Que el cap. 3 o el 5 no hayan definido ya "sesgo" o "datos personales", y que la afirmación sobre la explicabilidad de las redes neuronales concuerde con el cap. 5.
+  - Que la balanza, el gancho de Marta y la prueba de la "sala llena" no se hayan usado antes.
+  - La elección entre "modelo" y "modelo de lenguaje" o "LLM": aquí uso "modelo" en sentido general.
+- Propuesta: si me pegas las fichas de control de los capítulos 1 a 9, hago la comprobación y ajusto lo necesario.

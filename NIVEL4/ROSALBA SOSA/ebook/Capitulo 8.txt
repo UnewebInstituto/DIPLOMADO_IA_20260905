@@ -1,0 +1,12 @@
+Antes de redactar, una aclaración: el índice vigente aprobado no coincide con el título que pides.
+
+- **Capítulo 8 aprobado:** "RAG: cuando la IA trabaja con tus documentos".
+- **"Límites y riesgos: alucinaciones y sesgos"** no figura en el índice. Las alucinaciones corresponden al capítulo 9, y los sesgos no tienen capítulo propio (encajarían en el 10, sobre ética).
+
+No quiero redactar algo que luego choque con el resto del libro. ¿Cómo prefieres proceder?
+
+1. **Redactar el capítulo 8 según el índice** (RAG). Es la opción más segura: mantiene la estructura aprobada y evita solapamientos con el 9.
+2. **Redactar el capítulo 9** (alucinaciones), tal como está en el índice, con una mención breve a los sesgos o remitiéndolos al capítulo 10.
+3. **Modificar el índice**, por ejemplo: cap. 8 "Límites y riesgos: alucinaciones y sesgos", y mover RAG al 9 como solución práctica ("cómo reducirlas"). Tendría sentido pedagógico (problema antes que remedio), pero exigiría reajustar los capítulos 9 y 10 para no repetir contenido.
+
+Dime cuál eliges y lo redacto de inmediato con la estructura acordada (gancho, explicación con subtítulos y ejemplo, recuadro "Idea clave" y tres preguntas "Para reflexionar"), además de la línea final de posibles repeticiones o inconsistencias.

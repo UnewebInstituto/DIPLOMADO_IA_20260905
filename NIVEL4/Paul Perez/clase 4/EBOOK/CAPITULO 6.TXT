@@ -1,0 +1,90 @@
+# Capítulo 6. Cómo una IA lee el lenguaje: tokens, embeddings y atención
+
+Son las once de la noche y escribes deprisa en el móvil: "resumeme este corre de mañana, q tengo prisa". Tiene una falta, una abreviatura y una palabra a medias. Aun así, el asistente te devuelve un resumen impecable. ¿Cómo ha entendido algo que ni siquiera está bien escrito?
+
+La respuesta es que una IA no lee como tú. En este capítulo seguimos el recorrido que hace tu mensaje desde que llega hasta que el sistema puede trabajar con él.
+
+## Una IA solo entiende de números
+
+Como vimos en el capítulo 3, un modelo es el resultado de entrenar un algoritmo con datos. Y los modelos hacen su trabajo con números. Para un modelo, una frase no es más que texto sin sentido hasta que alguien la traduce a cifras.
+
+Imagina que preparas un texto para estudiarlo. Primero lo cortas en fichas. Después colocas cada ficha en un mapa de temas, para ver cuáles están cerca. Por último, subrayas qué fichas se relacionan entre sí dentro de la frase. Una IA hace algo parecido en tres paradas: tokens, embeddings y atención.
+
+## Primera parada: cortar el texto en tokens
+
+Un **token** es cada trozo en que se divide un texto antes de que el modelo lo procese. Puede ser una palabra entera ("casa"), un fragmento de palabra ("desafortuna" y "damente") o un signo de puntuación. A este corte se le llama **tokenización**.
+
+¿Por qué no leer letra a letra? Porque las frases se harían larguísimas y costaría mucho captar el sentido. ¿Y palabra a palabra? Porque habría que reconocer millones de palabras, con sus conjugaciones, plurales y erratas. Los trozos intermedios son un buen equilibrio. Con unos pocos miles de fragmentos reutilizables se puede construir casi cualquier palabra, incluso una mal escrita como tu "resumeme".
+
+Cada token tiene asignado un número de identificación dentro de una lista cerrada que llamamos vocabulario. Cómo se corta exactamente depende de cada sistema, y según el idioma el mismo texto puede necesitar más o menos tokens.
+
+Esto te afecta en la práctica. Los modelos suelen medir la longitud de lo que pueden manejar en tokens, no en palabras. Lo retomaremos en el capítulo 7.
+
+## Segunda parada: dar significado con embeddings
+
+El número de identificación de un token funciona como un número de socio: sirve para distinguirlo, pero no dice nada sobre su significado. Que "perro" sea el 4.512 y "gato" el 9.870 no indica que ambos sean animales.
+
+Aquí entran los embeddings. Un **embedding** es una lista de números que sitúa a cada token en un mapa de significados. Piensa en un mapa de ciudades: las que están cerca comparten región o clima. En el mapa de significados, "perro" y "gato" quedan cerca, y "factura" queda muy lejos de ambos.
+
+Nadie coloca los tokens a mano. Durante el entrenamiento, que funciona como vimos en el capítulo 5, el modelo ve cantidades enormes de texto y ajusta sus números. Los tokens que aparecen en contextos parecidos terminan cerca.
+
+Nuestro mapa de papel tiene dos direcciones, norte-sur y este-oeste. El de la IA tiene cientos o miles, y por eso no se puede dibujar. Pero la idea es la misma: cuanto más cerca, más parecido.
+
+Gracias a esto el sistema entiende tu "corre" a medias. Está cerca de "correo" en el mapa y, junto con "resumeme" y "mañana", el significado más probable queda claro.
+
+## Tercera parada: la atención
+
+Los embeddings tienen un límite. Cada token tiene su posición en el mapa, pero el significado de una palabra depende de las que la rodean.
+
+Fíjate en esta frase: "El trofeo no cabe en la maleta porque es demasiado grande". ¿Qué es grande? El trofeo. Cambia una palabra: "porque es demasiado pequeña". Ahora es la maleta. Tú lo resuelves sin pensar. Un modelo necesita un mecanismo para hacerlo.
+
+Ese mecanismo es la **atención**: el proceso por el que el modelo decide, para cada token, a qué otros tokens del texto debe prestar más peso al interpretarlo. Es como un subrayador. Al procesar "grande", el modelo subraya con fuerza "trofeo" y "maleta" y deja casi en blanco "no" o "porque".
+
+Así, el significado de cada token se ajusta según su contexto. El "banco" de una plaza y el "banco" donde pides un préstamo parten del mismo token, pero la atención los lleva a lugares distintos del mapa.
+
+La arquitectura de red neuronal que se apoya en este mecanismo se llama *transformer*. Está detrás de buena parte de los sistemas de texto más conocidos [VERIFICAR].
+
+Un matiz importante: la atención es un cálculo, no comprensión humana. El modelo no "sabe" qué es un trofeo. Ha aprendido patrones de uso tan finos que acierta casi siempre. Ese "casi" tendrá consecuencias en el capítulo 9.
+
+CONCEPTO CLAVE: Una IA no lee palabras, sino números: divide el texto en tokens, representa cada uno con un embedding que recoge su significado y usa la atención para decidir qué partes del texto importan al interpretar cada token.
+
+## Caso práctico: la frase del banco
+
+Veamos el recorrido completo con esta frase: "Dejé el móvil en el banco del parque y luego pasé por el banco a sacar dinero".
+
+1. **Tokens.** La frase se corta en trozos (palabras, el fragmento final de alguna palabra larga, los signos). Cada trozo recibe su número de identificación. "Banco" aparece dos veces y recibe el mismo número las dos.
+2. **Embeddings.** Cada token pasa a ser su lista de números, o sea, un punto en el mapa de significados. Las dos apariciones de "banco" parten del mismo punto, porque es el mismo token.
+3. **Atención.** En la primera aparición, "banco" se fija sobre todo en "parque" y "dejé". En la segunda, se fija en "sacar" y "dinero". Cada una se desplaza hacia su zona del mapa: mobiliario urbano la primera, entidad financiera la segunda.
+
+Al final del recorrido, el modelo tiene una representación distinta para cada "banco", y eso le permite trabajar con la frase como lo haría alguien que la entiende. Qué hace después con esa representación, cómo genera una respuesta, es el tema del capítulo 7.
+
+## Ponlo a prueba
+
+1. Explica con tus palabras por qué el número de identificación de un token no basta para que el modelo capte su significado. ¿Qué aporta el embedding?
+2. Un amigo dice: "Si dos palabras están cerca en el mapa de embeddings, significan lo mismo". ¿Qué le responderías? Piensa en "perro" y "gato".
+3. Inventa una frase en la que la misma palabra signifique cosas distintas según el contexto, e indica a qué otras palabras debería prestar atención el modelo para interpretarla bien.
+
+---
+
+**FICHA DE CONTROL (no forma parte del eBook)**
+
+**a) Conceptos definidos en este capítulo:** token; tokenización; vocabulario (mención breve); embedding; atención; transformer (mención breve, sin desarrollar).
+
+**b) Analogías y ejemplos utilizados:**
+- Gancho: mensaje con errores escrito deprisa en el móvil ("resumeme este corre de mañana").
+- Analogía del capítulo: preparar un texto para estudiarlo (fichas, mapa de temas, subrayador).
+- Número de socio para el identificador del token.
+- Mapa de ciudades para los embeddings.
+- Ejemplos de atención: el trofeo y la maleta; "banco" (de parque y de dinero).
+- Caso práctico: la frase "Dejé el móvil en el banco del parque…".
+
+**c) Términos fijados (glosario):** token, tokenización, vocabulario, embedding, atención, transformer, modelo. Se evita "modelo de lenguaje" y "LLM", que se definen en el capítulo 7.
+
+**d) Remisiones a otros capítulos:** cap. 3 (definición de modelo); cap. 5 (entrenamiento de redes neuronales); cap. 7 (medida del texto en tokens, generación de respuestas); cap. 9 (errores del modelo).
+
+**e) Datos marcados [VERIFICAR]:** que el transformer está detrás de buena parte de los sistemas de texto más conocidos (depende de la evolución del sector).
+
+**f) Posibles puntos de conflicto con otros capítulos:**
+- No he podido revisar las fichas de control de los capítulos 1 a 5: no están guardadas en el proyecto ni aparecen en esta conversación. Pégamelas y comparo analogías, ejemplos y términos para detectar repeticiones o contradicciones. En especial, conviene confirmar que "modelo" se definió en el cap. 3 como aquí lo remito, y que el cap. 5 no usó la analogía del mapa ni la del subrayador.
+- El cap. 7 deberá definir "ventana de contexto" sin repetir la definición de token. Aquí solo dejo anticipado que se mide en tokens.
+- El caso de las reseñas de clientes no se usa en este capítulo, para respetar que se retome solo en los caps. 9 y 10.

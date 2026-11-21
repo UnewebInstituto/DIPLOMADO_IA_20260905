@@ -1,0 +1,77 @@
+## Capítulo 4. IA generativa: texto, imagen y audio
+
+**Mito:** «La IA generativa busca en internet lo que le pides y te lo copia y pega. Por eso sus textos e imágenes son siempre de alguien más».
+
+### Realidad
+
+La IA generativa no busca ni copia. Crea contenido nuevo a partir de patrones que aprendió durante su entrenamiento. Piensa en un redactor que ha leído miles de informes y puede escribir uno nuevo sin recitar ninguno. Su resultado es plausible, pero no está garantizado como correcto. Ese matiz decide cómo debes usarla.
+
+### Qué significa «generar»
+
+Generar es producir algo que no existía: un párrafo, un logotipo, una voz. Como vimos en el capítulo 2, el sistema aprende patrones de muchos ejemplos. En la fase generativa usa esos patrones para construir una salida nueva.
+
+Cada tipo de contenido se genera de forma distinta, aunque la lógica de fondo sea la misma. Mira primero el texto.
+
+### Texto: predecir pieza por pieza
+
+Un modelo de lenguaje, como vimos en el capítulo 3, trabaja con tokens. Un token es un fragmento de texto, a veces una palabra y a veces solo una parte. Al recibir tu prompt (la instrucción que le escribes), calcula cuál token es el más probable a continuación. Lo añade y repite el proceso, token tras token.
+
+Por eso sus respuestas suenan fluidas. También por eso puede afirmar algo falso con total seguridad: elige lo que suena probable, no lo que ha comprobado. De ese riesgo, las alucinaciones, nos ocupamos en el capítulo 5.
+
+Todo ocurre dentro de la ventana de contexto, es decir, la cantidad de texto que el modelo puede tener presente a la vez. Lo que queda fuera de esa ventana no lo «recuerda».
+
+### Imagen: del ruido a la forma
+
+Muchos generadores de imágenes usan una técnica llamada difusión. Durante el entrenamiento, el sistema aprende a limpiar imágenes a las que se les añadió ruido, algo parecido a la estática de una televisión sin señal.
+
+Al generar, parte de puro ruido. Lo va refinando por pasos, guiado por tu descripción, hasta que aparece una imagen. Es como revelar una fotografía: al comienzo solo hay manchas, y poco a poco surgen las formas.
+
+Tu prompt orienta ese proceso. Cuanto más concreto seas, más cerca estará el resultado de lo que imaginas. «Una oficina» deja demasiado abierto. «Un escritorio ordenado con luz de mañana y una taza de café, estilo ilustración plana» da mucha más dirección.
+
+### Audio: voz, música y transcripción
+
+En audio conviven varias tareas que conviene distinguir:
+
+- **Voz sintética:** convierte un texto escrito en una voz que lo lee.
+- **Clonación de voz:** imita la voz de una persona concreta a partir de grabaciones suyas.
+- **Música generada:** compone piezas nuevas a partir de una descripción.
+- **Transcripción:** pasa una grabación a texto. Estrictamente no genera contenido nuevo, pero suele ofrecerse junto con las demás.
+
+La clonación de voz exige especial cuidado. Imitar la voz de alguien sin su permiso plantea problemas legales y éticos. Volveremos sobre esto en el capítulo 6.
+
+### Modelos multimodales
+
+Algunas herramientas combinan formatos. Reciben texto, imágenes o audio y responden en uno o varios de ellos. Se llaman multimodales. Podrías subir la foto de una factura y pedir que te la resuma. También podrías dictar una nota de voz y recibirla ordenada como acta.
+
+Que acepten varios formatos no cambia lo esencial. Siguen generando una respuesta probable, y alguien debe revisarla.
+
+### Ejemplo práctico: una semana de publicaciones
+
+Imagina que eres community manager de una pastelería y debes preparar la semana de publicaciones.
+
+1. Le pides a un modelo de lenguaje cinco borradores de texto. En tu prompt indicas el tono, el público y la longitud.
+2. Eliges dos y los reescribes con tu estilo.
+3. Generas una imagen de apoyo para cada una con una descripción precisa.
+4. Revisas que ningún texto prometa algo que el negocio no ofrece, como un precio o una promoción inexistentes.
+5. Compruebas que la imagen no muestre detalles raros, como manos deformes, letras ilegibles o productos que tu pastelería no vende.
+
+La IA te ahorra el trabajo de la hoja en blanco. Las decisiones de contenido y la revisión final siguen siendo tuyas. Esa es la regla central de este libro: la IA acelera el trabajo, pero la verificación final la hace una persona.
+
+### Qué puede y qué no puede hacer bien
+
+La IA generativa rinde mejor en tareas de borrador y variación: reformular, resumir, proponer alternativas, adaptar un tono. También ayuda a explorar ideas rápidas.
+
+Rinde peor cuando se exige exactitud sin revisión. Cifras, citas, fechas, normas y datos de personas reales requieren que los verifiques en una fuente confiable. Otro punto que debes tener presente es la propiedad intelectual. Las reglas sobre quién es el autor de un contenido generado y qué se puede publicar varían según el país y cambian con frecuencia. Si vas a usar el resultado de forma comercial, consulta la normativa vigente y las condiciones de la herramienta.
+
+### Cuadro Mito / Realidad
+
+| Mito | Realidad |
+|---|---|
+| La IA generativa copia y pega contenido de internet. | Genera contenido nuevo a partir de patrones aprendidos, aunque puede parecerse a material existente. |
+| Si el texto suena seguro, es correcto. | La fluidez no garantiza exactitud. El modelo elige lo probable, no lo verificado. |
+| Una buena imagen generada ya está lista para publicar. | Hay que revisar detalles, texto dentro de la imagen y coherencia con tu marca. |
+| Todas las herramientas de audio hacen lo mismo. | Transcribir, sintetizar voz, clonarla y componer música son tareas distintas, con riesgos distintos. |
+
+### Para recordar
+
+La IA generativa crea contenido nuevo, token a token en el texto y por refinamiento progresivo en la imagen. Funciona mejor como borrador que como producto terminado. Tú decides qué se publica, y eso exige revisarlo antes.

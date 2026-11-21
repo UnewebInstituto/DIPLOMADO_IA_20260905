@@ -1,0 +1,82 @@
+# 4. Transformer y atención
+
+*Cuando lees "el banco", tu cerebro ya sabe de cuál se trata antes de terminar la frase. Un modelo de lenguaje aprendió a hacer algo parecido.*
+
+## Idea central
+
+El **transformer** es la arquitectura (el diseño interno) en la que se basan los modelos de lenguaje actuales. Su ingrediente clave es la **atención**: un mecanismo que, para cada token, decide a qué otros tokens del texto debe mirar para interpretarlo bien. Gracias a eso, el modelo no lee palabra por palabra de forma aislada, sino que entiende cada pieza según lo que la rodea.
+
+## El problema: las palabras no significan nada solas
+
+En el capítulo 2 vimos que el modelo divide el texto en tokens, y en el capítulo 3 que cada token se convierte en un embedding, una lista de números que representa su significado. Pero queda un problema: ese significado es el mismo sin importar el contexto.
+
+Piensa en estas dos frases:
+
+- "Firmé el contrato en el **banco**."
+- "Me senté a descansar en el **banco** del parque."
+
+La palabra es idéntica, pero el significado no. Para interpretarla, el modelo necesita mirar las palabras vecinas: "firmé" y "contrato" apuntan a una entidad financiera; "sentarme" y "parque" apuntan a un asiento. Resolver esto es exactamente lo que hace la atención.
+
+## La analogía: una reunión donde todos pueden escucharse
+
+Imagina una reunión de equipo con diez personas. En un sistema antiguo, cada persona solo oiría a quien tiene justo al lado, y el mensaje llegaría deformado, como en el juego del teléfono descompuesto. Ahora imagina una sala donde cada participante puede escuchar a todos los demás a la vez y decidir, para cada tema, a quién prestarle más atención.
+
+Si estás analizando la palabra "banco", tu oído se vuelve hacia "contrato" y "firmé", y casi ignora "el" o "en". Eso es la atención: no todos los tokens pesan lo mismo para interpretar a otro. El modelo asigna una especie de **peso de importancia** a cada relación y lo hace para todos los tokens al mismo tiempo.
+
+Este es el aporte central del transformer. Los diseños anteriores procesaban el texto en orden, un token tras otro, y tendían a "olvidar" lo del principio de una frase larga. El transformer permite que cada token se conecte directamente con cualquier otro, esté cerca o lejos. [verificar: confirmar en el manual cómo describe la diferencia con arquitecturas anteriores]
+
+## Qué hace el transformer, paso a paso
+
+Sin entrar en matemáticas, el proceso se puede resumir así:
+
+1. **Entrada.** El texto se convierte en tokens y cada token en su embedding (capítulos 2 y 3).
+2. **Atención.** Cada token revisa a los demás y absorbe información de los que son relevantes para él. Después de este paso, el embedding de "banco" ya no es genérico: está ajustado al contexto de la frase.
+3. **Repetición en capas.** Este proceso se repite varias veces, en capas sucesivas. En las primeras, el modelo capta relaciones sencillas; en las siguientes, relaciones más sutiles, como a quién se refiere un "él" o qué idea resume una oración. [verificar: número de capas, si el manual lo menciona; no incluir cifras si no aparecen]
+4. **Predicción.** Con todo ese contexto afinado, el modelo calcula qué token es más probable que venga a continuación y lo elige. Luego repite el ciclo para el siguiente, y así va construyendo la respuesta.
+
+Fíjate en el paso 4, porque es una idea que retomaremos en el capítulo 6: el modelo no "consulta la verdad", predice el continuación más probable según los patrones que aprendió. La atención lo hace mucho mejor en esa predicción, pero no cambia su naturaleza.
+
+## Ejemplo aplicado: el contrato y el pronombre perdido
+
+Supón que eres asistente legal y pegas este fragmento en un modelo:
+
+> "El proveedor entregará el informe al cliente antes del día 30. **Este** podrá rechazarlo si no cumple las especificaciones."
+
+Pides: "¿Quién puede rechazar el informe?". Para responder bien, el modelo debe resolver a quién se refiere "Este". Gracias a la atención, ese token se conecta con "cliente", con "informe" y con "rechazarlo", y pesa más la relación con "cliente" porque encaja con el sentido de la frase.
+
+Ahora piensa qué pasa si el párrafo tiene varias partes mencionadas y el texto es ambiguo. La atención ayuda, pero no es infalible: puede darle peso a la relación equivocada. Por eso, cuando un resultado depende de una referencia ambigua (quién debe pagar, quién puede rescindir), conviene que verifiques la respuesta contra el texto original. La IA localiza y acelera; la validación final es humana.
+
+## Por qué esto te sirve en la práctica
+
+Entender la atención te da tres criterios de uso muy concretos:
+
+- **El contexto importa.** El modelo interpreta cada palabra según lo que la rodea. Si le das instrucciones y materiales claros, lee mejor; si le das fragmentos sueltos, interpreta con menos base.
+- **Redacta sin ambigüedades.** Si tu texto usa "esto", "aquello" o "el anterior" sin referente claro, también confundirás al modelo, igual que confundirías a un colega.
+- **Mirar todo no es recordar todo.** La atención opera sobre el texto que el modelo tiene delante en ese momento. Cuánto texto cabe es el tema del capítulo 7, la ventana de contexto.
+
+## Lo esencial en 3 líneas
+
+- El transformer es el diseño en que se basan los modelos de lenguaje actuales, y su pieza central es la atención.
+- La atención permite que cada token se interprete según los demás tokens del texto, dándole más peso a los que son relevantes.
+- Con ese contexto, el modelo predice el siguiente token más probable; mejora la comprensión del contexto, pero no garantiza que lo que dice sea verdad.
+
+---
+
+## Nota para el autor
+
+**Importante:** no pude acceder al manual "Nivel 4 — NLP y Gestión Documental". No aparece en los archivos disponibles de esta conversación, así que redacté el capítulo con conceptos generales sin cifras ni citas, y marqué como [verificar] lo que debería contrastarse con el manual. Si me lo vuelves a adjuntar, ajusto el texto y la terminología a su enfoque.
+
+**(a) Conceptos nuevos definidos:** transformer, atención, peso de importancia, capas. "Predicción del siguiente token" aparece aquí de forma breve y se desarrollará en el capítulo 6.
+
+**(b) Puntos a verificar:**
+- Cómo describe el manual la diferencia con arquitecturas anteriores (procesamiento secuencial).
+- Si el manual menciona el número de capas u otros datos técnicos (no incluí ninguno).
+- Si el manual usa el término "atención" o "autoatención" (*self-attention*); aquí uso "atención" para mantener la consistencia.
+- Los ejemplos del banco y del contrato son míos, no del manual.
+
+**(c) Posibles solapamientos:**
+- Con el capítulo 3: reiteré brevemente que el embedding representa significado; conviene cuidar que el capítulo 3 no haya explicado ya la ambigüedad de "banco" (¿mismo ejemplo?).
+- Con el capítulo 6: la idea de "predice lo probable, no consulta la verdad" se anticipa aquí en una línea; el capítulo 6 debe ser quien la desarrolle.
+- Con el capítulo 7: solo remito a la ventana de contexto, sin explicarla.
+
+Cuando apruebes o ajustes este capítulo, dime si paso al capítulo 5 (RAG).

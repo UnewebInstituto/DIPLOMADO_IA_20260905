@@ -1,0 +1,106 @@
+# Capítulo 5. Redes neuronales y aprendizaje profundo
+
+Desbloqueas el móvil con la cara. Esta mañana llevas gafas, tienes la barba sin afeitar y la luz de la cocina es pésima. Aun así, el teléfono te reconoce al instante. Nadie escribió una regla que diga "barba más gafas más luz tenue es igual a ti". Entonces, ¿cómo lo consigue? Casi siempre, con una red neuronal.
+
+## Una idea inspirada en el cerebro, pero que no es un cerebro
+
+Una **red neuronal** es un tipo de modelo de aprendizaje automático. Como vimos en el capítulo 4, un modelo aprende patrones a partir de ejemplos en lugar de seguir reglas escritas a mano. Lo que distingue a las redes neuronales es cómo están construidas por dentro.
+
+Su nombre viene de una inspiración lejana: el cerebro está hecho de células conectadas entre sí, y las redes artificiales usan unidades conectadas de forma parecida. Pero el parecido termina ahí. Una red neuronal no piensa ni siente. Es una estructura matemática que transforma números en otros números.
+
+## La neurona artificial: un pequeño decisor
+
+La pieza básica es la **neurona artificial**: una unidad muy simple que recibe varios números, los combina y entrega un único número de salida.
+
+Piensa en una mesa de mezclas de un estudio de música. Cada instrumento entra por un canal, y cada canal tiene un dial que decide cuánto pesa su sonido en la mezcla final. Una neurona hace algo parecido: recibe varias señales y da más importancia a unas que a otras.
+
+Esa importancia se llama **peso**. Un peso alto significa "esta señal cuenta mucho"; un peso bajo, "esta casi no importa". Los pesos son los diales de la mesa de mezclas.
+
+## Capas: de lo simple a lo complejo
+
+Una sola neurona sirve de poco. El poder aparece cuando se agrupan en **capas**, que son filas de neuronas que trabajan a la vez. La información entra por la primera capa, pasa por las intermedias y sale por la última.
+
+Cada capa toma lo que produjo la anterior y lo recombina. Así, la red va construyendo ideas cada vez más elaboradas. En una foto, las primeras capas suelen detectar elementos muy básicos, como bordes y contrastes. Las siguientes combinan esos elementos en formas, y las últimas en objetos completos, como un ojo o un rostro.
+
+Nadie le dice a la red qué buscar en cada capa. Eso lo descubre ella durante el entrenamiento.
+
+## Cómo aprende una red: girar los diales
+
+Al principio, los pesos de una red tienen valores casi al azar, así que sus respuestas son un desastre. El **entrenamiento** consiste en corregirlos poco a poco. El proceso sigue siempre el mismo ciclo:
+
+1. La red recibe un ejemplo y da una respuesta.
+2. Se compara esa respuesta con la correcta y se mide cuánto se ha equivocado.
+3. Se ajustan los pesos un poquito en la dirección que reduce ese error.
+4. Se repite con muchísimos ejemplos.
+
+Es como afinar la mesa de mezclas a base de pruebas: giras un dial, escuchas, corriges. Con miles o millones de ejemplos, los pesos acaban en valores que funcionan bien. El conjunto de todos esos pesos, junto con otros ajustes internos, forma los **parámetros** de la red. Los modelos más grandes tienen millones o incluso miles de millones.
+
+## Qué hace "profundo" al aprendizaje profundo
+
+El **aprendizaje profundo** es el uso de redes neuronales con muchas capas. Lo de "profundo" se refiere a esa cantidad de capas apiladas, no a que entienda las cosas con profundidad.
+
+Más capas permiten captar patrones más abstractos, y por eso esta técnica dio un salto enorme en tareas como reconocer imágenes, transcribir voz o traducir idiomas. También es la base de los modelos de lenguaje que veremos en los próximos capítulos. De hecho, las redes que leen texto usan una arquitectura especial que explicaremos en el capítulo 6.
+
+## Lo que debes tener presente
+
+Las redes profundas son potentes, pero tienen costes y límites:
+
+- **Necesitan muchos datos y mucha capacidad de cálculo.** Entrenarlas es caro.
+- **Son difíciles de explicar.** Con tantos parámetros, nadie puede señalar qué peso causó una respuesta concreta. Por eso a menudo se les llama "cajas negras".
+- **Aprenden lo que hay en sus datos.** Si los ejemplos son pobres o están sesgados, la red heredará esos defectos. Lo retomaremos en el capítulo 10.
+
+CONCEPTO CLAVE: Una red neuronal es un modelo formado por muchas unidades sencillas organizadas en capas, cuyos pesos se ajustan durante el entrenamiento hasta que la red aprende a convertir una entrada en una respuesta útil.
+
+## Caso práctico: detectar plagas en una hoja
+
+Imagina una aplicación para agricultores. El usuario fotografía una hoja y la app indica si tiene una plaga.
+
+Para construirla, se reúnen miles de fotos de hojas, cada una etiquetada como "sana" o "con plaga". La red recibe cada foto como una cuadrícula de números, uno por cada punto de la imagen. Da una respuesta, se compara con la etiqueta y se corrigen los pesos, una y otra vez.
+
+Al terminar, la red ha aprendido por su cuenta a fijarse en manchas, texturas y bordes. Si el agricultor sube una foto nueva, la red la procesa capa a capa y responde: "probablemente con plaga".
+
+Fíjate en la palabra "probablemente". La red no ve la plaga: reconoce patrones parecidos a los que vio al entrenarse. Si solo entrenó con hojas de una especie, puede fallar con otra. Por eso conviene saber con qué datos aprendió.
+
+## Ponlo a prueba
+
+1. En la analogía de la mesa de mezclas, ¿qué representan los diales y qué significa "entrenar" la red?
+2. ¿Qué quiere decir "profundo" en aprendizaje profundo y qué no quiere decir?
+3. Si la app de las hojas falla con una especie que no vio en el entrenamiento, ¿qué te dice eso sobre cómo aprenden las redes?
+
+---
+
+## FICHA DE CONTROL (no forma parte del eBook)
+
+**a) Conceptos definidos en este capítulo**
+- Red neuronal
+- Neurona artificial
+- Peso
+- Capa
+- Entrenamiento (de una red: el ciclo de ajuste de pesos)
+- Parámetros
+- Aprendizaje profundo
+
+**b) Analogías y ejemplos utilizados**
+- Gancho: desbloquear el móvil con la cara.
+- Analogía central: mesa de mezclas de un estudio de música (canales, diales = pesos, afinar = entrenar).
+- Caso práctico: app de detección de plagas en hojas.
+- Ejemplo de capas: bordes, formas, objetos en una foto.
+
+**c) Términos fijados (glosario)**
+- "red neuronal", "neurona artificial", "peso", "capa", "parámetros", "aprendizaje profundo", "entrenamiento", "modelo".
+- Para estos dos últimos he asumido el sentido ya fijado en los capítulos 3 y 4.
+
+**d) Remisiones a otros capítulos**
+- Cap. 4: modelo y aprendizaje a partir de ejemplos.
+- Cap. 6: arquitectura que lee texto (mención breve).
+- Cap. 10: sesgos heredados de los datos (mención breve).
+
+**e) Datos marcados [VERIFICAR]**
+- Ninguno. "Millones o miles de millones de parámetros" es un enunciado general, sin cifra concreta.
+
+**f) Posibles puntos de conflicto con otros capítulos**
+- No he podido consultar las fichas de control de los capítulos 1 a 4, porque no están en el proyecto. Solo consta que se pidieron. Por eso la analogía y el caso práctico elegidos no están contrastados con los anteriores. Si me pegas esas fichas, hago la comprobación y ajusto lo que haga falta.
+- Posible solape con el cap. 4: si ahí se definió "entrenamiento" o se usó la analogía de la mesa de mezclas o un ejemplo con imágenes.
+- Posible solape con el cap. 3: si ahí se definió "parámetros" o "peso".
+- "Caja negra" aparece aquí en una mención breve. Si el cap. 9 o el 10 la desarrollan, conviene que remitan a este capítulo.
+- Extensión: unas 880 palabras, dentro del ±10 % del objetivo (~850).

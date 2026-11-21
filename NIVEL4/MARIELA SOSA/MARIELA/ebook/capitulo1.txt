@@ -1,0 +1,81 @@
+## Capítulo 1. Qué es (y qué no es) la inteligencia artificial
+
+**Mito:** «La inteligencia artificial es un cerebro digital que piensa, entiende y decide como una persona».
+
+**Realidad:** la inteligencia artificial (IA) es un conjunto de técnicas que permiten a un programa hacer tareas que solemos asociar con la inteligencia humana: reconocer patrones, clasificar información, predecir resultados o producir texto. No piensa ni entiende como tú. Calcula. Y lo hace muy bien en tareas concretas.
+
+### Una definición sin misterios
+
+Piensa en un colega nuevo que ha revisado miles de documentos parecidos al tuyo. No sabe qué significan, pero ha visto tantos que reconoce cómo suelen ser. Con eso puede clasificarlos, resumirlos o sugerir el siguiente paso.
+
+Eso es, en esencia, la IA: un sistema que encuentra regularidades en muchos datos y las usa para dar una respuesta probable. Probable no significa correcta. Esta diferencia sostendrá todo el libro.
+
+### Programa tradicional frente a IA
+
+Si trabajas con Excel, ya conoces un programa tradicional. Escribes una fórmula, por ejemplo «si el monto supera cierto límite, marca la fila». Tú defines la regla y el programa la sigue al pie de la letra.
+
+En la IA el camino cambia. No le dictas la regla: le muestras ejemplos y el sistema deduce sus propias reglas. Un filtro de correo no deseado lo ilustra bien:
+
+- **Enfoque tradicional:** alguien escribe reglas como «si el mensaje contiene la palabra "premio", bloquéalo». Los remitentes cambian de palabras y la regla queda obsoleta.
+- **Enfoque con IA:** el sistema analiza muchos correos ya marcados como deseados o no deseados y aprende qué rasgos suelen repetirse.
+
+Cómo ocurre ese aprendizaje lo veremos en el capítulo 2. Por ahora basta con quedarte con la idea de que la IA aprende de ejemplos, no de reglas escritas a mano.
+
+### La IA que ya usas sin darte cuenta
+
+Probablemente llevas años trabajando con IA sin llamarla así:
+
+- El corrector que sugiere cómo terminar una frase.
+- Las respuestas rápidas propuestas en tu correo.
+- La transcripción automática de una nota de voz.
+- El traductor que convierte un párrafo en segundos.
+- Las recomendaciones de videos o productos.
+- El desbloqueo del teléfono con la cara.
+
+Ninguna de estas herramientas «entiende» lo que hace. Todas reconocen patrones aprendidos de datos previos.
+
+### Una IA para cada tarea
+
+Los sistemas de IA que existen hoy son especialistas. Uno que clasifica facturas no sabe redactar un contrato. Uno que reconoce rostros no sabe resumir un informe. Cada uno hace bien aquello para lo que fue entrenado.
+
+Los **modelos de lenguaje** pueden dar otra impresión. Son programas entrenados con enormes cantidades de texto para producir texto, y las herramientas de conversación que probablemente conoces funcionan con ellos. Responden sobre casi cualquier tema y por eso parecen universales.
+
+Pero su habilidad es una sola: predecir qué texto es adecuado a continuación, a partir de la instrucción que les das, llamada **prompt**. El capítulo 3 explica cómo lo logran. Que escriban con fluidez no significa que sepan lo que dicen.
+
+### Lo que la IA no es
+
+Conviene desmontar algunas ideas frecuentes:
+
+- **No es consciente.** No tiene deseos, intenciones ni opiniones propias, aunque su redacción suene segura.
+- **No entiende como una persona.** Procesa patrones del lenguaje, no el significado que tú le das a una situación.
+- **No es una enciclopedia de verdades.** Puede producir datos falsos con tono convincente. A eso lo llamaremos **alucinación** y lo estudiaremos en el capítulo 5.
+- **No es neutral por defecto.** Aprende de datos creados por personas y puede heredar sus errores.
+- **No reemplaza tu criterio.** Aporta velocidad. El juicio profesional sigue siendo tuyo.
+
+### Un ejemplo de oficina
+
+Imagina que eres asistente legal y debes revisar un contrato de arrendamiento de varias páginas. Pegas el texto en una herramienta basada en un modelo de lenguaje y le pides: «Resume las obligaciones de cada parte y los plazos».
+
+En pocos minutos obtienes un borrador ordenado. Te ahorra la primera lectura y te da una guía para ubicarte.
+
+Ahora viene la parte decisiva. El resumen podría omitir una cláusula, confundir un plazo o dar el mismo peso a un punto menor y a uno crítico. Tú abres el contrato original y verificas cada dato importante antes de usar el resumen en algún trámite.
+
+El resultado: la IA aceleró el trabajo, pero la responsabilidad del resultado final siguió en tus manos.
+
+### La regla que ordena todo el libro
+
+Esta idea volverá en cada capítulo: **la IA acelera el trabajo, pero la verificación final la hace una persona.** No es una advertencia de miedo. Es la forma profesional de aprovechar la herramienta.
+
+### Mito / Realidad
+
+| Mito | Realidad |
+|---|---|
+| La IA piensa y entiende como una persona. | Detecta patrones en datos y calcula respuestas probables. |
+| Es una sola tecnología capaz de todo. | Son muchos sistemas, cada uno entrenado para tareas concretas. |
+| Es algo nuevo que aún no uso. | Ya está en el corrector, el traductor y los filtros que usas a diario. |
+| Si responde con seguridad, tiene razón. | La seguridad del tono no garantiza que el contenido sea correcto. |
+| Puede asumir la responsabilidad del trabajo. | La verificación final siempre corresponde a una persona. |
+
+### Para recordar
+
+La inteligencia artificial es un conjunto de técnicas que aprenden patrones a partir de ejemplos para realizar tareas concretas; no piensa ni entiende como una persona. Su respuesta es probable, no necesariamente correcta. Por eso la IA acelera tu trabajo, pero la verificación final la haces tú.

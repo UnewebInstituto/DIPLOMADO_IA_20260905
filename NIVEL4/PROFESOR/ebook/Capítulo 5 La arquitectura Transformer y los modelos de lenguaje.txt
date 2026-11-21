@@ -1,0 +1,81 @@
+# Capítulo 5: La arquitectura Transformer y los modelos de lenguaje
+
+*IA sin misterio: conceptos clave para profesionales no técnicos*
+
+## ¿Cómo sabe un chatbot a qué te refieres?
+
+Imagina que escribes: "Le envié el informe a Marta, pero ella no lo había pedido; se lo reenvié a Luis". Cualquier persona entiende que "ella" es Marta y que "lo" es el informe. Para ti es automático. Para una máquina, durante muchos años fue un problema muy difícil.
+
+Este capítulo explica la idea que lo cambió: la arquitectura Transformer. Es el motor que hay dentro de los asistentes de IA que probablemente ya usas.
+
+## Qué es un modelo de lenguaje
+
+En el capítulo 4 viste que el texto se corta en tokens y que cada token se representa con números (embeddings). Ahora toca ver qué se hace con esos números.
+
+Un **modelo de lenguaje** es un sistema entrenado para una tarea muy concreta: dado un texto, calcular qué token es más probable que venga a continuación. Cuando se hace con muchísimos datos y un modelo muy grande, se habla de **modelo de lenguaje de gran tamaño** (en inglés, LLM, por *Large Language Model*). Los asistentes conversacionales que usas son LLM.
+
+Al responderte, el modelo no escribe la respuesta de una vez. Predice un token, lo añade al texto, vuelve a predecir y repite el proceso muchas veces hasta completar la respuesta. Por eso la respuesta aparece "escribiéndose" en pantalla.
+
+Esto tiene una consecuencia importante: el modelo está optimizado para producir texto plausible, no para consultar una base de verdad. Lo retomaremos en el capítulo 6.
+
+## El problema que resolvió el Transformer
+
+Para predecir bien el siguiente token, el modelo necesita entender qué partes del texto importan para cada palabra. En la frase del inicio, para interpretar "ella" hay que mirar hacia atrás, a "Marta", aunque haya varias palabras de por medio.
+
+Los sistemas anteriores leían el texto casi como tú leerías una frase a través de una ranura estrecha: palabra por palabra, en orden, y con tendencia a olvidar lo que quedó atrás. Cuanto más largo el texto, peor funcionaban.
+
+El **Transformer** es una arquitectura, es decir, un plan de diseño para construir redes neuronales, presentada en 2017 por un equipo de investigadores de Google en un artículo cuyo título ya anunciaba su idea central: la atención. Desde entonces ha sido la base de la mayoría de los modelos de lenguaje modernos.
+
+## La atención: la idea central
+
+La **atención** (*attention*) es el mecanismo que permite al modelo, para cada token, decidir cuánto debe fijarse en cada uno de los demás tokens del texto.
+
+Piensa en un lector con un resaltador. Al llegar a la palabra "ella", repasa toda la frase y subraya con más fuerza "Marta" y con menos fuerza "informe". Al llegar a "lo", subraya "informe". Y cada palabra recibe su propio subrayado, que cambia según el contexto.
+
+Así, el modelo no trata las palabras como piezas aisladas. Cada una se "reinterpreta" a la luz de las que la rodean. Esto explica por qué "banco" se entiende distinto en "me senté en el banco del parque" y en "pedí un préstamo al banco": las palabras vecinas inclinan el significado.
+
+Otra ventaja práctica es que el Transformer puede procesar muchas partes del texto a la vez, en lugar de una por una. Eso hizo posible entrenar modelos mucho más grandes con muchos más datos, algo clave en su éxito.
+
+## Las capas: de lo simple a lo complejo
+
+Un Transformer no aplica la atención una sola vez. La repite en muchas **capas** apiladas. Una forma de imaginarlo es una cadena de revisiones editoriales: el primer revisor corrige detalles básicos, el siguiente ve relaciones entre frases, y los últimos captan el sentido global y el estilo.
+
+No hace falta que sepas qué hace exactamente cada capa. Lo importante es la idea general: a más capas, el modelo puede construir representaciones más ricas del texto.
+
+## Parámetros y entrenamiento: de dónde sale el "conocimiento"
+
+Dentro del modelo hay una enorme cantidad de números ajustables llamados **parámetros**. Los modelos actuales tienen miles de millones. Puedes pensar en ellos como los diales de una mesa de mezclas gigantesca: ninguno "contiene" un dato concreto, pero juntos determinan cómo el modelo responde.
+
+Los diales se ajustan durante el **preentrenamiento**: el modelo lee enormes cantidades de texto, intenta predecir el siguiente token, compara con el real y corrige sus parámetros (el proceso general lo viste en el capítulo 3). Tras repetirlo un número gigantesco de veces, el modelo absorbe patrones de gramática, estilo, y también muchos hechos del mundo.
+
+Después de esa fase suele venir un **ajuste** adicional, en el que se le enseña a comportarse como asistente: seguir instrucciones, responder con cortesía, rechazar ciertas peticiones. Es lo que convierte un modelo que solo "completa texto" en uno con el que puedes conversar.
+
+Un detalle útil: lo que el modelo sabe procede de los textos con los que se entrenó hasta una fecha determinada. No consulta internet por sí solo ni se entera de lo que ocurrió después, salvo que se le conecte a otras herramientas (lo veremos en capítulos posteriores).
+
+## Ejemplo aplicado al trabajo
+
+Eres analista y recibes un correo largo de un cliente con tres quejas mezcladas con comentarios amables. Le pides al asistente: "Resume las quejas y propón una respuesta cordial".
+
+Esto es lo que ocurre por dentro, sin tecnicismos:
+
+- Tu texto se convierte en tokens y números.
+- La atención conecta cada queja con sus detalles, aunque estén separados por párrafos, y distingue lo que es queja de lo que es cortesía.
+- El modelo genera la respuesta token a token, eligiendo en cada paso la continuación más probable dado todo lo anterior.
+
+Resultado: un borrador razonable en segundos. Pero recuerda lo aprendido: el modelo produce texto verosímil a partir de patrones. Tú debes comprobar que las quejas recogidas son las reales y que no se ha añadido ningún compromiso que tu empresa no puede cumplir.
+
+## Idea clave
+
+**Un modelo de lenguaje predice, token a token, qué texto es más probable que siga. El Transformer lo hace bien porque, gracias a la atención, cada palabra se interpreta en relación con todas las demás. Eso produce textos fluidos y coherentes, pero fluidez no es lo mismo que exactitud.**
+
+## Puente al capítulo 6
+
+Si el modelo siempre elige lo más plausible, ¿qué pasa cuando no tiene la información correcta? Responde igual, con seguridad y buen estilo. En el próximo capítulo hablaremos de las alucinaciones, los sesgos y los límites que conviene conocer para usar estas herramientas con criterio.
+
+## Datos concretos para verificar
+
+1. El Transformer fue presentado en 2017 por un equipo de investigadores de Google, en un artículo cuyo título alude a la atención. \[VERIFICAR año, autoría institucional y título exacto si lo vas a citar.\]
+2. Los modelos actuales tienen "miles de millones" de parámetros (formulación general, sin cifras concretas).
+3. Los LLM se entrenan prediciendo el siguiente token y luego se ajustan para comportarse como asistentes (descripción general del proceso).
+4. Los modelos no consultan internet por sí solos salvo que se conecten a herramientas.
+5. Siglas: LLM = *Large Language Model*.

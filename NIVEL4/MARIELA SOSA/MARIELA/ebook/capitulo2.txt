@@ -1,0 +1,76 @@
+## 2. Aprendizaje automático y redes neuronales
+
+**Mito:** «Una IA funciona porque alguien le escribió todas las reglas. Y si piensa como una persona, es porque tiene una especie de cerebro artificial».
+
+**Realidad:** casi ninguna de las dos cosas es cierta. Hoy la mayoría de los sistemas de IA no siguen reglas escritas a mano. Aprenden patrones a partir de ejemplos. Y sus "neuronas" se parecen a las del cerebro mucho menos de lo que sugiere el nombre.
+
+### De las reglas a los ejemplos
+
+Imagina que quieres separar los correos importantes de los que no lo son. Puedes escribir reglas: «si el asunto dice *factura*, márcalo como importante». Funciona un rato. Luego llega un correo que dice *cobro* y la regla falla. Tendrías que escribir cientos de reglas, y aun así se escaparían casos.
+
+El aprendizaje automático (en inglés, *machine learning*) cambia el enfoque. En lugar de dictar reglas, le muestras al sistema miles de correos ya clasificados por una persona. El sistema busca por sí mismo qué tienen en común los importantes. Esa regla que encuentra no la escribe nadie: la descubre el sistema.
+
+Así, el aprendizaje automático es la rama de la IA que aprende patrones a partir de datos, en vez de seguir instrucciones fijas. En el capítulo 1 vimos que la IA es un campo amplio. Esta es una de sus ramas más importantes.
+
+### Cómo aprende un sistema
+
+El proceso tiene tres ingredientes: datos, un modelo y un ciclo de práctica.
+
+- **Datos de entrenamiento:** los ejemplos con los que practica el sistema. Por ejemplo, mil facturas con su categoría contable ya asignada.
+- **Modelo:** el programa que, tras practicar, queda capaz de hacer predicciones. Piensa en él como el "resultado" del aprendizaje, algo así como la experiencia acumulada.
+- **Entrenamiento:** el ciclo en el que el sistema hace una predicción, se compara con la respuesta correcta y se corrige un poco. Se repite muchísimas veces.
+
+Es parecido a formar a un asistente nuevo. Le das facturas, él propone una categoría, tú le dices si acertó, y con el tiempo mejora. La diferencia es que el sistema repite este ciclo millones de veces y sin cansarse.
+
+### Tres maneras de aprender
+
+No todos los sistemas aprenden igual. Estas son las tres formas más comunes:
+
+| Tipo | Qué recibe | Ejemplo de oficina |
+|---|---|---|
+| Supervisado | Ejemplos con la respuesta correcta | Clasificar gastos por categoría |
+| No supervisado | Datos sin etiquetas | Agrupar clientes con hábitos de compra parecidos |
+| Por refuerzo | Premios y castigos según el resultado | Un sistema que aprende a jugar ajedrez |
+
+La mayoría de las herramientas que usarás en el trabajo se apoyan en el aprendizaje supervisado o en variantes de él.
+
+### Qué es una red neuronal
+
+Una red neuronal es un tipo de modelo hecho de muchas operaciones matemáticas sencillas conectadas entre sí, organizadas en capas. Su nombre viene de una inspiración lejana en el cerebro, pero no es un cerebro. No siente, no entiende y no tiene intenciones.
+
+Visualiza una cadena de revisores en una oficina. El primero mira un documento y anota detalles básicos. Se los pasa al segundo, que combina esos detalles y detecta cosas más complejas. El tercero decide la conclusión final. Cada revisor, por separado, hace algo muy simple. Juntos resuelven tareas difíciles.
+
+Cada conexión entre "revisores" tiene un peso, es decir, un número que indica cuánta importancia se le da a esa información. Entrenar una red consiste en ajustar esos pesos hasta que las predicciones mejoran. Cuando oigas hablar de los "parámetros" de un modelo, se refieren sobre todo a esos pesos.
+
+### Qué significa "aprendizaje profundo"
+
+El aprendizaje profundo (*deep learning*) es el uso de redes neuronales con muchas capas. «Profundo» se refiere a la cantidad de capas, no a que el sistema piense con profundidad.
+
+Más capas permiten captar patrones más complejos. En una foto, las primeras capas detectan bordes, las siguientes formas, y las últimas objetos completos. Gracias a este enfoque funcionan hoy el reconocimiento de voz, la traducción automática y los modelos de lenguaje, que veremos en el capítulo 3.
+
+### Ejemplo práctico: un sistema que clasifica facturas
+
+Supón que un despacho contable entrena un modelo con diez mil facturas ya clasificadas: servicios, compras, alquileres, honorarios. El modelo aprende patrones: ciertas palabras, montos y formatos suelen ir con cierta categoría.
+
+Cuando llega una factura nueva, propone una categoría. Casi siempre acierta en los casos comunes. Pero si aparece un tipo de factura muy distinto de los que vio al entrenar, se equivocará, y lo hará con aparente seguridad.
+
+De aquí salen dos lecciones que usarás todo el libro. Primero, un modelo es tan bueno como los datos con los que se entrenó. Segundo, no sabe lo que no vio. Por eso alguien debe revisar los resultados antes de darlos por buenos: la IA acelera el trabajo, pero la verificación final la hace una persona.
+
+### Lo que el aprendizaje automático no hace
+
+Aprender patrones no es comprender. El sistema detecta regularidades en los datos, pero no sabe por qué existen. Tampoco razona como tú ni tiene sentido común.
+
+Esto explica errores que parecen absurdos. Un modelo puede clasificar mal algo evidente para una persona, simplemente porque ese caso no se parecía a nada de lo que vio. Retomaremos este punto cuando hablemos de límites, en el capítulo 5.
+
+### Cuadro de cierre
+
+| Mito | Realidad |
+|---|---|
+| Alguien programa todas las reglas de la IA. | El sistema descubre patrones a partir de ejemplos. |
+| Una red neuronal es un cerebro artificial. | Es un modelo matemático en capas; el nombre es solo una inspiración lejana. |
+| «Profundo» significa que piensa con profundidad. | Significa que la red tiene muchas capas. |
+| Si aprende de muchos datos, siempre acierta. | Acierta en lo que se parece a lo que vio, y falla fuera de ello. |
+
+### Para recordar
+
+El aprendizaje automático permite que un sistema descubra patrones a partir de ejemplos, en lugar de seguir reglas escritas a mano. Una red neuronal es un modelo matemático organizado en capas, cuyos pesos se ajustan durante el entrenamiento. Aprender patrones no es comprender, así que los resultados siempre necesitan revisión humana.

@@ -1,0 +1,109 @@
+CAPÍTULO 6
+Alucinaciones, sesgos y límites
+
+**Pregunta de apertura**
+
+¿Alguna vez le pediste a una IA un dato y te respondió con total seguridad… y luego descubriste que era falso?
+
+Si te pasó, no estás solo. Y no significa que la herramienta esté "rota". Significa que aún no conoces cómo se equivoca. Este capítulo te enseña justamente eso: los tres grandes tipos de falla de la IA (alucinaciones, sesgos y límites de capacidad) para que sepas cuándo confiar, cuándo dudar y cómo comprobar.
+
+**Alucinaciones: respuestas convincentes, pero inventadas**
+
+Una **alucinación** es una respuesta generada por la IA que suena correcta y bien redactada, pero contiene información falsa, inventada o sin respaldo real. Puede ser un dato, una fecha, el título de un libro, una cita textual o una referencia legal que no existe.
+
+¿Por qué ocurre? Como viste en el capítulo anterior, un modelo de lenguaje genera texto prediciendo qué fragmento viene después, según los patrones que aprendió. Su objetivo es producir una continuación *plausible*, no verificar si lo que dice es *verdadero*. El modelo no consulta una base de hechos ni "sabe" que se equivoca: simplemente completa el texto de la forma más probable.
+
+Por eso las alucinaciones tienen un rasgo traicionero: casi nunca vienen acompañadas de dudas. El tono es seguro, la redacción es impecable y el error queda camuflado.
+
+Suelen aparecer con más frecuencia cuando:
+
+- Pides datos muy específicos: cifras exactas, nombres propios poco conocidos, números de artículos de una ley.
+- Preguntas por temas muy recientes o muy de nicho, donde el modelo tuvo poca información de la cual aprender.
+- Solicitas fuentes o citas: el modelo puede fabricar referencias que *parecen* reales, con autor, título y año incluidos.
+- Tu pregunta contiene una premisa falsa: tiende a seguirte la corriente en lugar de corregirte.
+
+**Analogía: el compañero que nunca dice "no sé"**
+
+Imagina un compañero de oficina muy elocuente, que lleva años escuchando conversaciones de todos los departamentos. Le preguntas algo que no domina y, en vez de admitirlo, responde con aplomo, con vocabulario técnico y con ejemplos. Suena tan convencido que le crees. Más tarde descubres que improvisó.
+
+Ese compañero no miente por mala intención: simplemente le cuesta más dejar un silencio que arriesgar una respuesta. Así funciona, a grandes rasgos, un modelo de lenguaje. Lo útil es tratarlo como lo tratarías a él: aprovechar su rapidez y su claridad, pero revisar lo que afirma cuando importa.
+
+**Ejemplo aplicado al trabajo**
+
+Eres analista y le pides a la IA: "Dame tres estudios que respalden que las reuniones cortas mejoran la productividad, con autor y año". La respuesta llega ordenada, con tres referencias de aspecto impecable. Las incluyes en tu informe.
+
+Después, un colega intenta localizarlas y dos no existen. Los autores son reales, el tema es plausible, pero la combinación título-año-revista fue "armada" por el modelo.
+
+Hay casos reportados de profesionales que presentaron referencias generadas por IA sin comprobarlas y tuvieron consecuencias serias, incluso en el ámbito legal [VERIFICAR antes de citar un caso concreto].
+
+Cómo evitarlo: pide a la IA que te ayude a *buscar y organizar*, pero comprueba cada fuente en su origen. Si no puedes encontrarla, no la uses.
+
+**Sesgos: cuando el modelo hereda nuestras distorsiones**
+
+Un **sesgo** es una inclinación sistemática que hace que los resultados favorezcan o perjudiquen de forma injusta a ciertas personas, grupos o puntos de vista.
+
+Recuerda lo que vimos sobre cómo aprende una máquina: aprende de datos. Y los datos reflejan el mundo que los produjo, con sus desigualdades, estereotipos y vacíos. Si ciertos grupos aparecen poco, mal representados o descritos con prejuicios, el modelo puede reproducir esos patrones sin que nadie se lo haya pedido.
+
+Los sesgos pueden venir de varios lugares:
+
+- **De los datos:** qué se incluyó y qué quedó fuera. Por ejemplo, abunda más el texto en ciertos idiomas y regiones que en otros.
+- **Del diseño:** qué decisiones tomaron las personas que construyeron y ajustaron el sistema.
+- **Del uso:** cómo formulas tú la pregunta. Una pregunta cargada tiende a producir una respuesta cargada.
+
+**Analogía: unas gafas con un tinte leve**
+
+Piensa en unas gafas con un tinte muy suave. Al principio notas el color, pero a los pocos minutos tu cerebro se acostumbra y crees que ves el mundo "tal cual". El sesgo funciona parecido: no siempre se nota, y justamente por eso conviene preguntarse a través de qué cristal se está mirando.
+
+**Ejemplo aplicado al trabajo**
+
+Trabajas en Recursos Humanos y usas una IA para redactar el perfil ideal de un puesto y resumir currículos. Si el sistema aprendió de patrones donde ciertos cargos se asocian mayormente a un género o a un perfil determinado, podría describir o priorizar candidatos de forma desigual sin que te des cuenta. Se han documentado casos de herramientas de selección de personal con este tipo de problema [VERIFICAR antes de mencionar un caso específico].
+
+Cómo reducirlo: define tú los criterios objetivos antes de consultar a la IA, revisa los resultados buscando patrones desiguales, y deja las decisiones que afectan a personas en manos de una persona.
+
+**Límites: lo que la IA no puede hacer (todavía o por diseño)**
+
+Más allá de inventar o sesgarse, los modelos tienen límites de capacidad que conviene tener presentes:
+
+- **No tienen comprensión ni experiencia real.** Manejan patrones del lenguaje; no han vivido tu empresa ni tu aula.
+- **No conocen tu contexto.** No saben qué se acordó en la última reunión ni cómo son tus clientes, salvo que se lo cuentes.
+- **Su conocimiento tiene fecha de corte.** Lo que se publicó después de su entrenamiento puede quedar fuera, a menos que cuenten con herramientas de búsqueda.
+- **Pueden fallar en cálculos y razonamientos precisos.** Un cálculo largo, un cuadre contable o una lógica de varios pasos pueden salir mal aunque la explicación suene sólida.
+- **No tienen juicio ético ni responsabilidad.** Pueden ayudarte a redactar una decisión, pero no responden por ella. Eso sigue siendo tuyo.
+- **Pueden dar respuestas distintas a la misma pregunta.** Hay un componente de variación; no esperes que sea una calculadora que siempre da lo mismo.
+
+Conocer estos límites no es motivo para desconfiar de todo, sino para decidir con criterio *dónde* encaja bien la IA y dónde necesita supervisión.
+
+**Un semáforo práctico para decidir cuánto verificar**
+
+- **Verde (verificación ligera):** lluvia de ideas, borradores, reformular un texto, resumir un documento que tú ya conoces.
+- **Amarillo (verificar los datos clave):** informes con cifras, comparativas, explicaciones técnicas de un área que no dominas.
+- **Rojo (verificación completa y revisión humana):** temas legales, médicos, financieros, evaluaciones de personas, cualquier cosa que se publique o afecte a terceros.
+
+**Hábitos que reducen el riesgo**
+
+1. **Pide fuentes y compruébalas.** Si no existen, descártalas.
+2. **Dale contexto y material.** Cuanto más claro sea lo que le das, menos necesita improvisar.
+3. **Permítele decir "no sé".** Puedes escribir: "Si no tienes certeza, indícalo en lugar de suponer".
+4. **Contrasta lo importante.** Compara con una fuente oficial o con alguien que conozca el tema.
+5. **Revisa con ojo crítico los patrones.** Pregúntate a quién favorece o deja fuera la respuesta.
+
+**Recuadro: IDEA CLAVE**
+
+La IA no distingue por sí misma entre lo verdadero y lo que simplemente suena bien. Las alucinaciones, los sesgos y los límites no son fallas raras: son rasgos de cómo funciona. Tu trabajo no es desconfiar de todo, sino *verificar en proporción al riesgo*: más cuidado cuanto más importante sea lo que está en juego.
+
+**Puente hacia el capítulo 7**
+
+Si el modelo inventa cuando le falta información, ¿qué pasa si le damos la información correcta justo cuando la necesita? En el próximo capítulo verás una de las estrategias más usadas para lograrlo: darle acceso a tus propios documentos y entender cuánta información puede "tener presente" a la vez.
+
+**DATOS PARA VERIFICAR**
+
+Este capítulo no incluye cifras, fechas, estudios ni citas textuales. Los únicos puntos que conviene revisar son:
+
+1. **Casos de profesionales que presentaron referencias generadas por IA sin comprobarlas** (ámbito legal): lo menciono de forma general y con [VERIFICAR]. Si quieres citar un caso concreto, busca la fuente primaria y su fecha.
+2. **Casos de herramientas de selección de personal con sesgo:** también general y con [VERIFICAR]. Si deseas nombrar uno, confirma el caso, la empresa y el año.
+3. **Afirmación sobre "fecha de corte" del conocimiento y herramientas de búsqueda:** es una descripción general; confirma que encaja con las herramientas que menciones en el ebook.
+4. **Afirmación de que abunda más texto en ciertos idiomas y regiones:** formulación general y ampliamente aceptada, sin cifras.
+
+**Nota de coherencia:** el capítulo retoma de forma breve lo visto sobre modelos de lenguaje (cap. 5) y aprendizaje a partir de datos (cap. 3). No tengo a la vista los capítulos anteriores en esta conversación, así que si ya usaste la analogía del "compañero elocuente" o la de las "gafas con tinte", dímelo y las cambio por otras. El término "ventana de contexto" y "RAG" quedan solo insinuados en el puente, para definirse en el capítulo 7.
+
+Extensión aproximada: 1.700 palabras (≈4 páginas).

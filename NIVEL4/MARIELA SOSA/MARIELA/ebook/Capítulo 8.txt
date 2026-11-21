@@ -1,0 +1,85 @@
+CAPÍTULO 8
+Agentes y automatización
+
+¿Y si tu asistente pudiera hacer, y no solo contestar?
+
+Imagina que le pides a un compañero: "Revisa los correos de clientes de esta mañana, dime cuáles son urgentes y prepárame las respuestas". No te devuelve un texto con consejos. Abre la bandeja, lee, clasifica y deja borradores listos. Eso es hacer, no solo contestar.
+
+Hasta ahora, en este libro, la IA que conociste conversa: tú preguntas y ella responde. En este capítulo damos un paso más: la IA que, además de responder, ejecuta tareas.
+
+Automatización y agente: dos cosas distintas
+
+Una automatización es una secuencia de pasos fijos que se ejecuta sola cuando ocurre algo. Tú defines las reglas de antemano: "cuando llegue un formulario, guarda los datos en una hoja de cálculo y envía un correo de confirmación". Hace siempre lo mismo, de la misma manera. Es predecible, y esa es su gran virtud.
+
+Un agente de IA es un sistema que usa un modelo de lenguaje para decidir qué pasos dar para cumplir un objetivo. No le dictas cada paso: le das una meta, y él elige el camino, usa herramientas y revisa si lo conseguido sirve.
+
+La diferencia clave es quién decide el camino. En la automatización, lo decidiste tú al diseñarla. En el agente, lo decide el modelo sobre la marcha.
+
+Una analogía: el riego programado y el jardinero
+
+Un riego con temporizador es una automatización. A las 7:00 abre el grifo durante diez minutos, llueva o haga sol. Funciona muy bien mientras el mundo se parezca a lo que imaginaste.
+
+Un jardinero es un agente. Tu meta es "que el jardín esté sano". Él mira el cielo, toca la tierra, decide si regar, podar o no hacer nada, y cambia de plan si algo lo sorprende. Es más flexible, pero también menos predecible: puede decidir algo que tú no habrías decidido.
+
+Ninguno es "mejor". Cada uno sirve para un tipo de problema.
+
+Qué necesita un agente para funcionar
+
+Un agente no es magia; es un modelo de lenguaje (lo que viste en el capítulo 5) rodeado de algunas piezas:
+
+1. Un objetivo. Lo que quieres lograr, expresado con claridad.
+
+2. Herramientas. Son acciones que el agente puede usar fuera de la conversación: buscar en internet, leer un documento, consultar una hoja de cálculo, enviar un correo o crear un evento en el calendario. Sin herramientas, el modelo solo puede escribir texto. Con ellas, puede actuar.
+
+3. Información de apoyo. Puede apoyarse en técnicas como RAG (capítulo 7) para consultar tus documentos, y en su ventana de contexto para recordar lo que lleva hecho en la tarea.
+
+4. Un ciclo de trabajo. El agente repite un bucle sencillo: observa la situación, decide el siguiente paso, ejecuta una herramienta, revisa el resultado y vuelve a decidir. Así continúa hasta considerar que terminó, o hasta que se topa con un límite que tú le pusiste.
+
+5. Un punto de control humano. Es el momento en que el agente se detiene y te pide aprobación antes de una acción importante, como enviar un correo a un cliente o borrar archivos. En inglés se conoce como "human in the loop", es decir, "una persona dentro del proceso".
+
+Ejemplo aplicado al trabajo
+
+Piensa en una emprendedora que vende productos de papelería por encargo. Cada día recibe consultas por correo: cotizaciones, reclamos, preguntas por pedidos.
+
+Con una automatización, puede lograr esto: cuando entra un mensaje con la palabra "cotización", se copia a una hoja y se envía un acuse de recibo. Funciona bien, pero se rompe cuando el cliente escribe "¿cuánto me saldría imprimir cien cuadernos?" sin usar esa palabra.
+
+Con un agente, el objetivo cambia: "Lee los correos nuevos, identifica qué quiere cada cliente, consulta el catálogo de precios y prepara un borrador de respuesta". El agente entiende la intención aunque las palabras varíen, busca el precio en el catálogo, redacta y deja el borrador para que ella lo revise. Ella aprueba, ajusta o descarta antes de que salga nada.
+
+Fíjate en dos detalles. Primero, el agente ahorra el trabajo repetitivo de leer, buscar y redactar. Segundo, la decisión final sigue siendo de ella. Ese punto de control es lo que convierte la herramienta en un apoyo confiable y no en un riesgo.
+
+Lo que debes tener presente
+
+Un agente hereda todos los límites del modelo que lo mueve. Si el modelo puede alucinar (capítulo 6), el agente también, y ahora con una diferencia importante: un error ya no se queda en un texto equivocado, puede convertirse en una acción equivocada. Un correo enviado al destinatario incorrecto o un dato mal registrado tienen consecuencias reales.
+
+Por eso conviene seguir algunos criterios prácticos:
+
+- Empieza por tareas de bajo riesgo y fáciles de revisar, como clasificar, resumir o preparar borradores.
+- Si el proceso es repetitivo y las reglas son claras, una automatización simple suele ser más barata, rápida y fiable que un agente.
+- Reserva los agentes para tareas donde hay variación y se necesita interpretar.
+- Limita lo que el agente puede hacer: que solo acceda a lo estrictamente necesario.
+- Exige aprobación humana para acciones que no se pueden deshacer.
+- Revisa de vez en cuando qué hizo y por qué.
+
+Una pregunta útil antes de delegar cualquier tarea: "Si esto sale mal, ¿qué tan fácil es corregirlo?". Cuanto más difícil de corregir, más control humano necesitas.
+
+Un mercado que cambia rápido
+
+Las herramientas para crear automatizaciones y agentes evolucionan con rapidez: aparecen nombres nuevos y funciones nuevas con frecuencia. Por eso este libro se centra en los principios, que cambian poco, y no en un producto concreto. Si entiendes objetivo, herramientas, ciclo y control humano, podrás evaluar cualquier plataforma que aparezca.
+
+IDEA CLAVE
+Una automatización sigue pasos que tú definiste; un agente decide los pasos para cumplir una meta. Más autonomía significa más flexibilidad, pero también más necesidad de límites y de supervisión humana. Delega primero lo que es fácil de revisar y de corregir.
+
+Puente hacia el capítulo 9
+
+Si un agente puede leer tus correos, consultar tus archivos y actuar en tu nombre, surge una pregunta inevitable: ¿qué información le estás entregando, y quién responde si algo sale mal? En el capítulo 9 hablaremos de IA responsable: ética, privacidad y verificación.
+
+DATOS CONCRETOS A VERIFICAR
+
+- No usé cifras, fechas, estudios ni citas textuales en este capítulo.
+- Definición de "agente de IA" (modelo de lenguaje + objetivo + herramientas + ciclo de observar, decidir, actuar y revisar): es una descripción general, pero la terminología varía entre autores y proveedores. [VERIFICAR] si quieres alinearla con una fuente concreta.
+- Término "human in the loop" ("persona dentro del proceso"): expresión habitual en inglés; confirma la traducción que prefieras usar en el ebook.
+- Referencias cruzadas: capítulo 5 (modelos de lenguaje), capítulo 6 (alucinaciones) y capítulo 7 (RAG y ventana de contexto). Confirma que esos capítulos definieron esos términos como aquí se asume.
+- El ejemplo de la emprendedora de papelería y la afirmación de que las herramientas del mercado cambian con rapidez son ilustrativos y generales, no se apoyan en datos específicos.
+- No tuve a la vista el texto de los capítulos 1 a 7, así que revisa que el jardinero/riego y la emprendedora de papelería no repitan analogías o ejemplos que ya usaste.
+
+Extensión aproximada: 1.150 palabras (unas 3 páginas).

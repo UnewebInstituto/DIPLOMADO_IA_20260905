@@ -1,0 +1,101 @@
+CAPÍTULO 9
+IA responsable: ética, privacidad y verificación
+
+¿Pegarías el contrato de un cliente en un chat con un desconocido?
+
+Imagina que estás a punto de pedirle ayuda a una herramienta de IA para resumir un documento de trabajo. Tienes el texto a mano y solo falta copiar y pegar. Antes de hacerlo, vale la pena una pregunta sencilla: ¿sabes a dónde va esa información y quién puede verla?
+
+Hasta aquí has aprendido cómo funciona la IA y dónde falla. En este capítulo damos el paso siguiente: cómo usarla con criterio. Usar IA de forma responsable no exige ser experto en ética ni en leyes. Exige tres hábitos: cuidar lo que compartes, revisar lo que recibes y ser claro sobre quién responde por el resultado.
+
+¿Qué significa "IA responsable"?
+
+Llamamos **IA responsable** al uso de estas herramientas de manera que respete a las personas, proteja la información y asuma las consecuencias de lo que se produce con ellas. No es una certificación ni un sello. Es una forma de trabajar.
+
+Podemos resumirla en tres ejes:
+
+- **Ética:** pensar en quién puede verse afectado por lo que haces con la IA, para bien o para mal.
+- **Privacidad:** decidir qué información entregas a una herramienta y en qué condiciones.
+- **Verificación:** comprobar lo que la IA produce antes de usarlo, sobre todo cuando importa.
+
+Ética: la pregunta no es solo "¿puedo?", sino "¿debo?"
+
+La **ética**, en este contexto, es el conjunto de preguntas que nos hacemos sobre si un uso de la IA es justo, honesto y respetuoso con los demás. La tecnología casi siempre permite más de lo que conviene hacer.
+
+Tres situaciones cotidianas donde aparece:
+
+1. **Transparencia.** Si una IA redactó buena parte de un informe, una clase o un correo, ¿debes decirlo? No hay una regla universal. Muchas organizaciones y centros educativos ya tienen políticas propias, así que lo prudente es conocer las de tu entorno y, a falta de ellas, inclinarte por la claridad.
+2. **Decisiones sobre personas.** Usar IA para ordenar tareas es una cosa. Usarla para filtrar candidatos, evaluar a un estudiante o decidir un crédito es otra, porque afecta directamente a alguien. Recuerda lo que viste sobre los sesgos: un modelo puede reproducir patrones injustos de los datos con los que se entrenó. En estos casos, la IA puede apoyar, pero la decisión final debe ser humana y revisable.
+3. **Autoría y derechos.** Los textos, imágenes o datos que alimentas a una herramienta, y los que ella genera, pueden tener derechos de terceros. Las reglas varían según el país y cambian con el tiempo, por lo que conviene consultar la normativa vigente o a un especialista cuando el uso sea comercial o delicado.
+
+Privacidad: lo que escribes también viaja
+
+Cuando escribes en una herramienta de IA, tu mensaje se envía a los servidores de un proveedor para ser procesado. Lo que ocurre después depende del servicio, del plan que uses y de su configuración. Algunas herramientas permiten desactivar el uso de tus conversaciones para mejorar el sistema; otras ofrecen planes empresariales con condiciones distintas. Lo importante es no suponerlo: **léelo y compruébalo**.
+
+Un **dato personal** es cualquier información que identifica o permite identificar a una persona: nombre, cédula o documento, correo, teléfono, dirección, datos de salud, calificaciones, historial laboral. Los datos de tu empresa también cuentan, aunque no sean personales: precios internos, contratos, estrategias, información de clientes.
+
+Una regla práctica de tres semáforos:
+
+- **Verde:** información pública o inventada para practicar. Puedes usarla con libertad.
+- **Amarillo:** información interna de bajo riesgo. Úsala solo con herramientas autorizadas por tu organización o con la configuración de privacidad revisada.
+- **Rojo:** datos personales sensibles, información confidencial de clientes, secretos comerciales, credenciales y contraseñas. No los pegues en herramientas que no hayan sido aprobadas para ello.
+
+Una técnica muy útil es **anonimizar**: quitar o sustituir lo que identifica antes de compartir. En lugar de "Carlos Pérez, de la empresa Alfa, debe 12.000 dólares", puedes escribir "el cliente A debe una cantidad X". La IA te ayuda igual y tú proteges a las personas.
+
+Analogía: el postre compartido en la oficina
+
+Piensa en una nevera de oficina compartida. Puedes guardar tu almuerzo sin problema, pero no dejarías ahí los documentos de nómina. La nevera es práctica, pero no es una caja fuerte. Las herramientas de IA funcionan igual: son útiles para muchas cosas, pero no todas las cosas deben guardarse en ellas.
+
+Verificación: confiar, pero comprobar
+
+En el capítulo sobre alucinaciones viste que un modelo puede escribir con seguridad algo que no es cierto. La **verificación** es tu respuesta práctica a ese límite: contrastar lo que la IA entrega con fuentes confiables antes de darlo por bueno.
+
+No hace falta verificarlo todo con la misma intensidad. Calibra según el riesgo:
+
+- **Riesgo bajo** (una lluvia de ideas, un borrador informal): una lectura atenta suele bastar.
+- **Riesgo medio** (un informe interno, material de clase): revisa cifras, nombres y afirmaciones clave.
+- **Riesgo alto** (decisiones legales, médicas, financieras, o información que saldrá publicada): contrasta con fuentes primarias y, cuando corresponda, con un profesional del área.
+
+Algunos hábitos concretos:
+
+- Pide a la herramienta que indique de dónde sale cada dato y luego comprueba que esa fuente exista y diga lo que se le atribuye.
+- Desconfía de cifras muy exactas, citas textuales y referencias bibliográficas que no puedas localizar.
+- Revisa que el resultado tenga sentido en tu contexto: tú conoces tu trabajo mejor que cualquier modelo.
+- Mantén un criterio simple: si tu nombre va en el documento, la responsabilidad es tuya.
+
+Ejemplo aplicado al trabajo
+
+Lucía es analista en una consultora y prepara un informe de mercado para un cliente. Usa una herramienta de IA para organizar las ideas y redactar un primer borrador.
+
+Antes de empezar, anonimiza los datos de los clientes de la consultora y trabaja solo con información agregada (semáforo amarillo, con la herramienta que su empresa autoriza). Al recibir el borrador, nota que incluye una cifra de crecimiento del sector con mucha precisión y sin fuente. Lucía la busca en reportes oficiales; no la encuentra tal cual, así que la reemplaza por un dato que sí pudo confirmar y cita su origen. Finalmente, deja constancia en el documento de que el borrador inicial contó con apoyo de IA y fue revisado por ella.
+
+Nada de esto tomó mucho tiempo. Pero evitó filtrar información, publicar un dato dudoso y perder la confianza del cliente.
+
+Una lista de control rápida
+
+Antes de enviar algo hecho con ayuda de IA, pregúntate:
+
+1. ¿Compartí algo que no debía compartir?
+2. ¿Verifiqué los datos que sostienen mis conclusiones?
+3. ¿Hay personas afectadas por esto y alguien humano revisó la decisión?
+4. ¿Sé cuál es la política de mi organización sobre el uso de IA?
+5. ¿Estoy cómodo explicando cómo usé la herramienta si me lo preguntan?
+
+IDEA CLAVE
+Usar IA con responsabilidad se reduce a tres gestos: cuida lo que compartes, comprueba lo que recibes y asume lo que firmas. La herramienta ayuda; el criterio y la responsabilidad siguen siendo tuyos.
+
+Puente hacia el capítulo 10
+
+Ya sabes qué es la IA, cómo funciona, dónde falla y cómo usarla con cuidado. Queda lo más práctico: convertir todo esto en un plan personal. En el último capítulo armarás tu hoja de ruta para empezar, paso a paso y a tu ritmo.
+
+DATOS PARA VERIFICAR
+
+No incluí cifras, fechas, estudios ni citas. Los puntos concretos que conviene que revises son:
+
+1. Que las herramientas de IA envían tu mensaje a servidores del proveedor para procesarlo (afirmación general; confirma que aplique a las herramientas que mencionarás en el ebook).
+2. Que algunos servicios permiten desactivar el uso de conversaciones para mejorar el sistema y que existen planes empresariales con condiciones distintas [VERIFICAR según la herramienta concreta que quieras citar].
+3. Que las reglas de derechos de autor sobre contenido generado por IA varían según el país y cambian con el tiempo [VERIFICAR si decides añadir una referencia legal específica].
+4. Que muchas organizaciones y centros educativos tienen políticas propias sobre el uso de IA (formulación general).
+5. Los ejemplos de Lucía y de "Carlos Pérez / empresa Alfa" son ficticios, creados con fines ilustrativos.
+6. El criterio "tres semáforos" y la escala de riesgo bajo/medio/alto son marcos propuestos para este ebook, no estándares oficiales.
+
+Nota de coherencia: retomé alucinaciones y sesgos (capítulo 6) con una referencia breve, sin redefinirlos. Usé como analogía la nevera compartida de la oficina; si ya usaste una parecida en capítulos anteriores, dímelo y la cambio.

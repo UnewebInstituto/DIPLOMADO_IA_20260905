@@ -1,0 +1,122 @@
+# Capítulo 7. IA generativa y modelos de lenguaje (LLM), incluida la ventana de contexto y RAG
+
+Marta tiene que escribir a un cliente molesto. Le da al asistente de su ordenador tres ideas sueltas y, en pocos segundos, aparece un correo cordial, bien ordenado y con el tono justo. Lo lee, cambia dos palabras y lo envía.
+
+Después se queda pensando. ¿Cómo lo ha hecho? ¿Ha entendido al cliente? ¿Y si se ha inventado algo? En este capítulo encontrarás las respuestas.
+
+## Qué es la IA generativa
+
+En el capítulo 4 viste sistemas que clasifican o predicen: dicen si un mensaje es spam o estiman el precio de una vivienda. La **IA generativa** hace otra cosa: crea contenido nuevo, como texto, imágenes, audio o código, a partir de los patrones que aprendió de muchísimos ejemplos.
+
+"Nuevo" significa que ese contenido concreto no existía antes. No significa que sea original como lo es una idea humana. El sistema recombina regularidades aprendidas. Si le pides un poema sobre los lunes, obtendrás uno que nadie había escrito, construido con lo que el sistema sabe de cómo se escriben los poemas y de cómo suenan los lunes.
+
+## Qué es un modelo de lenguaje
+
+Dentro de la IA generativa, el grupo que trabaja con texto se llama **modelo de lenguaje**, o LLM por sus siglas en inglés (*Large Language Model*). "Large" (grande) alude al tamaño: es una red neuronal, como las del capítulo 5, de dimensiones enormes. De aquí en adelante usaré siempre "LLM".
+
+Un LLM se entrena para una única tarea: dada una secuencia de tokens, predecir cuál es el siguiente. Los tokens son los fragmentos de texto que viste en el capítulo 6. Esa tarea tan sencilla, repetida con cantidades gigantescas de texto, es lo que le da su habilidad para redactar, resumir o traducir.
+
+Piensa en un lector voraz que ha leído una biblioteca entera, pero que no conserva los libros. Solo se ha quedado con cómo suena el lenguaje: qué suele seguir a qué. Si le dices "Érase una vez", sabe que lo probable es que continúe una historia. No consulta ningún archivo; improvisa con lo que absorbió.
+
+## Cómo se genera una respuesta
+
+Cuando escribes una petición, ocurre este ciclo:
+
+1. Tu texto se convierte en tokens.
+2. El LLM, apoyándose en el mecanismo de atención del capítulo 6, calcula qué tokens son más probables como continuación.
+3. Elige uno, sin escoger siempre el más probable, para que el texto no suene monótono.
+4. Lo añade al texto y repite el ciclo desde el paso 2.
+
+Por eso ves las respuestas aparecer poco a poco, y por eso la misma pregunta puede recibir respuestas distintas cada vez.
+
+Esto tiene una consecuencia importante. El LLM produce texto plausible, es decir, que suena bien y encaja con lo anterior. Que sea verdadero es otra cuestión. En el capítulo 9 verás qué ocurre cuando ambas cosas no coinciden.
+
+## Cómo aprende un LLM
+
+El aprendizaje ocurre en dos etapas.
+
+La primera es el **preentrenamiento**: el LLM lee una cantidad enorme de textos y aprende el idioma, además de mucho conocimiento general sobre el mundo. Es la etapa más larga y costosa.
+
+La segunda es el **ajuste**: se le enseña a comportarse como un asistente útil. Se le entrena para seguir instrucciones, responder con claridad y rechazar peticiones dañinas, con ayuda de personas que valoran sus respuestas.
+
+Hay un detalle que conviene recordar. Lo que el LLM sabe procede de los textos con los que se entrenó, hasta un momento determinado. Después de ese corte, el mundo sigue cambiando y el modelo no se entera [VERIFICAR: cómo gestiona cada herramienta concreta la información reciente].
+
+## La ventana de contexto
+
+Un LLM no puede "ver" una conversación infinita. La **ventana de contexto** es la cantidad máxima de texto, medida en tokens, que el LLM puede tener a la vista a la vez. Incluye tu pregunta, lo que se ha dicho antes en la conversación, los documentos que hayas pegado y la respuesta que está escribiendo.
+
+Imagina una mesa de trabajo. Todo lo que cabe sobre ella está al alcance de tu mano. Si la mesa es pequeña y sigues apilando papeles, los de abajo se caen y ya no los puedes consultar. Con el LLM pasa algo parecido: en una conversación muy larga, lo dicho al principio puede quedar fuera y el asistente deja de tenerlo en cuenta.
+
+El tamaño de la ventana varía mucho de un LLM a otro y ha ido creciendo con el tiempo [VERIFICAR: tamaños actuales]. Además, la ventana no es una memoria permanente. Lo que pones en ella no cambia lo que el modelo sabe. Cuando abres una conversación nueva, el LLM empieza desde cero, salvo que la herramienta incluya una función de memoria propia.
+
+## RAG: responder con los documentos delante
+
+Un LLM no conoce los documentos privados de tu empresa ni lo ocurrido después de su entrenamiento. Y cuando le falta información, puede rellenar el hueco con algo que suena bien.
+
+La solución más extendida se llama **RAG** (*Retrieval-Augmented Generation*, generación aumentada por recuperación). Funciona en tres pasos:
+
+1. El sistema busca, en una colección de documentos, los fragmentos más relacionados con tu pregunta. Esa búsqueda se apoya en los embeddings del capítulo 6, que permiten encontrar textos de significado parecido.
+2. Coloca esos fragmentos en la ventana de contexto, junto a tu pregunta.
+3. El LLM redacta la respuesta basándose en ellos y, a menudo, indica de qué documento procede.
+
+La analogía es el examen a libro abierto. El estudiante no tiene que memorizarlo todo: busca el pasaje adecuado, lo lee y responde con él delante.
+
+CONCEPTO CLAVE: Un LLM es una red neuronal entrenada con enormes cantidades de texto para predecir el siguiente token, y de esa tarea sencilla surge su capacidad de generar texto.
+
+## Caso práctico: el manual de una asesoría
+
+Una asesoría de cuarenta personas quiere que su equipo consulte con rapidez el manual interno de procedimientos, que tiene unas doscientas páginas. Barajan tres opciones:
+
+- **Preguntar a un LLM general.** Responderá con generalidades, porque no conoce su manual.
+- **Pegar el manual entero en cada conversación.** Puede que no quepa en la ventana de contexto y, aunque quepa, es un procedimiento torpe para cada consulta.
+- **Usar RAG.** Cuando alguien pregunta "¿cómo se tramita una factura rectificativa?", el sistema localiza los dos o tres apartados pertinentes, los coloca en la ventana y el LLM redacta la respuesta indicando el apartado de origen.
+
+La tercera opción tiene una ventaja añadida: si el manual cambia, basta con actualizar los documentos. No hace falta volver a entrenar nada.
+
+También tiene límites. Si el manual está desactualizado, o la búsqueda trae fragmentos que no tocan, la respuesta saldrá mal. Por eso la cita al apartado es útil: permite comprobar la fuente en lugar de fiarse a ciegas.
+
+## Ponlo a prueba
+
+1. Con tus palabras, ¿por qué un LLM puede escribir un texto muy convincente y, aun así, equivocarse?
+2. En una conversación muy larga, el asistente deja de tener en cuenta algo que dijiste al principio. ¿Qué concepto lo explica y qué podrías hacer?
+3. ¿Qué diferencia hay entre pegar un documento en la conversación y usar RAG con ese mismo documento?
+
+---
+
+## FICHA DE CONTROL (no forma parte del eBook)
+
+**a) Conceptos definidos en este capítulo**
+- IA generativa
+- Modelo de lenguaje (LLM)
+- Preentrenamiento y ajuste
+- Ventana de contexto
+- RAG
+
+**b) Analogías y ejemplos utilizados**
+- Gancho: Marta y el correo al cliente molesto.
+- LLM: el lector voraz que no conserva los libros.
+- Ventana de contexto: la mesa de trabajo.
+- RAG: el examen a libro abierto.
+- Caso práctico: el manual de procedimientos de una asesoría de cuarenta personas.
+- Ejemplos menores: poema sobre los lunes; "Érase una vez".
+
+**c) Términos fijados (glosario)**
+- "IA generativa", "LLM" (tras la primera definición no se alterna con "modelo de lenguaje"), "preentrenamiento", "ajuste", "ventana de contexto", "RAG".
+
+**d) Remisiones a otros capítulos**
+- Cap. 4: clasificar y predecir frente a generar.
+- Cap. 5: redes neuronales.
+- Cap. 6: tokens, atención y embeddings.
+- Cap. 9: texto plausible frente a texto verdadero (alucinaciones).
+- No se menciona el cap. 8, por no adelantar contenido.
+
+**e) Datos marcados [VERIFICAR]**
+- Cómo gestiona cada herramienta concreta la información posterior al entrenamiento.
+- Tamaños actuales de las ventanas de contexto.
+
+**f) Posibles puntos de conflicto con otros capítulos**
+- En esta sesión no dispongo del texto ni de las fichas de control de los capítulos 1 a 6; solo consta en el proyecto que se pidieron. He supuesto que el capítulo 6 define token, embedding y atención. Si no es así, hay que ajustar las remisiones.
+- Si en el capítulo 6 se usó la analogía de la mesa de trabajo, del examen a libro abierto o del lector voraz, habría que cambiarla aquí.
+- Si en el capítulo 5 o en otro se define "preentrenamiento" o "ajuste", conviene dejar aquí solo la remisión.
+- El cap. 8 debería usar la ventana de contexto y el RAG sin redefinirlos, y el cap. 9 debería desarrollar las alucinaciones, que aquí solo se esbozan.
+- Si me pasas las fichas de los capítulos anteriores, hago la comprobación completa de repeticiones y contradicciones.
