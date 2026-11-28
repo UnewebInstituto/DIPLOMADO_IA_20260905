@@ -1,0 +1,58 @@
+PROMPT AL ASISTENTE (COPILOT) DE ZAPIER:
+
+Se requiere automatizar un flujo de trabajo, que reciba un correo electrónico a través de gmail y que los campos: Correo electrónico,Nombre remitente,	Asunto y Fecha y hora, sean registrados en hoja de cálculo Google Sheets, identifcada con el nombre Nivel5_Ejemplo01 hoja de trabajo Hoja 1. Antes de proceder describe el procedimiento paso a paso.
+
+CORRECCIÓN AL PROMPT EFECTUADA POR GEMINI:
+
+Crea un Zap con el trigger 'New Email' en Gmail y la acción 'Create Spreadsheet Row' en Google Sheets. Mapea el correo electrónico del remitente, nombre del remitente, asunto y fecha/hora hacia la hoja 'Nivel5_Ejemplo01', pestaña 'Hoja 1'.
+
+
+Ese comportamiento ocurre por dos razones clave en la arquitectura actual del asistente de IA de Zapier (Zapier Copilot / Zapier Central / AI Chatbot):
+
+### 1. ¿Por qué no construyó el Zap automáticamente?
+
+* **Restricción del propio prompt:** Al incluir la instrucción *"Antes de proceder describe el procedimiento paso a paso"*, el asistente interpreta que debe detenerse en la fase de planificación y esperar confirmación antes de ejecutar acciones o transferir al constructor.
+* **Límite de permisos del entorno de chat:** El asistente conversacional de Zapier no tiene permisos para crear Zaps directamente en tu cuenta en segundo plano sin abrir el lienzo visual (Canvas/Editor) donde debes autenticar tus credenciales de Gmail y Google Sheets. Su función es generar el plano (blueprint) y pasarlo al editor visual cuando aceptas la transferencia.
+
+---
+
+### 2. Cómo lograr que sí construya el borrador del Zap
+
+Para que el asistente abra el editor con los pasos ya preconfigurados (en lugar de darte solo instrucciones en texto):
+
+1. **Elimina la pausa de confirmación:** Quita frases como *"Antes de proceder..."* o *"Explícame cómo hacerlo"*. Usa verbos de acción directa (*"Crea"*, *"Construye"*, *"Configura"*).
+2. **Responde afirmativamente a su pregunta:** En el hilo actual, simplemente responde **"Sí, transfiéreme al editor ahora"** para que cargue la estructura en el Zap Editor.
+3. **Usa un prompt directo orientado a ejecución:** Si inicias un chat nuevo, utiliza esta estructura:
+> *"Crea un Zap con el trigger 'New Email' en Gmail y la acción 'Create Spreadsheet Row' en Google Sheets. Mapea el correo electrónico del remitente, nombre del remitente, asunto y fecha/hora hacia la hoja 'Nivel5_Ejemplo01', pestaña 'Hoja 1'."*
+
+
+
+---
+
+### 3. Requisitos previos en Google Sheets para evitar errores al transferir
+
+Antes de aceptar la transferencia al editor, asegúrate de que la hoja **Nivel5_Ejemplo01** (`Hoja 1`) tenga exactamente estos encabezados en la **Fila 1** (celdas A1 a D1), ya que Zapier los necesita para mapear los campos:
+
+| A1 | B1 | C1 | D1 |
+| --- | --- | --- | --- |
+| **Correo electrónico** | **Nombre remitente** | **Asunto** | **Fecha y hora** |
+
+*(Nota: Si la fila 1 está vacía, el paso de Google Sheets fallará al intentar detectar las columnas).*
+
+NIVEL 5
+
+PRACTICA 01
+
+1) NOTION (ACCEDER A TRAVÉS DE CUENTA DE GOOGLE)
+
+2) SLACK (ACCEDER A TRAVÉS DE GOOGLE)
+
+3) PROMPT PARA ASISTENTE DE ZAPIER
+Crea un Zap con el trigger 'New Email' en Gmail filtrando por una etiqueta específica (por 
+ejemplo, "Soporte"), Agregar un segundo paso de tipo Filtro que continúe solo si el correo tiene remitente y asunto (evitar procesar correos vacíos o de sistema). Agregar un paso que llame a Gemini modelo Gemini-3.5-flash-lite (Webhooks by Zapier) con un prompt 
+que devuelva la categoría de urgencia (Alta/Media/Baja) y un resumen de una línea, en formato 
+estructurado. Agregar un siguiente paso de tipo Path condicional que, si la urgencia es "Alta", envíe una notificación adicional a Slack, agregar un último paso que cree una nueva fila en la base de datos de Notion con los campos mapeados desde los pasos anteriores. 
+
+
+
+
