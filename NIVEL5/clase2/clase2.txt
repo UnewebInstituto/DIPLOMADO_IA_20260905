@@ -1,0 +1,31 @@
+PRACTICA 01
+
+1) NOTION (ACCEDER A TRAVÉS DE CUENTA DE GOOGLE)
+
+2) SLACK (ACCEDER A TRAVÉS DE GOOGLE)
+
+3) PROMPT PARA ASISTENTE DE ZAPIER
+(1)
+Crea un Zap con el trigger 'New Email' en Gmail filtrando por una etiqueta específica (por 
+ejemplo, "Soporte"), 
+(2)
+Agregar un segundo paso de tipo Filtro que continúe solo si el correo tiene remitente y asunto (evitar procesar correos vacíos o de sistema).
+(3)
+Agregar un paso que llame a Gemini modelo Gemini-3.5-flash-lite (Webhooks by Zapier) con un prompt que devuelva la categoría de urgencia (Alta/Media/Baja) y un resumen de una línea, en formato estructurado. 
+(4)
+Agregar un siguiente paso de tipo Path condicional que, si la urgencia es "Alta", envíe una notificación adicional a Slack
+
+(5)
+Agregar un último paso que cree una nueva fila en la base de datos de Notion con los campos mapeados desde los pasos anteriores. Campos: Remitente, Asunto, Categoría de urgencia, Resumen y Fecha.
+
+4) VAMOS A CREAR UNA ENTIDAD EN NOTION.
+ Crear una base de datos, cuyo nombre es Nivel5_Practica1 con las columnas: Remitente, Asunto, Categoría de urgencia, Resumen, Fecha. 
+
+ La etiqueta "Soporte" fue creada en mi Gmail.
+
+
+ En el path A, actualiza para que si la urgencia es "Alta", envíe una notificación adicional a Slack
+
+"urgencia": "Alta"
+
+Actualiza el paso Notion, se requiere que los campos: Remitente, Asunto, Categoría de urgencia, Resumen, Fecha, sean mapeados con los datos recibidos de los pasos anteriores
