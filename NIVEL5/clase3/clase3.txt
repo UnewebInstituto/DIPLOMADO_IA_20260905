@@ -1,0 +1,31 @@
+Desde NOTION
+Crear una entidad de datos con el nombre Nivel5_Practica1_ejemplo,con las columnas: Remitente, Asunto, Categoría de urgencia, Resumen y Fecha
+
+
+Agregar un siguiente paso que llame a Gemini,(Webhooks by Zapier) con un prompt 
+que devuelva la categoría de urgencia (Alta/Media/Baja) y un resumen de una línea, en formato 
+estructurado. 
+
+-------------- Aparte en Slack -------------------
+Acceder a Slack y crear el canal nivel5_practica1
+--------------------------------------------------
+
+Agregar un siguiente paso de tipo Path condicional que, si la urgencia es "Alta", envíe una notificación adicional slack. Nombre del canal: nivel5_practica1
+
+Agregar un siguiente paso que cree una nueva fila en la base de datos de Notion con los campos mapeados desde los pasos anteriores. 
+
+Procede en la tarea de Notion mapear todos los campos desde los pasos anteriores
+
+
+MAKE
+
+https://us2.make.com/organization/9011975/dashboard
+
+
+PRACTICA 3:
+
+1)Crear un formulario simple de registro con los campos: nombre, empresa o contexto, e interés principal. 
+2)Configurar el trigger de nueva respuesta de formulario en la plataforma elegida (Zapier o Make). 
+3)Llamar a Gemini con un prompt que reciba nombre, contexto e interés, y devuelva un mensaje de bienvenida personalizado, mencionando explícitamente el interés declarado por el usuario. 4)Enviar el mensaje generado por el canal elegido (correo, Slack, WhatsApp u otro disponible) de forma automática. 
+5) Registrar en una hoja de cálculo el nombre del usuario y la fecha de envío, para llevar control de los 
+onboardings realizados.
